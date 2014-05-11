@@ -12,7 +12,7 @@ Ideally, every unit of code should have tests written against it.  Some say that
 
 Basic tests use `assert` to check expected values against returned values.  
 
-See the tests in `Sefaria-Project/sefaria/tests`, and use them as examples for your tests. 
+See the tests in `Sefaria-Project/sefaria/tests`, and use them as examples. 
 
 ## Next Steps
 * Integrate testing into our checkin and deployment flows. 
