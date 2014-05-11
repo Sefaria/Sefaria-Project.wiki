@@ -2,7 +2,7 @@
 We're using [pytest]( http://pytest.org) for [unit testing](http://en.wikipedia.org/wiki/Unit_testing).
 
 ## Running Tests
-To run tests: from the `Sefaria-Project` directory, run `py.test`.  Pytest will discover tests in any subdirectory of the application. 
+To run tests: from the `Sefaria-Project` directory, run `py.test`.  Pytest will discover tests in any subdirectory of the application.  It will run the tests, and give detailed information about any test failure.
 
 ## Where to put tests
 Tests should be put in a directory called 'tests', a subdirectory of the area being tested. Currently, the `Sefaria-Project/sefaria` directory has tests in `Sefaria-Project/sefaria/tests`
