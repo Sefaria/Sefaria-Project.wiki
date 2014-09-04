@@ -1,1 +1,1 @@
-![Sefaria](http://www.sefaria.org/static/img/sefaria-project.png)
+[The Sefaria Project](www.sefaria.org)
