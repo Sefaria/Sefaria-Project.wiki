@@ -1,4 +1,11 @@
-Welcome to the Sefaria-Project wiki!
+# The Sefaria Project Wiki
+
+## About
+* [[Frequently Asked Questions]]
+
+## Source Sheets
+
+## Contributing Textually
 
 ## Developers
 * Documentation for our [[API]]
