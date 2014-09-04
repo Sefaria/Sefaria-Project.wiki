@@ -1,4 +1,4 @@
-# The Sefaria Project Wiki
+![The Sefaria Project](http://www.sefaria.org/static/img/sefaria-project.png)
 
 ### Frequently Asked Questions
 * [[General FAQ]]
