@@ -1,5 +1,6 @@
 There are two testing suites at work in the Sefaria code, [pytest](http://pytest.org) for unit tests, and standard UnitTest, with some Django tools, for request/response level API tests.  The wheel script `test.sh` runs both suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and take closer to 15 minutes to finish.
 
+# Test Database 
 Tests run against a separate Mongo database - named following the current database name followed by the string '_test'.  If that database isn't present, it will be created.  Currently the database doesn't update itself at all following initial creation.  To update the test database from your development database:
 ```
 >>> import sefaria.system.database as d
