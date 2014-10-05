@@ -12,5 +12,6 @@
 
 ### Developers
 * Documentation for our [[API]]
-* A bit about [[unit-testing]]
+* The [[Command-Line-Interface]]
+* A bit about [[testing]]
 * [[Parsing Projects]]
