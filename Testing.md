@@ -24,10 +24,10 @@ Basic pytest tests use `assert` to check expected values against returned values
 See the tests in `Sefaria-Project/sefaria/tests`, and use them as examples. 
 
 # UnitTest
-We use [UnitTest](https://docs.python.org/2/library/unittest.html) with some [Django libraries](https://docs.djangoproject.com/en/1.4/topics/testing/) for API level testing.
+We use [UnitTest](https://docs.python.org/2/library/unittest.html) with some [Django classes](https://docs.djangoproject.com/en/1.4/topics/testing/), particularly `TestCase` and `Client` for API level testing.
 
 ## Running Tests
-API tests currently are all located in the Reader app.  Tests are invoked from the command line using `python manage.py test reader`
+API tests currently are all located in the Reader app, in `sefaria/reader/tests.py`.  Tests are invoked from the command line using `python manage.py test reader`
   
 # Next Steps
 * Front-end testing (likely with [Selenium](http://selenium-python.readthedocs.org/en/latest/getting-started.html))
