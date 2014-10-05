@@ -1,7 +1,11 @@
-There are two testing suites at work in the Sefaria code, pytest for unit tests, and standard UnitTest, with some Django tools, for request/response level API tests. 
+There are two testing suites at work in the Sefaria code, [pytest](http://pytest.org) for unit tests, and standard UnitTest, with some Django tools, for request/response level API tests.  The wheel script `test.sh` runs both suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and take closer to 15 minutes to finish.
+
+Tests run against a separate Mongo database - named following the current database name followed by the string '_test'.  If that database isn't present, it will be created.  Currently the database doesn't update itself at all following initial creation.  To update the test database from your development database:
+> >>> import sefaria.system.database as d
+> >>> d.refresh_test()
 
 # Pytest
-We're using [pytest]( http://pytest.org) for [unit testing](http://en.wikipedia.org/wiki/Unit_testing).
+We're using [pytest](http://pytest.org) for [unit testing](http://en.wikipedia.org/wiki/Unit_testing).
 
 ## Running Tests
 To run tests: from the `Sefaria-Project` directory, run `py.test -m 'not deep'`.  Pytest will discover tests in any subdirectory of the application.  It will run the tests, and give detailed information about any test failure.  There are a handful of tests that are particularly long running.  These are marked as 'deep' tests, and are only run if py.test is invoked with a `-m 'deep'` option or without the `-m 'not deep'` option.
@@ -16,5 +20,12 @@ Basic pytest tests use `assert` to check expected values against returned values
 
 See the tests in `Sefaria-Project/sefaria/tests`, and use them as examples. 
 
-## Next Steps
+# UnitTest
+We use [UnitTest](https://docs.python.org/2/library/unittest.html) with some [Django libraries](https://docs.djangoproject.com/en/1.4/topics/testing/) for API level testing.
+
+## Running Tests
+API tests currently are all located in the Reader app.  Tests are invoked from the command line using `python manage.py test reader`
+  
+# Next Steps
+* Front-end testing (likely with [Selenium](http://selenium-python.readthedocs.org/en/latest/getting-started.html))
 * Integrate testing into our checkin and deployment flows. 
