@@ -325,3 +325,8 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
            }
      }
 
+
+#Questions
+* "title" is now used as a primary key.  With this refactor, what happens to the old "title" node?
+* Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
+* All the books in Rambam have the same structure.  Can we define that once and reference it?
