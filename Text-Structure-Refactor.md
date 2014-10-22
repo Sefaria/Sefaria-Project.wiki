@@ -42,39 +42,6 @@ A structure node has two required members:
      		"lengths": [12, 122]
      	}
      }
-### Python Classes used in content nodes
-**Node types**
-
-     class Node_Type(object):
-          pass
-     
-     class Node_JaggedArray(Node_Type):
-          def __init__(depth, address_types, section_names):
-               """
-               depth: Integer depth of this JaggedArray
-               address_types: A list of length (depth), with string values indicating class names for address types for each level
-               section_names:      A list of length (depth), with string values of section names for each level
-               """
-               pass
-
-     class Node_String(Node_Type):
-          pass
-
-**Addressing Schemes**
-
-     class Address_Type(object):
-          def toIndex():
-               pass
-     
-     class Address_Integer(Address_Type):
-          pass
-     
-     class Address_BavliDafAmud(Address_Type):
-          pass
-
-     class Address_YerushalmiDafAmud(Address_Type):
-          pass
-
 
 ### Root Node
 The root node can be a structure node or a content node.  It always has 'categories' and may have 'order'
@@ -98,13 +65,68 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
 
 **shared title**
 
-     "sharedTitle" : "???"
+     "sharedTitle" : "Noah"
+
+## Shared Titles
+
+### Record: SharedTitleScheme
+
+     {
+      "name": "Parsha"
+     }
+### Record: SharedTitle
+
+     {
+      "name": "Noah" 
+      "scheme": "Parsha"
+      "order": 2
+      "title" : { 
+     	"en" : "Noah",
+     	"he" : "נח"
+      }
+      "titleVariants": {
+        "en" : ["Noah", "Noach"],
+        "he" : ["נח"]
+     }
+
+## Python Classes used in content nodes
+###Node types
+
+     class Node_Type(object):
+          pass
+     
+     class Node_JaggedArray(Node_Type):
+          def __init__(depth, address_types, section_names):
+               """
+               depth: Integer depth of this JaggedArray
+               address_types: A list of length (depth), with string values indicating class names for address types for each level
+               section_names:      A list of length (depth), with string values of section names for each level
+               """
+               pass
+
+     class Node_String(Node_Type):
+          pass
+
+###Addressing Schemes
+
+     class Address_Type(object):
+          def toIndex():
+               pass
+     
+     class Address_Integer(Address_Type):
+          pass
+     
+     class Address_BavliDafAmud(Address_Type):
+          pass
+
+     class Address_YerushalmiDafAmud(Address_Type):
+          pass
 
 
 
 #Examples
 ##Job
-###Old Index Record
+###Complete Old Index Record
 
      {
           "sectionNames" : [ 
@@ -136,7 +158,7 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
           ]
      }
 
-###New Index Record
+###Complete New Index Record
 
      {
            "title" : {
