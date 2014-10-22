@@ -49,12 +49,15 @@ The root node can be a structure node or a content node.  It always has 'categor
 * "order"  <integer, optional>
 
 ### Every Node
-Every node has either explicit titles or reference to a shared title node.
+Every root node and all content nodes have either explicit titles or reference to a shared title node.
+
+Intermediate structure nodes can possibly not have either, but then will not be directly addressable. 
+
 The string keys of nodes are not the titles - only explicit or shared "title" nodes are used as titles. 
  
 **explicit title**
 
-     "title" : { 
+     "titles" : { 
      	"en" : " <main title> ",
      	"he" : " <main hebrew title> "
      }
@@ -74,13 +77,14 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
      {
       "name": "Parsha"
      }
+
 ### Record: SharedTitle
 
      {
       "name": "Noah" 
       "scheme": "Parsha"
       "order": 2
-      "title" : { 
+      "titles" : { 
      	"en" : "Noah",
      	"he" : "נח"
       }
@@ -161,7 +165,7 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
 ###Complete New Index Record
 
      {
-           "title" : {
+           "titles" : {
                  "en" : "Job" 
                  "he" : "איוב"
            }
@@ -217,6 +221,14 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
 ### Index Record
 
      {
+           "titles": {
+             "en": "Mishna Torah"
+             "he": "משנה תורה"
+           }
+           "titleVariants": {
+             "en": ["Mishna Torah","Yad", "Rambam"]
+             "he": ["משנה תורה"]
+           }
            "order": ["Introduction", "Sefer Mada", "Sefer Ahava", ...],
            "nodes": {
                  "Introduction": {
