@@ -1,4 +1,12 @@
+Currently, all texts are stored as Jagged Arrays.  The goals of the text structure refactor are to:
+* support introductions
+* support sections with different structures
+* support overlapping reference schemas that differ from storage format
+* support named sections (intrinsic or extrinsic)
+
 ## Structure of old Index records
+This is the current structure of an Index record. 
+
 ### Required Attributes
 * title
 * titleVariants
@@ -328,5 +336,6 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
 
 #Questions
 * "title" is now used as a primary key.  With this refactor, what happens to the old "title" node?
+* What of "Commentary" Index records? 
 * Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
 * All the books in Rambam have the same structure.  Can we define that once and reference it?
