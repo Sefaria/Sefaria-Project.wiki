@@ -47,6 +47,23 @@ A structure node has two required members:
 The root node can be a structure node or a content node.  It always has 'categories' and may have 'order'
 * "categories": <list, required>
 * "order"  <integer, optional>
+* "mapSchemes": <list, mapScheme nodes>
+* "maps": <list, map nodes>
+
+*map_scheme nodes*
+
+     {
+       "name": "parshah" 
+       "term_scheme": "parshah"
+     }
+
+*map nodes*
+     {
+       "from":
+       "to":
+       "map_scheme": <optional>
+       "order": <optional>
+     }
 
 ### Every Node
 Every nodes has either explicit titles or a reference to a shared title node.
