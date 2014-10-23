@@ -15,3 +15,4 @@
 * The [[Command-Line-Interface]]
 * A bit about [[testing]]
 * [[Parsing Projects]]
+* Plans for our upcoming [[Text Structure Refactor]]
