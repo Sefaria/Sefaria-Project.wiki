@@ -50,19 +50,21 @@ The root node can be a structure node or a content node.  It always has 'categor
 * "mapSchemes": <list, mapScheme nodes>
 * "maps": <list, map nodes>
 
-*map_scheme nodes*
+*map_scheme nodes:*
+Required "name", optional "term_scheme"
 
      {
-       "name": "parshah" 
-       "term_scheme": "parshah"
+       "name": "Parsha" 
+       "term_scheme": "Parsha"
      }
 
-*map nodes*
+*map nodes:*
+
      {
-       "from":
-       "to":
-       "map_scheme": <optional>
-       "order": <optional>
+       "from": <string>
+       "to": <ref>
+       "map_scheme": <optional map_scheme>
+       "order": <optional integer>
      }
 
 ### Every Node
