@@ -119,9 +119,10 @@ The "presentation" field of a title indicates how it combines with earlier title
 ### Record: SharedTitle
 
      {
-      "name": "Noah" 
-      "scheme": "Parsha"
-      "order": 2
+      "name": "Noah", 
+      "scheme": "Parsha",
+      "order": 2,
+      "ref": "Genesis 6:12 - 11:29",
       "titles" : [
         { 
      	  "lang": "en",
