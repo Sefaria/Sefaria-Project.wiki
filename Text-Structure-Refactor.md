@@ -49,22 +49,41 @@ The root node can be a structure node or a content node.  It always has 'categor
 * "order"  <integer, optional>
 
 ### Every Node
-Every root node and all content nodes have either explicit titles or reference to a shared title node.
+Every nodes has either explicit titles or a reference to a shared title node.
+The string keys of nodes are not the titles - only explicit or shared "titles" nodes are used as titles. 
+Every "titles" list must have one and only one title marked a "primary" for each language present. 
+There must be an English title.
+The "presentation" field of a title indicates how it combines with earlier titles.  Possible values: 
+* "combined" - in referencing this node, earlier titles nodes are prepended to this one   (default)
+* "alone" - this node is reference by this title alone
+* "both" - this node is addressable both in a combined and a alone form. 
 
-Intermediate structure nodes can possibly not have either, but then will not be directly addressable. 
+**explicit titles**
 
-The string keys of nodes are not the titles - only explicit or shared "title" nodes are used as titles. 
- 
-**explicit title**
+     "titles" : [
+     	{
+			"lang": "en",
+			"text": "Eight Chapters",
+			"primary": true
+			"presentation": "alone"
+     	},
+     	{
+			"lang": "he",
+			"text": "שמנה פרקים",
+			"primary": true
+ 			"presentation": "alone"
+     	},
+     	{
+			"lang": "en",
+			"text": "Introduction",
+     	},
+     	{
+			"lang": "he",
+			"text": "הקדמה",
+     	}
+     ]
 
-     "titles" : { 
-     	"en" : " <main title> ",
-     	"he" : " <main hebrew title> "
-     }
-     "titleVariants": {
-        "en" : [" <main title> ", " <other title> "],
-        "he" : [" <main hebrew title> ", " <other hebrew title> "]
-     }
+	     	
 
 **shared title**
 
@@ -84,22 +103,34 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
       "name": "Noah" 
       "scheme": "Parsha"
       "order": 2
-      "titles" : { 
-     	"en" : "Noah",
-     	"he" : "נח"
-      }
-      "titleVariants": {
-        "en" : ["Noah", "Noach"],
-        "he" : ["נח"]
+      "titles" : [
+        { 
+     	  "lang": "en",
+          "text": "Noah"
+        },
+        {
+          "lang": "he", 
+          "text": "נח"
+        }
+      ]
      }
 
-## Python Classes used in content nodes
+## Python Classes used to represent structure trees
 ###Node types
 
-     class Node_Type(object):
+     class Index_Tree(object):
+          pass
+
+     class Index_Node(object):
+          pass
+
+     class Index_Structure_Node(Index_Node):
+          pass
+
+     class Index_Content_Node(Index_Node):
           pass
      
-     class Node_JaggedArray(Node_Type):
+     class Node_JaggedArray(Index_Content_Node):
           def __init__(depth, address_types, section_names):
                """
                depth: Integer depth of this JaggedArray
@@ -108,7 +139,7 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
                """
                pass
 
-     class Node_String(Node_Type):
+     class Node_String(Index_Content_Node):
           pass
 
 ###Addressing Schemes
@@ -126,7 +157,20 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
      class Address_YerushalmiDafAmud(Address_Type):
           pass
 
+## Structure of Version documents
+Version documents are currently stored in the 'texts' collection, and the textual content is stored as a jagged array in the attribute 'chapter'. 
 
+The collection will be moved from 'texts' to 'version', and the attribute 'chapter' renamed to 'content'.  The structure of the document in the 'content' attribute is defined by the Index record. 
+
+#Odds and Ends
+* There are outliers in how texts are formatted.  E.g. in the Shulchan Aruch, the words of the R. Yosef Caro and of the Rema are presented within a single section (Sif), often trading back and forth more than once.  Many of these outliers can be addressed by creating a subclass of Index_Content_Node that deals with the peculiarities of the particular situation. 
+
+#Questions
+* "title" is now used as a primary key of Index.  With this refactor, what happens to the old "title" node?
+* What of "Commentary" Index records? 
+* For the sake of presentation on the TOC - To what depth do we present?  Do we stop at the root?  Different for different books?  
+* Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
+* All the books in Rambam have the same structure.  Can we define that once and reference it?
 
 #Examples
 ##Job
@@ -380,13 +424,6 @@ The string keys of nodes are not the titles - only explicit or shared "title" no
                  },
            }
      }
-
-
-#Questions
-* "title" is now used as a primary key.  With this refactor, what happens to the old "title" node?
-* What of "Commentary" Index records? 
-* Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
-* All the books in Rambam have the same structure.  Can we define that once and reference it?
 
 #Reference
 ## Structure of current Index records
