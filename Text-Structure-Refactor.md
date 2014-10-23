@@ -106,11 +106,13 @@ The "presentation" field of a title indicates how it combines with earlier title
       "titles" : [
         { 
      	  "lang": "en",
-          "text": "Noah"
+          "text": "Noah",
+          "primary": true
         },
         {
           "lang": "he", 
-          "text": "נח"
+          "text": "נח",
+          "primary": true
         }
       ]
      }
@@ -209,17 +211,22 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 ###Complete New Index Record
 
      {
-           "titles" : {
-                 "en" : "Job" 
-                 "he" : "איוב"
-           }
-           "titleVariants" : {
-                 "en": [ 
-                     "Job", 
-                     "Iyov"
-                  ],
-                  "he": ["איוב"]
+           "titles" : [
+            { 
+     	      "lang": "en",
+              "text": "Job",
+              "primary": true
+            },
+            { 
+     	      "lang": "en",
+              "text": "Iyov"
+            },          
+            {
+              "lang": "he", 
+              "text": "איוב",
+              "primary": true
             }
+           ]
            "nodeType": "JaggedArray"
            "nodeParameters": {
                  "depth": 2, 
@@ -263,19 +270,40 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 
 ## Mishna Torah - structure nodes
 ### Index Record
+(Note: all the "titles" fields haven't been filled out in this example)
 
      {
-           "titles": {
-             "en": "Mishna Torah"
-             "he": "משנה תורה"
-           }
-           "titleVariants": {
-             "en": ["Mishna Torah","Yad", "Rambam"]
-             "he": ["משנה תורה"]
-           }
-           "order": ["Introduction", "Sefer Mada", "Sefer Ahava", ...],
-           "nodes": {
+          "titles": [
+            { 
+     	      "lang": "en",
+              "text": "Mishna Torah",
+              "primary": true
+            },
+            { 
+     	      "lang": "en",
+              "text": ""Rambam""
+            },          
+            {
+              "lang": "he", 
+              "text": "משנה תורה",
+              "primary": true
+            }
+          ]
+          "order": ["Introduction", "Sefer Mada", "Sefer Ahava", ...],
+          "nodes": {
                  "Introduction": {
+                       "titles": [
+                         { 
+                         "lang": "en",
+                         "text": "Introduction",
+                         "primary": true
+                          },         
+                         {
+                         "lang": "he", 
+                         "text": "הקדמה",
+                         "primary": true
+                         }
+                       ]
                        "order" : ["Transmission", "List of Positive Mitzvot", "List of Negative Mitzvot"],
                        "nodes" : {
                               "Transmission": {
