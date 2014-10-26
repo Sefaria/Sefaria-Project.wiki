@@ -23,7 +23,7 @@ It looks like we can use the standard JQuery automcomplete -  http://api.jqueryu
 If we see that the source is too large to be workable, we can implement autocomplete based on a nested dictionary of names, which will give us quicker lookups. 
 
 # Rough Code
-'''python
+```python
 def get_refs_in_string(st):
 	refs = []
 	lang = 'he' if is_hebrew(st) else 'en'
@@ -106,8 +106,7 @@ def index_name_tree(lang):
 	for i in IndexSet():
 		#build branch
 		#point to branch from all names
-
-'''
+```
 
 # Structure of new Index records
 Text structures are trees made up of nodes.  A nodes can be a structure node or a content node, not both. 
