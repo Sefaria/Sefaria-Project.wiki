@@ -28,7 +28,10 @@ Still to handle:
 * Map schemes
 * title schemes
 * default path (for, e.g., 'laws' section in Mishnah Torah)
-* * Assumption: if a path 
+   * Map from bare title to node goes to default child
+   * regex matches proceed from default child 
+   * special case of bare title match returns parent
+
 
 ```python
 def get_refs_in_string(st):
@@ -173,9 +176,9 @@ Required "name", optional "term_scheme"
 * Every "titles" list must have one and only one title marked a "primary" for each language present. 
 * There must be an English title.
 * The "presentation" field of a title indicates how it combines with earlier titles.  Possible values: 
-* * "combined" - in referencing this node, earlier titles nodes are prepended to this one   (default)
-* * "alone" - this node is reference by this title alone
-* * "both" - this node is addressable both in a combined and a alone form. 
+  * "combined" - in referencing this node, earlier titles nodes are prepended to this one   (default)
+  * "alone" - this node is reference by this title alone
+  * "both" - this node is addressable both in a combined and a alone form. 
 
 **explicit titles**
 
