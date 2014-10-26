@@ -190,6 +190,8 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 
 #Odds and Ends
 * There are outliers in how texts are formatted.  E.g. in the Shulchan Aruch, the words of the R. Yosef Caro and of the Rema are presented within a single section (Sif), often trading back and forth more than once.  Many of these outliers can be addressed by creating a subclass of Index_Content_Node that deals with the peculiarities of the particular situation. 
+* Regarding using Regex to find one of many strings (http://stackoverflow.com/a/842871/213042). We may want to look into C based automata compiled regex. (http://code.google.com/p/re2/ with https://github.com/facebook/pyre2 or https://github.com/axiak/pyre2)
+ 
 
 #Questions
 * "title" is now used as a primary key of Index.  With this refactor, what happens to the old "title" node?
