@@ -10,19 +10,25 @@ The function `get_refs_in_string(st)` returns a list of valid string refs found 
 It currently works by matching the text against one of two regular expressions - English or Hebrew.  All references currently caught are matched by these regex. 
 After this change, we will be supporting a wider range of references. Rather than continuing to catch all potential references with one regex, titles will be searched for first, and matching titles will be checked as references against regexes defined in the Index Node Types. 
 
-## Instantiate Ref object from textual form
-The main work of instantiating a Ref object is identifying the appropriate Index record and the address or range within it.  Said in another way, it's the process of translating a reference name into an address.  
+## Instantiate Ref object from string
+The main work of instantiating a Ref object from a string is identifying the appropriate Index record and the address or range within it.  Said in another way, it's the process of translating a reference name into an address.  
 
-We will keep a dictionary mapping all possible titles to the Index nodes that they reference.  To process a text ref, we will maximally match the title within it, and then get the regex from the matched node to parse the rest of the ref. 
-(Maps need thought in this context).  
+The first pass is to match any 'map' names, and translate them to storage-format references. 
+
+For storage-format references, we keep a dictionary mapping all possible titles to the Index nodes that they reference (see `getTitleNodeDict()`).  To process a text ref, we will match the maximal title string within it, and then get the regex from the matched node to parse the rest of the ref. 
 
 
 ##Autocomplete
 As a person is typing, offer suggestions for completion of the reference.
-It looks like we can use the standard JQuery automcomplete -  http://api.jqueryui.com/autocomplete/ with the results of full_title_list() as source.
+It looks like we can use the standard JQuery autocomplete -  http://api.jqueryui.com/autocomplete/ with the results of `full_title_list()` as `source`.
 If we see that the source is too large to be workable, we can implement autocomplete based on a nested dictionary of names, which will give us quicker lookups. 
 
 # Rough Code
+Still to handle:
+* Map schemes
+* title schemes
+* default path (for, e.g., 'laws' section in Mishnah Torah)
+
 ```python
 def get_refs_in_string(st):
 	refs = []
@@ -38,24 +44,20 @@ def all_titles_regex(lang):
     combined = '|'.join(sorted(escaped, key=len, reverse=True)) #Match longer titles first
     return re.compile(combined)
 
-def full_title_list(lang):
-	titles = []
-	
-	for tree in getIndexForest(titleBased=True)
-		titles += _branchTitles(tree, lang)
-	return titles
-	
-def _branchTitles(node, lang):
-	"""Returns a list of string titles for this branch"""
-	mynames = [ title["text"] for title in node["titles"] if title["lang"] == lang and title["presentation"] != "alone"]
-	if node.hasChildren():
-		childnames = []
-		for child in node.children():
-			childnames += _branchTitles(child)
-		return [m + " " + c for m in mynames for c in childnames]	
-	else:
-		return mynames
+def full_title_list(lang): 
+    """ Returns a list of strings of all possible titles, including maps """
+    titles = getTitleNodeDict().keys()
+    titles.append(getMapDict().keys())
+    return titles
 
+def getMapDict():
+	""" Returns a dictionary of maps - {from: to} """
+	maps  = {}
+	for i in getIndexForest():
+		for map in i.maps:
+			maps[map.from] = map.to
+	returns maps	
+	
 def getIndexForest(titleBased = False):
 	"""
 	Returns a list of nodes.
@@ -66,14 +68,14 @@ def getIndexForest(titleBased = False):
 		...
 
 def getTitleNodeDict(lang):
-	"""Returns a dictionary of string titles and the nodes that they point to"""
+	"""
+	Returns a dictionary of string titles and the nodes that they point to.
+	This does not include any map names. 
+	"""
 	titleMap = {}
 	trees = getIndexForest(titleBased=True)
 	for tree in trees:
 		titleMap.update(_branchTitleNodeMap(tree, lang))
-	for tree in trees:
-		#todo: iterate through maps. 
-		# How do we treat specific, detail level maps in this context?  
 
 def _branchTitleNodeMap(node, lang, baseList = []):
 	"""
@@ -99,13 +101,6 @@ def regex_for_title(title, lang):
 	'''
 	node = getTitleNodeDict()[title]
 	return title + " " + node.regex()
-	
-	
-def index_name_tree(lang):
-	itree = {}
-	for i in IndexSet():
-		#build branch
-		#point to branch from all names
 ```
 
 # Structure of new Index records
