@@ -28,6 +28,7 @@ Still to handle:
 * Map schemes
 * title schemes
 * default path (for, e.g., 'laws' section in Mishnah Torah)
+* * Assumption: if a path 
 
 ```python
 def get_refs_in_string(st):
@@ -166,14 +167,15 @@ Required "name", optional "term_scheme"
      }
 
 ## Every Node
-Every nodes has either explicit titles or a reference to a shared title node.
-The string keys of nodes are not the titles - only explicit or shared "titles" nodes are used as titles. 
-Every "titles" list must have one and only one title marked a "primary" for each language present. 
-There must be an English title.
-The "presentation" field of a title indicates how it combines with earlier titles.  Possible values: 
-* "combined" - in referencing this node, earlier titles nodes are prepended to this one   (default)
-* "alone" - this node is reference by this title alone
-* "both" - this node is addressable both in a combined and a alone form. 
+* Every nodes has either explicit titles, a reference to a shared title node, or is marked 'default':True.
+* Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
+*The string keys of nodes are not the titles, they are keys for the storage format.  Only explicit or shared "titles" nodes are used as titles. 
+* Every "titles" list must have one and only one title marked a "primary" for each language present. 
+* There must be an English title.
+* The "presentation" field of a title indicates how it combines with earlier titles.  Possible values: 
+* * "combined" - in referencing this node, earlier titles nodes are prepended to this one   (default)
+* * "alone" - this node is reference by this title alone
+* * "both" - this node is addressable both in a combined and a alone form. 
 
 **explicit titles**
 
@@ -292,7 +294,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 #Odds and Ends
 * There are outliers in how texts are formatted.  E.g. in the Shulchan Aruch, the words of the R. Yosef Caro and of the Rema are presented within a single section (Sif), often trading back and forth more than once.  Many of these outliers can be addressed by creating a subclass of Index_Content_Node that deals with the peculiarities of the particular situation. 
 * Regarding using Regex to find one of many strings (http://stackoverflow.com/a/842871/213042). We may want to look into C based automata compiled regex. (http://code.google.com/p/re2/ with https://github.com/facebook/pyre2 or https://github.com/axiak/pyre2)
- 
+
 
 #Questions
 * "title" is now used as a primary key of Index.  With this refactor, what happens to the old "title" node?
@@ -301,7 +303,8 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 * Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
 * All the books in Rambam have the same structure.  Can we define that once and reference it?
 * Do we support references to intermediate structure nodes?  Should it be a matter of a boolean flag?
-* Delimeters between nodes.  Can we define just one, e.g. space?  Proliferation is a pain.
+* Delimiters between nodes.  Can we define just one, e.g. space? Probably not. Proliferation is a pain.
+* chained default? theoretically possible, but has weird possibilities?
 
 #Examples
 ##Job
