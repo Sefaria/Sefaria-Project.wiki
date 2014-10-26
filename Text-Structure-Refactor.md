@@ -144,7 +144,11 @@ The "presentation" field of a title indicates how it combines with earlier title
           pass
 
      class Index_Node(object):
-          pass
+          def children():
+              pass
+        
+          def hasChildren():
+              pass
 
      class Index_Structure_Node(Index_Node):
           pass
