@@ -153,7 +153,8 @@ The root node can be a structure node or a content node.  It always has 'categor
 * "maps": <list, map nodes>
 
 *map_scheme nodes:*
-Required "name", optional "term_scheme"
+* "name": <string, required>
+* "term_scheme": <string, optional, points to term scheme name>
 
      {
        "name": "Parsha" 
