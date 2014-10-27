@@ -155,21 +155,21 @@ The root node can be a structure node or a content node.  It always has 'categor
 *map_scheme nodes:*
 * "name": <string, required>
 * "term_scheme": <string, optional, points to term scheme name>
-
-     {
-       "name": "Parsha" 
-       "term_scheme": "Parsha"
-     }
-
+```
+{
+   "name": "Parsha" 
+   "term_scheme": "Parsha"
+}
+```
 *map nodes:*
-
-     {
-       "from": <string>
-       "to": <ref>
-       "map_scheme": <optional map_scheme>
-       "order": <optional integer>
-     }
-
+```
+{
+   "from": <string>
+   "to": <ref>
+   "map_scheme": <optional map_scheme>
+   "order": <optional integer>
+}
+```
 ## Every Node
 * Every nodes has either explicit titles, a reference to a shared title node, or is marked 'default':True.
 * Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
