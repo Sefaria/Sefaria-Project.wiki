@@ -26,9 +26,6 @@ If we see that the source is too large to be workable, we can implement autocomp
 [Full Size Image](http://i.imgur.com/T1ZKtGP.png)
 
 # Rough Code
-Still to handle:
-* Map schemes
-* title schemes
 
 ```python
 def get_refs_in_string(st):
@@ -56,9 +53,8 @@ def getMapDict():
 	""" Returns a dictionary of maps - {from: to} """
 	maps  = {}
 	for i in getIndexForest(): 
-		for map in i.maps:  # simple maps
+		for map in i.getMapNodes():  # both simple maps & those derived from term schemes
 			maps[map.from] = map.to
-		for mscheme in i.m
 	returns maps	
 	
 def getIndexForest(titleBased = False):
@@ -86,9 +82,14 @@ def _branchTitleNodeMap(node, lang, baseList = []):
 	:param baseList: list of starting strings that lead to this node
 	"""
 	titleMap = {}
-
-	nodeTitleList = [baseName + " " + title["text"] for baseName in baseList for title in node.titles if title["lang"] == lang and title["presentation"] != "alone"]
 	thisnode = node
+
+        if node.hasTitleScheme():
+                thisNodeTitles = node.getSchemeTitles(lang)
+        else:
+                thisNodeTitles = [title["text"] for title in node.titles if title["lang"] == lang and title["presentation"] != "alone"]
+
+        nodeTitleList = [baseName + " " + title for baseName in baseList for title in thisNodeTitles]
  
 	if node.hasChildren():
 		for child in node.children():
