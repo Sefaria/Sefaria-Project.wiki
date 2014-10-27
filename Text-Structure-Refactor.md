@@ -4,10 +4,6 @@ Currently, all texts are stored as Jagged Arrays.  The goals of the text structu
 * support overlapping reference schemas that differ from storage format
 * support named sections (intrinsic or extrinsic)
 
-# Object Model
-![](http://i.imgur.com/T1ZKtGP.png)
-[Full Size Image](http://i.imgur.com/T1ZKtGP.png)
-
 # Use cases
 ##Recognize complete Ref in a text
 The function `get_refs_in_string(st)` returns a list of valid string refs found within a text.  
@@ -26,6 +22,10 @@ For storage-format references, we keep a dictionary mapping all possible titles 
 As a person is typing, offer suggestions for completion of the reference.
 It looks like we can use the standard JQuery autocomplete -  http://api.jqueryui.com/autocomplete/ with the results of `full_title_list()` as `source`.
 If we see that the source is too large to be workable, we can implement autocomplete based on a nested dictionary of names, which will give us quicker lookups. 
+
+# Object Model
+![](http://i.imgur.com/T1ZKtGP.png)
+[Full Size Image](http://i.imgur.com/T1ZKtGP.png)
 
 # Rough Code
 Still to handle:
@@ -111,7 +111,7 @@ def regex_for_title(title, lang):
 	return title + " " + node.regex()
 ```
 
-# Structure of new Index records
+# Storage Format of new Index records
 Text structures are trees made up of nodes.  A nodes can be a structure node or a content node, not both. 
 
 ## Structure Node
