@@ -243,21 +243,18 @@ Required "name", optional "term_scheme"
 # Python Classes used to represent structure trees
 ## Node types
 
-     class Index_Tree(object):
-          pass
 
      class Index_Node(object):
-          def children():
-              pass
-        
+          def getChildren():
           def hasChildren():
-              pass
+          def getParent():
+          def getPhysicalPath():
 
      class Index_Structure_Node(Index_Node):
-          pass
+          
 
      class Index_Content_Node(Index_Node):
-          pass
+          def getRegex():
      
      class Node_JaggedArray(Index_Content_Node):
           def __init__(depth, address_types, section_names):
