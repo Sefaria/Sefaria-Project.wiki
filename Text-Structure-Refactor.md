@@ -5,7 +5,8 @@ Currently, all texts are stored as Jagged Arrays.  The goals of the text structu
 * support named sections (intrinsic or extrinsic)
 
 # Object Model
-![http://i.imgur.com/T1ZKtGP.png](http://i.imgur.com/T1ZKtGP.png)
+![](http://i.imgur.com/T1ZKtGP.png)
+[Full Size Image](http://i.imgur.com/T1ZKtGP.png)
 
 # Use cases
 ##Recognize complete Ref in a text
