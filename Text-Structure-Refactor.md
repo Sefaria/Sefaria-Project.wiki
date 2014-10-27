@@ -29,11 +29,6 @@ If we see that the source is too large to be workable, we can implement autocomp
 Still to handle:
 * Map schemes
 * title schemes
-* default path (for, e.g., 'laws' section in Mishnah Torah)
-   * Map from bare title to node goes to default child
-   * regex matches proceed from default child 
-   * special case of bare title match returns parent
-
 
 ```python
 def get_refs_in_string(st):
@@ -44,6 +39,7 @@ def get_refs_in_string(st):
 		ref_match = title_re.match(st[match.start():])
 		if ref_match:
 			refs.append(ref_match.group())
+	return refs
 
 def all_titles_regex(lang):
     escaped = map(re.escape, full_title_list(lang))
@@ -59,9 +55,10 @@ def full_title_list(lang):
 def getMapDict():
 	""" Returns a dictionary of maps - {from: to} """
 	maps  = {}
-	for i in getIndexForest():
-		for map in i.maps:
+	for i in getIndexForest(): 
+		for map in i.maps:  # simple maps
 			maps[map.from] = map.to
+		for mscheme in i.m
 	returns maps	
 	
 def getIndexForest(titleBased = False):
@@ -82,6 +79,7 @@ def getTitleNodeDict(lang):
 	trees = getIndexForest(titleBased=True)
 	for tree in trees:
 		titleMap.update(_branchTitleNodeMap(tree, lang))
+	return titleMap
 
 def _branchTitleNodeMap(node, lang, baseList = []):
 	"""
@@ -90,13 +88,17 @@ def _branchTitleNodeMap(node, lang, baseList = []):
 	titleMap = {}
 
 	nodeTitleList = [baseName + " " + title["text"] for baseName in baseList for title in node.titles if title["lang"] == lang and title["presentation"] != "alone"]
-	for title in nodeTitleList:  # This establishes direct references to this node.
-		titleMap[title] = node 
-
+	thisnode = node
+ 
 	if node.hasChildren():
 		for child in node.children():
-			#todo: catch the case here where titles are only 'alone' prune those branches from combined titles
-			titleMap.update(_branchTitleNodeMap(child, land, nodeTitleList)
+			if child.isDefault():
+				thisnode = child
+			if not child.isOnlyRootTitle():
+			        titleMap.update(_branchTitleNodeMap(child, land, nodeTitleList)
+
+	for title in nodeTitleList:
+		titleMap[title] = thisnode
 
 	return titleMap
 			
@@ -252,6 +254,8 @@ The root node can be a structure node or a content node.  It always has 'categor
           def hasChildren():
           def getParent():
           def getPhysicalPath():
+          def isDefault():
+          def isOnlyRootTitle(lang): # Does this node only have 'alone' representations?
 
      class Index_Structure_Node(Index_Node):
           
@@ -305,7 +309,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 * For the sake of presentation on the TOC - To what depth do we present?  Do we stop at the root?  Different for different books?  
 * Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
 * All the books in Rambam have the same structure.  Can we define that once and reference it?
-* Do we support references to intermediate structure nodes?  Should it be a matter of a boolean flag?
+* Do we support references to intermediate structure nodes?  Should it be a matter of a boolean flag? What about references to nodes that have a default child?
 * Delimiters between nodes.  Can we define just one, e.g. space? Probably not. Proliferation is a pain.
 * chained default? theoretically possible, but has weird possibilities?
 
