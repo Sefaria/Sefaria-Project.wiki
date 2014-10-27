@@ -1,8 +1,6 @@
-Currently, all texts are stored as Jagged Arrays.  The goals of the text structure refactor are to:
-* support introductions
-* support sections with different structures
-* support overlapping reference schemas that differ from storage format
-* support named sections (intrinsic or extrinsic)
+Currently, all texts are stored as Jagged Arrays.  
+
+The goal of the text structure refactor is to support more complex text formats, including introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, and named sections (intrinsic or extrinsic)
 
 # Use cases
 ##Recognize complete Ref in a text
