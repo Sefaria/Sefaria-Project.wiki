@@ -313,6 +313,13 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 * Do we support references to intermediate structure nodes?  Should it be a matter of a boolean flag? What about references to nodes that have a default child?
 * Delimiters between nodes.  Can we define just one, e.g. space? Probably not. Proliferation is a pain.
 * chained default? theoretically possible, but has weird possibilities?
+* Do nodes that have title 'alone' get shown on TOC? If so - they need categories.  
+
+#What has to change on the client level:
+* In TOC and texts page - counts api
+* Next / Prev 
+* Change building of TOC and/or make a book TOC page
+
 
 #Examples
 ##Job
