@@ -319,7 +319,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 * In TOC and texts page - counts api
 * Next / Prev 
 * Change building of TOC and/or make a book TOC page
-
+* Text browser on source sheet & discussion page
 
 #Examples
 ##Job
