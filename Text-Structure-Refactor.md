@@ -414,7 +414,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 ### Index Record
 (Note: all the "titles" fields haven't been filled out in this example)
 ```
-foo = {
+{
     "titles": [
         {
             "lang": "en",
