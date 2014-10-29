@@ -22,8 +22,8 @@ It looks like we can use the standard JQuery autocomplete -  http://api.jqueryui
 If we see that the source is too large to be workable, we can implement autocomplete based on a nested dictionary of names, which will give us quicker lookups. 
 
 # Object Model
-![](http://i.imgur.com/T1ZKtGP.png)
-[Full Size Image](http://i.imgur.com/T1ZKtGP.png)
+![](http://i.imgur.com/U3fMVqA.png)
+[Full Size Image](http://i.imgur.com/U3fMVqA.png)
 
 # Rough Code
 
@@ -115,6 +115,24 @@ def regex_for_title(title, lang):
 # Storage Format of new Index records
 Text structures are trees made up of nodes.  A nodes can be a structure node or a content node, not both. 
 
+## Index Record and Root Node
+The index record has attributes:
+* "categories": <list, required>
+* "schema": <required, structure or content node>
+* "order"  <integer, optional>
+* "mapSchemes": <list, optional, termScheme nodes>
+* "maps": <list, optional, map nodes>
+
+*map nodes:*
+```
+{
+   "from": <string>
+   "to": <ref>
+   "map_scheme": <optional map_scheme>
+   "order": <optional integer>
+}
+```
+
 ## Structure Node
 A structure node has two required members:
 * "order": An ordered list of strings - the string keys of the nodes under this node.
@@ -150,31 +168,6 @@ A structure node has two required members:
      	}
      }
 
-## Root Node
-The root node can be a structure node or a content node.  It always has 'categories' and may have 'order'
-* "categories": <list, required>
-* "order"  <integer, optional>
-* "mapSchemes": <list, mapScheme nodes>
-* "maps": <list, map nodes>
-
-*map_scheme nodes:*
-* "name": <string, required>
-* "term_scheme": <string, optional, points to term scheme name>
-```
-{
-   "name": "Parsha" 
-   "term_scheme": "Parsha"
-}
-```
-*map nodes:*
-```
-{
-   "from": <string>
-   "to": <ref>
-   "map_scheme": <optional map_scheme>
-   "order": <optional integer>
-}
-```
 ## Every Node
 * Every nodes has either explicit titles, a reference to a shared title node, or is marked 'default':True.
 * Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
@@ -358,7 +351,16 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 ###Complete New Index Record
 
      {
-           "titles" : [
+       "order" : [ 
+            29, 
+            3
+       ],
+       "categories" : [ 
+            "Tanach", 
+            "Writings"
+       ]
+       "schema": {
+          "titles" : [
             { 
      	      "lang": "en",
               "text": "Job",
@@ -373,22 +375,15 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
               "text": "איוב",
               "primary": true
             }
-           ]
-           "nodeType": "JaggedArray"
-           "nodeParameters": {
+          ]
+          "nodeType": "JaggedArray"
+          "nodeParameters": {
                  "depth": 2, 
                  "addressTypes": ["Integer","Integer"], 
                  "sectionNames": ["Chapter","Verse"],
                  "lengths": [42, 1070]
-           }
-          "order" : [ 
-               29, 
-               3
-          ],
-          "categories" : [ 
-               "Tanach", 
-               "Writings"
-          ]
+          }
+        }
      }
 
 ##Talmud Shabbat - nodeType and nodeParameters
@@ -415,7 +410,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
            }
      }
 
-## Mishna Torah - structure nodes
+## Mishna Torah - schema nodes
 ### Index Record
 (Note: all the "titles" fields haven't been filled out in this example)
 
