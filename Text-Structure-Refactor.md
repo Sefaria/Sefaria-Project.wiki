@@ -169,7 +169,7 @@ A structure node has two required members:
      }
 
 ## Every Node
-* Every nodes has either explicit titles, a reference to a shared title node, or is marked 'default':True.
+* Every nodes has either explicit titles, a reference to a term node, or is marked 'default':True.
 * Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
 *The string keys of nodes are not the titles, they are keys for the storage format.  Only explicit or shared "titles" nodes are used as titles. 
 * Every "titles" list must have one and only one title marked a "primary" for each language present. 
@@ -212,13 +212,13 @@ A structure node has two required members:
 
 # Shared Titles
 
-## Record: SharedTitleScheme
+## Record: TermScheme
 
      {
       "name": "Parsha"
      }
 
-## Record: SharedTitle
+## Record: Term
 
      {
       "name": "Noah", 
