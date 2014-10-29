@@ -134,16 +134,14 @@ The index record has attributes:
 ```
 
 ## Structure Node
-A structure node has two required members:
-* "order": An ordered list of strings - the string keys of the nodes under this node.
-* "nodes": A dictionary of the nodes under this node.  
+A structure node has one required members:
+* "nodes":  An ordered list of dictionaries: the nodes under this node.  
 
     	{
-    		"order" : ["node 1", "node 2"]
-    		"nodes" : {
-    			"node 1": { <structure or content node...> }
-    			"node 2": { <structure or content node...> }
-    		}
+    		"nodes" : [
+    			{ <structure or content node...> }
+    			{ <structure or content node...> }
+    		]
     	}
 
 ## Content Node
@@ -169,6 +167,8 @@ A structure node has two required members:
      }
 
 ## Every Node
+* every node, except for the root node, has a 'key' field.  
+The 'key' field is what is used in the version document as the key to the node
 * Every nodes has either explicit titles, a reference to a term node, or is marked 'default':True.
 * Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
 *The string keys of nodes are not the titles, they are keys for the storage format.  Only explicit or shared "titles" nodes are used as titles. 
@@ -413,156 +413,168 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 ## Mishna Torah - schema nodes
 ### Index Record
 (Note: all the "titles" fields haven't been filled out in this example)
+```
+foo = {
+    "titles": [
+        {
+            "lang": "en",
+            "text": "Mishna Torah",
+            "primary": True
+        },
+        {
+            "lang": "en",
+            "text": "Rambam"
+        },
+        {
+            "lang": "he",
+            "text": "משנה תורה",
+            "primary": True
+        }
+    ],
+    "nodes": [
+        {
+            "key": "Introduction",
+            "titles": [
+                {
+                    "lang": "en",
+                    "text": "Introduction",
+                    "primary": True
+                },
+                {
+                    "lang": "he",
+                    "text": "הקדמה",
+                    "primary": True
+                }
+            ],
+            "nodes": [
+                {
+                    "key": "Transmission",
+                    "nodeType": "JaggedArray",
+                    "nodeParameters": {
+                        "depth": 1,
+                        "addressTypes": ["Integer"],
+                        "sectionNames": ["Paragraph"]
+                    }
+                },
+                {
+                    "key": "List of Positive Mitzvot",
+                    "nodeType": "JaggedArray",
+                    "nodeParameters": {
+                        "depth": 1,
+                        "addressTypes": ["Integer"],
+                        "sectionNames": ["Mitzvah"]
+                    }
+                },
+                {
+                    "key": "List of Negative Mitzvot",
+                    "nodeType": "JaggedArray",
+                    "nodeParameters": {
+                        "depth": 1,
+                        "addressTypes": ["Integer"],
+                        "sectionNames": ["Mitzvah"]
+                    }
+                }
+            ]
 
-     {
-          "titles": [
-            { 
-     	      "lang": "en",
-              "text": "Mishna Torah",
-              "primary": true
-            },
-            { 
-     	      "lang": "en",
-              "text": ""Rambam""
-            },          
-            {
-              "lang": "he", 
-              "text": "משנה תורה",
-              "primary": true
-            }
-          ]
-          "order": ["Introduction", "Sefer Mada", "Sefer Ahava", ...],
-          "nodes": {
-                 "Introduction": {
-                       "titles": [
-                         { 
-                         "lang": "en",
-                         "text": "Introduction",
-                         "primary": true
-                          },         
-                         {
-                         "lang": "he", 
-                         "text": "הקדמה",
-                         "primary": true
-                         }
-                       ]
-                       "order" : ["Transmission", "List of Positive Mitzvot", "List of Negative Mitzvot"],
-                       "nodes" : {
-                              "Transmission": {
-                                    "nodeType": "JaggedArray"
-                                    "nodeParameters": {
-                                          "depth": 1, 
-                                          "addressTypes": ["Integer"], 
-                                          "sectionNames": ["Paragraph"]
-                                    }
-                              },
-                              "List of Positive Mitzvot": {
-                                    "nodeType": "JaggedArray"
-                                    "nodeParameters": {
-                                          "depth": 1, 
-                                          "addressTypes": ["Integer"], 
-                                          "sectionNames": ["Mitzvah"]
-                                    }
-                              },
-                              "List of Negative Mitzvot": {
-                                    "nodeType": "JaggedArray"
-                                    "nodeParameters": {
-                                          "depth": 1, 
-                                          "addressTypes": ["Integer"], 
-                                          "sectionNames": ["Mitzvah"]
-                                    }
-                              }
-                       }
-                 },
-                 "Sefer Mada": {
-                       "order": ["Foundations of the Torah", "Human Dispositions", "Torah Study", "Foreign Worship and Customs of the Nations", "Repentance"],
-                       "nodes": {
-                              "Foundations of the Torah": { 
-                                    "order": ["Introduction", "Laws"]
-                                    "nodes": {
-                                          "Introduction": {
-                                                "nodeType": "String"
-                                          },
-                                          "Laws": {
-                                                "nodeType": "JaggedArray"
-                                                "nodeParameters": {
-                                                       "depth": 2, 
-                                                       "addressTypes": ["Integer","Integer"], 
-                                                       "sectionNames": ["Chapter","Law"]
-                                                }
-                                          }
-                                    }
-                              }, 
-                              "Human Dispositions": { 
-                                    "order": ["Introduction", "Laws"]
-                                    "nodes": {
-                                          "Introduction": {
-                                                "nodeType": "String"
-                                          },
-                                          "Laws": {
-                                                "nodeType": "JaggedArray"
-                                                "nodeParameters": {
-                                                       "depth": 2, 
-                                                       "addressTypes": ["Integer","Integer"], 
-                                                       "sectionNames": ["Chapter","Law"]
-                                                }
-                                          }
-                                    }
-                              }, 
-                              "Torah Study": { 
-                                    "order": ["Introduction", "Laws"]
-                                    "nodes": {
-                                          "Introduction": {
-                                                "nodeType": "String"
-                                          },
-                                          "Laws": {
-                                                "nodeType": "JaggedArray"
-                                                "nodeParameters": {
-                                                       "depth": 2, 
-                                                       "addressTypes": ["Integer","Integer"], 
-                                                       "sectionNames": ["Chapter","Law"]
-                                                }
-                                          }
-                                    }
-                              }, 
-                              "Foreign Worship and Customs of the Nations": { 
-                                    "order": ["Introduction", "Laws"]
-                                    "nodes": {
-                                          "Introduction": {
-                                                "nodeType": "String"
-                                          },
-                                          "Laws": {
-                                                "nodeType": "JaggedArray"
-                                                "nodeParameters": {
-                                                       "depth": 2, 
-                                                       "addressTypes": ["Integer","Integer"], 
-                                                       "sectionNames": ["Chapter","Law"]
-                                                }
-                                          }
-                                    }
-                              }, 
-                              "Repentance":  { 
-                                    "order": ["Introduction", "Laws"]
-                                    "nodes": {
-                                          "Introduction": {
-                                                "nodeType": "String"
-                                          },
-                                          "Laws": {
-                                                "nodeType": "JaggedArray"
-                                                "nodeParameters": {
-                                                       "depth": 2, 
-                                                       "addressTypes": ["Integer","Integer"], 
-                                                       "sectionNames": ["Chapter","Law"]
-                                                }
-                                          }
-                                    }
-                              }
-                       }
-                 },
-                 ...
-           }
-     }
-
+        },
+        {
+            "key": "Sefer Mada",
+            "nodes": [
+                {
+                    "key": "Foundations of the Torah",
+                    "nodes": [
+                        {
+                            "key": "Introduction",
+                            "nodeType": "String"
+                        },
+                        {
+                            "key": "Laws",
+                            "nodeType": "JaggedArray",
+                            "nodeParameters": {
+                                "depth": 2,
+                                "addressTypes": ["Integer", "Integer"],
+                                "sectionNames": ["Chapter", "Law"]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "key": "Human Dispositions",
+                    "nodes": [
+                        {
+                            "key": "Introduction",
+                            "nodeType": "String"
+                        },
+                        {
+                            "key": "Laws",
+                            "nodeType": "JaggedArray",
+                            "nodeParameters": {
+                                "depth": 2,
+                                "addressTypes": ["Integer", "Integer"],
+                                "sectionNames": ["Chapter", "Law"]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "key": "Torah Study",
+                    "nodes": [
+                        {
+                            "key": "Introduction",
+                            "nodeType": "String"
+                        },
+                        {
+                            "key": "Laws",
+                            "nodeType": "JaggedArray",
+                            "nodeParameters": {
+                                "depth": 2,
+                                "addressTypes": ["Integer", "Integer"],
+                                "sectionNames": ["Chapter", "Law"]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "key": "Foreign Worship and Customs of the Nations",
+                    "nodes": [
+                        {
+                            "key": "Introduction",
+                            "nodeType": "String"
+                        },
+                        {
+                            "key": "Laws",
+                            "nodeType": "JaggedArray",
+                            "nodeParameters": {
+                                "depth": 2,
+                                "addressTypes": ["Integer", "Integer"],
+                                "sectionNames": ["Chapter", "Law"]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "key": "Repentance",
+                    "nodes": [
+                        {
+                            "key": "Introduction",
+                            "nodeType": "String"
+                        },
+                        {
+                            "key": "Laws",
+                            "nodeType": "JaggedArray",
+                            "nodeParameters": {
+                                "depth": 2,
+                                "addressTypes": ["Integer", "Integer"],
+                                "sectionNames": ["Chapter", "Law"]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
 ### Version Record text content
 
      {
