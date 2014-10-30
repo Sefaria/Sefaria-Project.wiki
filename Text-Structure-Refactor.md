@@ -299,6 +299,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 
 #Questions
 * "title" is now used as a primary key of Index.  With this refactor, what happens to the old "title" node?
+     * proposal: keep title node on Index record, but use it only as key.  Copy the current title to the 'default' title of the root structure node. 
 * What of "Commentary" Index records? 
 * For the sake of presentation on the TOC - To what depth do we present?  Do we stop at the root?  Different for different books?  
 * Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
