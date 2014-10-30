@@ -413,7 +413,6 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 
 ## Mishna Torah - schema nodes
 ### Index Record
-(Note: all the "titles" fields haven't been filled out in this example)
 ```
 {
     "titles": [
@@ -450,6 +449,13 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
             "nodes": [
                 {
                     "key": "Transmission",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "Transmission",
+                        "primary": True
+                        }
+                    ],
                     "nodeType": "JaggedArrayNode",
                     "nodeParameters": {
                         "depth": 1,
@@ -459,6 +465,13 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "List of Positive Mitzvot",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "List of Positive Mitzvot",
+                        "primary": True
+                        }
+                    ],
                     "nodeType": "JaggedArrayNode",
                     "nodeParameters": {
                         "depth": 1,
@@ -468,6 +481,13 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "List of Negative Mitzvot",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "List of Negative Mitzvot",
+                        "primary": True
+                        }
+                    ],
                     "nodeType": "JaggedArrayNode",
                     "nodeParameters": {
                         "depth": 1,
@@ -480,16 +500,38 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
         },
         {
             "key": "Sefer Mada",
+            "titles": [
+                {
+                "lang": "en",
+                "text": "Sefer Mada",
+                "primary": True
+                }
+            ],
             "nodes": [
                 {
                     "key": "Foundations of the Torah",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "Foundations of the Torah",
+                        "primary": True
+                        }
+                    ],
                     "nodes": [
                         {
                             "key": "Introduction",
+                            "titles": [
+                                {
+                                "lang": "en",
+                                "text": "Introduction",
+                                "primary": True
+                                }
+                            ],
                             "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
+                            "default": True,
                             "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
@@ -501,13 +543,28 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "Human Dispositions",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "Human Dispositions",
+                        "primary": True
+                        }
+                    ],
                     "nodes": [
                         {
                             "key": "Introduction",
+                            "titles": [
+                                {
+                                "lang": "en",
+                                "text": "Introduction",
+                                "primary": True
+                                }
+                            ],
                             "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
+                            "default": True,
                             "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
@@ -519,13 +576,28 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "Torah Study",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "Torah Study",
+                        "primary": True
+                        }
+                    ],
                     "nodes": [
                         {
                             "key": "Introduction",
+                            "titles": [
+                                {
+                                "lang": "en",
+                                "text": "Introduction",
+                                "primary": True
+                                }
+                            ],
                             "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
+                            "default": True,
                             "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
@@ -537,13 +609,28 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "Foreign Worship and Customs of the Nations",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "Foreign Worship and Customs of the Nations",
+                        "primary": True
+                        }
+                    ],
                     "nodes": [
                         {
                             "key": "Introduction",
+                            "titles": [
+                                {
+                                "lang": "en",
+                                "text": "Introduction",
+                                "primary": True
+                                }
+                            ],
                             "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
+                            "default": True,
                             "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
@@ -555,13 +642,28 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "Repentance",
+                    "titles": [
+                        {
+                        "lang": "en",
+                        "text": "Repentance",
+                        "primary": True
+                        }
+                    ],
                     "nodes": [
                         {
                             "key": "Introduction",
+                            "titles": [
+                                {
+                                "lang": "en",
+                                "text": "Introduction",
+                                "primary": True
+                                }
+                            ],
                             "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
+                            "default": True,
                             "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
