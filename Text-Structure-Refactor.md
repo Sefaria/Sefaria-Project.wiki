@@ -171,7 +171,7 @@ A structure node has one required members:
 The 'key' field is what is used in the version document as the key to the node
 * Every nodes has either explicit titles, a reference to a term node, or is marked 'default':True.
 * Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
-*The string keys of nodes are not the titles, they are keys for the storage format.  Only explicit or shared "titles" nodes are used as titles. 
+* The string keys of nodes are not the titles, they are keys for the storage format.  Only explicit or shared "titles" nodes are used as titles. 
 * Every "titles" list must have one and only one title marked a "primary" for each language present. 
 * There must be an English title.
 * The "presentation" field of a title indicates how it combines with earlier titles.  Possible values: 
