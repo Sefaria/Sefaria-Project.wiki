@@ -157,7 +157,7 @@ A structure node has one required members:
 **Jagged Array example:**
 
      {
-     	"nodeType": "JaggedArray",`
+     	"nodeType": "JaggedArrayNode",`
      	"nodeParameters": {
      		"depth": 2,
      		"addressTypes": ["Integer","Integer"],
@@ -257,7 +257,7 @@ The 'key' field is what is used in the version document as the key to the node
      class Index_Content_Node(Index_Node):
           def getRegex():
      
-     class Node_JaggedArray(Index_Content_Node):
+     class JaggedArrayNode(Index_Content_Node):
           def __init__(depth, address_types, section_names):
                """
                depth: Integer depth of this JaggedArray
@@ -266,7 +266,7 @@ The 'key' field is what is used in the version document as the key to the node
                """
                pass
 
-     class Node_String(Index_Content_Node):
+     class StringNode(Index_Content_Node):
           pass
 
 ## Addressing Schemes
@@ -376,8 +376,8 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
               "text": "איוב",
               "primary": true
             }
-          ]
-          "nodeType": "JaggedArray"
+          ],
+          "nodeType": "JaggedArrayNode",
           "nodeParameters": {
                  "depth": 2, 
                  "addressTypes": ["Integer","Integer"], 
@@ -390,7 +390,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 ##Talmud Shabbat - nodeType and nodeParameters
 
      {
-           "nodeType": "JaggedArray"
+           "nodeType": "JaggedArrayNode"
            "nodeParameters": {
                  "depth": 2, 
                  "addressTypes": ["BavliDafAmud","Integer"], 
@@ -403,7 +403,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 ##Jerusalem Talmud Shabbat - nodeType and nodeParameters
 
      {
-           "nodeType": "JaggedArray"
+           "nodeType": "JaggedArrayNode"
            "nodeParameters": {
                  "depth": 2, 
                  "addressTypes": ["YerushalmiDafAmud","Integer"], 
@@ -450,7 +450,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
             "nodes": [
                 {
                     "key": "Transmission",
-                    "nodeType": "JaggedArray",
+                    "nodeType": "JaggedArrayNode",
                     "nodeParameters": {
                         "depth": 1,
                         "addressTypes": ["Integer"],
@@ -459,7 +459,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "List of Positive Mitzvot",
-                    "nodeType": "JaggedArray",
+                    "nodeType": "JaggedArrayNode",
                     "nodeParameters": {
                         "depth": 1,
                         "addressTypes": ["Integer"],
@@ -468,7 +468,7 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                 },
                 {
                     "key": "List of Negative Mitzvot",
-                    "nodeType": "JaggedArray",
+                    "nodeType": "JaggedArrayNode",
                     "nodeParameters": {
                         "depth": 1,
                         "addressTypes": ["Integer"],
@@ -486,11 +486,11 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                     "nodes": [
                         {
                             "key": "Introduction",
-                            "nodeType": "String"
+                            "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
-                            "nodeType": "JaggedArray",
+                            "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
                                 "addressTypes": ["Integer", "Integer"],
@@ -504,11 +504,11 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                     "nodes": [
                         {
                             "key": "Introduction",
-                            "nodeType": "String"
+                            "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
-                            "nodeType": "JaggedArray",
+                            "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
                                 "addressTypes": ["Integer", "Integer"],
@@ -522,11 +522,11 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                     "nodes": [
                         {
                             "key": "Introduction",
-                            "nodeType": "String"
+                            "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
-                            "nodeType": "JaggedArray",
+                            "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
                                 "addressTypes": ["Integer", "Integer"],
@@ -540,11 +540,11 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                     "nodes": [
                         {
                             "key": "Introduction",
-                            "nodeType": "String"
+                            "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
-                            "nodeType": "JaggedArray",
+                            "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
                                 "addressTypes": ["Integer", "Integer"],
@@ -558,11 +558,11 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
                     "nodes": [
                         {
                             "key": "Introduction",
-                            "nodeType": "String"
+                            "nodeType": "StringNode"
                         },
                         {
                             "key": "Laws",
-                            "nodeType": "JaggedArray",
+                            "nodeType": "JaggedArrayNode",
                             "nodeParameters": {
                                 "depth": 2,
                                 "addressTypes": ["Integer", "Integer"],
