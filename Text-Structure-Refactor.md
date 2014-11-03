@@ -122,6 +122,7 @@ The index record has attributes:
 * "order"  <integer, optional>
 * "mapSchemes": <list, optional, termScheme nodes>
 * "maps": <list, optional, map nodes>
+* "title": <string, required> - This legacy field is the PK of the Index record.  It's value should be identical to the 'key' field of the root node.
 
 *map nodes:*
 ```
@@ -167,7 +168,7 @@ A structure node has one required members:
      }
 
 ## Every Node
-* every node, except for the root node, has a 'key' field.  
+* every node has a 'key' field.   The 'key' field of the root node has identical value to the 'title' field of its Index record. 
 The 'key' field is what is used in the version document as the key to the node
 * Every nodes has either explicit titles, a reference to a term node, or is marked 'default':True.
 * Only one content node among siblings may be marked as default.  If the title points to the parent structure node, reference interpretation continues with the default.  (e.g. a reference - "Mishnah Torah, Foundations of the Law 5:7", gets mapped to ["Mishnah Torah"]["Foundations of the Law"]["Laws"][5][7].  The ["Laws"] is implied but not explicit. It gets added in to distinguish from its sibling node ["introduction"].)  
@@ -299,8 +300,9 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 
 #Questions
 * "title" is now used as a primary key of Index.  With this refactor, what happens to the old "title" node?
-     * proposal: keep title node on Index record, but use it only as key.  Copy the current title to the 'default' title of the root structure node. 
-* What of "Commentary" Index records? 
+     * keep title node on Index record, but use it only as key.  Copy the current title to the 'default' title of the root structure node and to it's 'key' field. 
+* What of "Commentary" Index records?
+     * Leave as is
 * For the sake of presentation on the TOC - To what depth do we present?  Do we stop at the root?  Different for different books?  
 * Structure nodes don't have names yet.  E.g. How do I know that Sefer Mada is a book, or section, or whatever?
 * All the books in Rambam have the same structure.  Can we define that once and reference it?
