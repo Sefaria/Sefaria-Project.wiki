@@ -11,7 +11,7 @@
 * Current [[Textual Projects]]
 
 ### Developers
-* Documentation for our [[API]]
+* [[API Documentation]]
 * The [[Command-Line-Interface]]
 * A bit about [[testing]]
 * [[Parsing Projects]]
