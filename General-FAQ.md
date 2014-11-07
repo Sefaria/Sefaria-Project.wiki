@@ -1,13 +1,13 @@
 ### What’s with the name?
 Something old, something new—just like what we’re developing. Sefaria comes from the Hebrew root Sefer (a scroll or book), playing off of the Hebrew word Sifria (library), while at the same time evoking something new. We hope Sefaria will allow more people around the world to explore the world of Jewish texts.
 
-### Do you have the text I'm looking for?
-
 ### Can I trust that texts and translations on Sefaria are accurate?
 Sefaria is completely transparent about where our texts come from and who was involved in bringing them online. For any text you can see which people were involved in copying, editing or translating, and for every person you can see their complete history of activity on Sefaria. To get this project off the ground, we do not currently require that new texts or translations be formally reviewed before becoming visible on the site. Soon, however, that won’t be the case. We are working now on designing and building a review process to help ensure that all of our texts are vetted and of the highest quality.
 
 ### What if two people can’t agree on how to translate a text?
 Let them disagree! Sefaria is built to support multiple translations of each text and to make it easy for anyone to move between, or compare, different ways of translating. The translation we show you by default may be determined by its popularity, how favorably it’s been reviewed or (eventually) according to what fits with the personal preferences you’ve indicated to Sefaria.
+
+### Do you have the text I'm looking for?
 
 ### May I copy the English Talmuud from Soncino / halakha.com / Come & Hear?
 
@@ -16,12 +16,12 @@ Sefaria is a non-commercial project, supported by donations from individuals and
 
 ### Can I print your texts or reuse them my website?
 
-## Are you trying to put book publishers out of business?
+### Are you trying to put book publishers out of business?
 No. Because of our people’s quirky weekend and holiday reading habits, there will always be a place for printed books in the Jewish tradition. Our goal is to increase the total number of people who are interested in Jewish texts. That’s something we think publishers will be happy to see happen.
 
 ### Do you have a mobile app? 
 
-## It seems like Sefaria is missing a lot of texts. When will it be complete?
+### It seems like Sefaria is missing a lot of texts. When will it be complete?
 Sefaria is an ambitious project and will take many years to complete. Our scope is huge, but it isn’t infinite. What we’re thinking of as the core Jewish canon comprises around 1,000 texts. How long it will take us to get through these texts depends on two factors: (1) how many volunteers rise to the challenge and decide to contribute, and (2) how many people or institutions with existing texts and translations decide that Sefaria is a project they want to participate in. It’s currently too early to know for sure how these two factors will play out over the coming years.
 
 ### Will modern commentaries be included in Sefaria?
