@@ -34,23 +34,18 @@ You may be able to look up connections in resources like the Torah Temimah, or y
 
 There are many types of connections we're looking for:
 
-Commentary
-One text explicitly comments on another.
-Quotation
-The words of one text appear quoted in another.
-Reference
-One text refers to another.
-Summary
-One text summarizes the other.
-Explication
-One text explicates the meaning of another.
-Related Passage
-Two texts are related or parallel in a way worth comparing.
-How to add connections:
-Open a text you want to add a connection to.
-Click the segment of text to connect then click Add Source in the (+) menu that appears next to the highlighted text.
-Enter a specific citation for the text to connect to. Sefaria will guide you as you type to make sure it gets the information is needs in a form it can understand.
-If Sefaria doesn't have the text you want to connect, you'll need to add it first (see below). You won't have to enter the whole thing, only the part you want to connect.
+* Commentary: One text explicitly comments on another.
+* Quotation: The words of one text appear quoted in another.
+* Reference: One text refers to another.
+* Summary: One text summarizes the other.
+* Explication: One text explicates the meaning of another.
+* Related Passage: Two texts are related or parallel in a way worth comparing.
+
+### How to add connections:
+1. Open a text you want to add a connection to.
+1. Click the segment of text to connect then click Add Source in the (+) menu that appears next to the highlighted text.
+1. Enter a specific citation for the text to connect to. Sefaria will guide you as you type to make sure it gets the information is needs in a form it can understand.
+1. If Sefaria doesn't have the text you want to connect, you'll need to add it first (see below). You won't have to enter the whole thing, only the part you want to connect.
 
 
 ## 2. Add Texts
@@ -62,16 +57,17 @@ Some texts can be just be copy-and-pasted from other websites. Other texts will 
 It's important that Sefaria understand the correct structure of a text; that is, how it's divided up into appropriate subsections. For Tanach this means splitting it into "verses", for Mishnah it's splitting it into "mishnahs". Each text may have its own names for what these sections are called.
 
 ### How to add texts:
-*Click Add new text + in the texts menu at the top left.
-*Type the name of the text you want to add. If Sefaria knows about the text already, it may replace what you write with a name variant that Sefaria considers to be the default.
-*If Sefaria doesn't know anyting about the text yet, you'll have to describe the text first (see below).
-*Follow the prompts that Sefaria gives to specify which part (chapter, page, section) of that text you want to add, then click OK.
-*Assuming you are copying a text from a book or website, select Copied Text.
-*Add a Version Title. This may be the website where the text came from (like "Wikisource Talmud") or the name of a historical translation (like "JPS 1917 Tanach").
-*Add a Source for this version in the box that says "Copied from". For websites, this should be a web link to the text. For transcribed texts, this should be a citaton for the book you used to transcribe the text.
-*Type or paste your text in the large box. Pay attention to the blue Section Labels that appear outside the text box. These labels show you how Sefaria will break up and number the segments of your text. You can hit enter or backspace to break up or put together your text until the labels are all correct.
-*Click Save in the upper right hand corner when you're finished, then pat yourself on the back for making culture more freely available.
-*How exactly do I find the text I want to add?
+1. Click Add new text + in the texts menu at the top left.
+1. Type the name of the text you want to add. If Sefaria knows about the text already, it may replace what you write with a name variant that Sefaria considers to be the default.
+1. If Sefaria doesn't know anyting about the text yet, you'll have to describe the text first (see below).
+1. Follow the prompts that Sefaria gives to specify which part (chapter, page, section) of that text you want to add, then click OK.
+1. Assuming you are copying a text from a book or website, select Copied Text.
+1. Add a Version Title. This may be the website where the text came from (like "Wikisource Talmud") or the name of a historical translation (like "JPS 1917 Tanach").
+1. Add a Source for this version in the box that says "Copied from". For websites, this should be a web link to the text. For transcribed texts, this should be a citaton for the book you used to transcribe the text.
+1. Type or paste your text in the large box. Pay attention to the blue Section Labels that appear outside the text box. These labels show you how Sefaria will break up and number the segments of your text. You can hit enter or backspace to break up or put together your text until the labels are all correct.
+1. Click Save in the upper right hand corner when you're finished, then pat yourself on the back for making culture more freely available.
+
+## How exactly do I find the text I want to add?
 
 ### Copy from Wikisource
 Wikisource is the best collection on the web of primary texts available with a public licence. Most of the texts in Sefaria today come from Wikisource. You are free to copy and paste any texts from Wikisource into Sefaria so long as you indicate "Wikisource" as the version title and leave a link to the page you copied from. Look at Hebrew Wikisource for original texts and the Judaism Portal on English Wikisource for texts in translation.
@@ -104,11 +100,11 @@ Following the success of sites like Wikipedia and Wikisorce, Sefaria is adopting
 For texts that we have in their original, Sefaria offers a simple side by side tool for making new translations.
 
 ### How to add new translations:
-Open the Hebrew or Aramaic of a text you want translate.
-Open the About Text panel then select Add Translation +.
-Enter your translation in the large box.
-Keep your translation aligned with the original by using the enter and delete keys to seperate segements of text.
-If you're copying an existing translation, be sure to include the Version Title and Source as described above.
+1. Open the Hebrew or Aramaic of a text you want translate.
+1. Open the About Text panel then select Add Translation +.
+1. Enter your translation in the large box.
+1. Keep your translation aligned with the original by using the enter and delete keys to seperate segments of text.
+1. If you're copying an existing translation, be sure to include the Version Title and Source as described above.
 
 
 ## 5. Describe Texts Watch a Video
@@ -119,9 +115,9 @@ Having clear a list of texts and knowing a lot about them will make it easier fo
 You can see a complete list of the texts that Sefaria currently knows about one the Texts Page.
 
 ### How to describe new texts:
-Browse through the Table of Contents see a complete list of texts that Sefaria currently knows about. If you don't find a particular text here, click Add new text + to add it.
-Enter the name of new text then click Add Text.
-Enter the required fields: Text Title, Category and Text Structure.
-Describe the Text Structure by entering the names of the different divisions of the text. E.g, for Genesis you would enter "Chapter" > "Verse". For consistency, please use English words (Hebrew translations will be coming soon).
-You can additional levels of structure by clicking add level of structure. You can remove a level by clicking the X inside each box.
-Click Save when you're finished.
+1. Browse through the Table of Contents see a complete list of texts that Sefaria currently knows about. 1. If you don't find a particular text here, click Add new text + to add it.
+1. Enter the name of new text then click Add Text.
+1. Enter the required fields: Text Title, Category and Text Structure.
+1. Describe the Text Structure by entering the names of the different divisions of the text. E.g, for 1. Genesis you would enter "Chapter" > "Verse". For consistency, please use English words (Hebrew translations will be coming soon).
+1. You can additional levels of structure by clicking add level of structure. You can remove a level by clicking the X inside each box.
+1. Click Save when you're finished.
