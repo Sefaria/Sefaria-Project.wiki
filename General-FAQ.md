@@ -7,10 +7,6 @@ Sefaria is completely transparent about where our texts come from and who was in
 ### What if two people can’t agree on how to translate a text?
 Let them disagree! Sefaria is built to support multiple translations of each text and to make it easy for anyone to move between, or compare, different ways of translating. The translation we show you by default may be determined by its popularity, how favorably it’s been reviewed or (eventually) according to what fits with the personal preferences you’ve indicated to Sefaria.
 
-### Do you have the text I'm looking for?
-
-### May I copy the English Talmuud from Soncino / halakha.com / Come & Hear?
-
 ### How does Sefaria make money?
 Sefaria is a non-commercial project, supported by donations from individuals and foundations. We’re not trying to make money, we’re trying to increase access to the Jewish textual tradition.
 
@@ -18,8 +14,6 @@ Sefaria is a non-commercial project, supported by donations from individuals and
 
 ### Are you trying to put book publishers out of business?
 No. Because of our people’s quirky weekend and holiday reading habits, there will always be a place for printed books in the Jewish tradition. Our goal is to increase the total number of people who are interested in Jewish texts. That’s something we think publishers will be happy to see happen.
-
-### Do you have a mobile app? 
 
 ### It seems like Sefaria is missing a lot of texts. When will it be complete?
 Sefaria is an ambitious project and will take many years to complete. Our scope is huge, but it isn’t infinite. What we’re thinking of as the core Jewish canon comprises around 1,000 texts. How long it will take us to get through these texts depends on two factors: (1) how many volunteers rise to the challenge and decide to contribute, and (2) how many people or institutions with existing texts and translations decide that Sefaria is a project they want to participate in. It’s currently too early to know for sure how these two factors will play out over the coming years.
@@ -35,5 +29,7 @@ Yes. The Sefaria platform was designed with multiple languages in mind. We’d l
 
 ### What features are you developing next?
 Take a look at our Roadmap for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
+
+### Do you have a mobile app? 
 
 Still have questions? Post them to our forum for discussion or send us an email.
