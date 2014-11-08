@@ -10,8 +10,6 @@ Let them disagree! Sefaria is built to support multiple translations of each tex
 ### How does Sefaria make money?
 Sefaria is a non-commercial project, supported by donations from individuals and foundations. We’re not trying to make money, we’re trying to increase access to the Jewish textual tradition.
 
-### Can I print your texts or reuse them my website?
-
 ### Are you trying to put book publishers out of business?
 No. Because of our people’s quirky weekend and holiday reading habits, there will always be a place for printed books in the Jewish tradition. Our goal is to increase the total number of people who are interested in Jewish texts. That’s something we think publishers will be happy to see happen.
 
@@ -31,5 +29,8 @@ Yes. The Sefaria platform was designed with multiple languages in mind. We’d l
 Take a look at our Roadmap for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app? 
+
+### Can I print your texts or reuse them my website?
+
 
 Still have questions? Post them to our forum for discussion or send us an email.
