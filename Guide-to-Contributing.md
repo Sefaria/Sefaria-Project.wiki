@@ -107,7 +107,8 @@ For texts that we have in their original, Sefaria offers a simple side by side t
 1. If you're copying an existing translation, be sure to include the Version Title and Source as described above.
 
 
-## 5. Describe Texts Watch a Video
+## 5. Describe Texts
+[Watch a Video]
 Before Sefaria can store new texts and translatons, it needs to know some basic information about the text. Aside from the text's title, the most important thing Sefaria needs to know is what the structure of the text is. This means knowing, for example, that the book of Bereshit is divided into chapters, and those chapters are divided into verses. A more complex work like the Mishneh Torah is composed of books, which are composed of topics, which are composed of chapters, which are composed of laws.
 
 Having clear a list of texts and knowing a lot about them will make it easier for Sefaria to move forward, measure its progress and account for what's left to do.
