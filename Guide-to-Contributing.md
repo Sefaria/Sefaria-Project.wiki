@@ -83,7 +83,7 @@ Please note: even though the vast majority of classical Jewish texts are already
 
 ## 3. Correct Errors
 [Watch a Video]
-If you see an error in Sefaria, please don't stand idly by! The more people who feel a responsibility to improve Sefaria's quality, the better it will get. Click Edit Text in the About Text menu to fix any problems you see and know how to correct. If you see strangely missing or badly segmented or aligned text, please check the text against its source link. Sometimes texts that are imported automatically to Sefaria get caught up unusual formatting and need to be hand corrected. You can adjust the way a text is broken up by pressing enter or delete in the text editing box.
+If you see an error in Sefaria, please don't stand idly by! The more people who feel a responsibility to improve Sefaria's quality, the better it will get. Click Edit Text in the About Text menu to fix any problems you see and know how to correct. If you see strangely missing or badly segmented or aligned text, please check the text against its source link. Sometimes texts that are imported automatically to Sefaria get confused by unusual formatting and need to be hand corrected. You can adjust the way a text is broken up into segments by pressing enter or delete in the text editing box.
 
 If you see a connection that is not connected to the correct text, click it to expand it then click the edit connection link at the bottom. You can update the citation so that it points to the correct place.
 
