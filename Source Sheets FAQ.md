@@ -7,10 +7,14 @@ You may also choose to have an institutional or group logo on the sheet. If you 
 
 ### Can you give me some ideas as to how I might use Sefaria as an educational tool?
 So glad you asked! Here are a few of the ways that we know of that educators are using Sefaria in various teaching venues. If you have other ideas, or other features that would help you in your teaching or learning, please get in touch!
-Make your source sheets on Sefaria - if you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with both students (send them a link, or print them out, or embed them on your website) and with colleagues (more details in the discussion of group source sheets above). 
-Create collaborative source sheets - students can add their comments (with attribution below their comment or source), colleagues can brainstorm together. In addition, you can create a running blog or discussion group on a topic or source and have students or parents add at home. Students can also do this work during group work or chevruta time. 
-Have students do research - even students who don't have access to books, or don't have the skills to access them, can easily follow connections between sources. Students of a variety of ages and skill levels can find all of the Biblical verses linked to a piece of Talmud, or find the legal codes that codify the material in that piece of Talmud. It is easy to find and compare multiple commentaries on a given verse or section of verses, or to research philosophical texts that connect to theme raised in another type of text. Students can even make their own source sheets!
-Use Sefaria in the classroom - project Sefaria onto the wall, whiteboard, or SmartBoard. You can move easily between sources, display your source sheets, or show student work that they have done individually or in groups. With SmartInk, you can write on top of the text on Sefaria, adding punctuation, translation, or other notes, and then capture it and save it to SmartNotebook.
+### Make your source sheets on Sefaria
+If you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with both students (send them a link, or print them out, or embed them on your website) and with colleagues (more details in the discussion of group source sheets above). 
+### Create collaborative source sheets
+Students can add their comments (with attribution below their comment or source), colleagues can brainstorm together. In addition, you can create a running blog or discussion group on a topic or source and have students or parents add at home. Students can also do this work during group work or chevruta time. 
+### Give students research opportunities
+Even students who don't have access to a vast library of books, or don't have the skills to access them, can easily follow connections between sources. Students of a variety of ages and skill levels can find all of the Biblical verses linked to a piece of Talmud, or find the legal codes that codify the material in that piece of Talmud. It is easy to find and compare multiple commentaries on a given verse or section of verses, or to research philosophical texts that connect to theme raised in another type of text. Students can even make their own source sheets!
+**Use Sefaria to teach texts in the classroom**
+Project Sefaria onto the wall, whiteboard, or SmartBoard. You can move easily between sources, display your source sheets, or show student work that they have done individually or in groups. With SmartInk, you can write on top of the text on Sefaria, adding punctuation, translation, or other notes, and then capture it and save it to SmartNotebook.
 
 ### How do I make a source sheet public?
 When you make a new source sheet on Sefaria, it is private by default. To make a source sheet public, move your cursor to “Options” at the top left of the screen. Then move your cursor down to “Sharing,” and select “Public.” You can make your source sheet private again at any time by clicking “Private” under “Sharing.” To share a private source sheet with someone without making it public, you can send them your source sheet’s unique URL (by copying and pasting it into an email, onto Facebook, etc.).
@@ -22,9 +26,10 @@ Studying Torah is about being part of a conversation, and we believe that our pu
 ### Can I use someone else’s public source sheet?
 Yes! Simply open up the source sheet and go to the “Options” at the top left of the screen. Then select “Copy Sheet.” Sefaria will make a copy of the source sheet that you can edit as you wish.
 
-How do I include texts from outside Sefaria in my source sheet?
+### How do I include texts from outside Sefaria in my source sheet?
 To include an outside text in a Sefaria source sheet, move your cursor to “Add” at the top left of the screen. Then select “Outside Text” if you wish to include a text in only one language. If you wish to include a text in the original and in translation, select the “Outside Text (Bilingual)” option. When you select “Outside Text,” a text box will appear in your source sheet into which you can copy and paste the text you wish to include. When you select “Outside Text (Bilingual),” two text boxes will appear.
-Is there an easy way to add texts that are related to those already on my source sheets?
+
+### Is there an easy way to add texts that are related to those already on my source sheets?
 Sefaria knows about different kinds of connections between the texts in its database (see here for more information). These connections make it easy to find and include additional texts to your source sheet that are related to a text already on your source sheet. To do so, move your cursor to the arrow on the right-hand side and above a text already on your source sheet and select “Add all Connections.” A dialogue box will appear listing the number of connected texts according to category (such as Tanakh, Talmud, and Midrash). You may then check the categories from which you would like to add texts related to the original text, and click the “Add” button to import them into your source sheet.
 
 ### Can I change fonts or text color in my source sheet?
