@@ -30,7 +30,7 @@ Take a look at our Roadmap for some of the bigger projects we have in mind, or b
 
 ### Do you have a mobile app? 
 
-### Can I print your texts or reuse them my website?
+### Can I print your texts or reuse them on my website?
 
 
 Still have questions? Post them to our forum for discussion or send us an email.
