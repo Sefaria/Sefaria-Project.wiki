@@ -1,0 +1,1 @@
+Whether you are a classroom teacher, informal educator, pulpit rabbi, campus educator, supplementary school teacher, or a lay person who teaches the occasional class, Sefaria can help. Both our database and our source sheet builder are great resources for educators, and you can help us to make them even better. 
