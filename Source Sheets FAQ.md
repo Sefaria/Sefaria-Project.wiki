@@ -1,6 +1,23 @@
 ### How do I get sources on to my source sheet?
 Click on the blue "Add" button at the top left side of the screen. Select "source," and Sefaria will give you the option to type in the citation, and then click "add this source" once you have the correct citation. Alternatively, after selecting "source," you can click on "Browse" within the box that pops up, and that menu will allow you to see and select the text that you want to add to your source sheet. Again, once you click "add this source," it will appear on your source sheet.
 
+### How do I include texts from outside Sefaria in my source sheet?
+To include an outside text in a Sefaria source sheet, move your cursor to “Add” at the top left of the screen. Then select “Outside Text” if you wish to include a text in only one language. If you wish to include a text in the original and in translation, select the “Outside Text (Bilingual)” option. When you select “Outside Text,” a text box will appear in your source sheet into which you can copy and paste the text you wish to include. When you select “Outside Text (Bilingual),” two text boxes will appear.
+
+### Is there an easy way to add texts that are related to those already on my source sheets?
+Sefaria knows about different kinds of connections between the texts in its database (see here for more information). These connections make it easy to find and include additional texts to your source sheet that are related to a text already on your source sheet. To do so, move your cursor to the arrow on the right-hand side and above a text already on your source sheet and select “Add all Connections.” A dialogue box will appear listing the number of connected texts according to category (such as Tanakh, Talmud, and Midrash). You may then check the categories from which you would like to add texts related to the original text, and click the “Add” button to import them into your source sheet.
+
+### What if I want to rearrange my sources?
+Once a source is on your source sheet, you can click and drag to move it somewhere else.
+
+### Can I change fonts or text color in my source sheet?
+Yes! When you click in to a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around. 
+
+### Tell me about the formatting options on this source sheet builder!
+The buttons in the upper right-hand corner are the language controls. You can switch between Hebrew, Hebrew-English, and English with the Alef/A buttons. The paragraph buttons give you control over where the two languages go.
+In the bilingual mode, two sets of buttons with lines in them give you the ability to arrange the English and Hebrew side-by-side or stack them one on top of the other, with just a click of your mouse. 
+The options menu gives you the ability to number your sources, and to put boxes around your sources.
+
 ### What is a collaborative source sheet?
 A collaborative source sheet (here’s [an example](http://www.sefaria.org/sheets/3412)) is one that can be edited by multiple users. To make your source sheet collaborative, clic on the "options" menu at the top left of the screen. Then move your cursor down to “Collaboration,” and select “Anyone can Add.” If you make your collaborative source sheet public, any Sefaria user will be able to add sources to or otherwise edit your source sheet. If you make your collaborative source sheet private, then only those to whom you have given your source sheet’s link will be able to edit the source sheet. If another user adds a source to your collaborative source sheet, his or her name will appear underneath their contribution.
 
@@ -28,23 +45,6 @@ Studying Torah is about being part of a conversation, and we believe that our pu
 
 ### Can I use someone else’s public source sheet?
 Yes! Simply open up the source sheet and go to the “Options” at the top left of the screen. Then select “Copy Sheet.” Sefaria will make a copy of the source sheet that you can edit as you wish.
-
-### How do I include texts from outside Sefaria in my source sheet?
-To include an outside text in a Sefaria source sheet, move your cursor to “Add” at the top left of the screen. Then select “Outside Text” if you wish to include a text in only one language. If you wish to include a text in the original and in translation, select the “Outside Text (Bilingual)” option. When you select “Outside Text,” a text box will appear in your source sheet into which you can copy and paste the text you wish to include. When you select “Outside Text (Bilingual),” two text boxes will appear.
-
-### Is there an easy way to add texts that are related to those already on my source sheets?
-Sefaria knows about different kinds of connections between the texts in its database (see here for more information). These connections make it easy to find and include additional texts to your source sheet that are related to a text already on your source sheet. To do so, move your cursor to the arrow on the right-hand side and above a text already on your source sheet and select “Add all Connections.” A dialogue box will appear listing the number of connected texts according to category (such as Tanakh, Talmud, and Midrash). You may then check the categories from which you would like to add texts related to the original text, and click the “Add” button to import them into your source sheet.
-
-### Can I change fonts or text color in my source sheet?
-Yes! When you click in to a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around.
-
-### What if I want to rearrange my sources?
-Once a source is on your source sheet, you can click and drag to move it somewhere else. 
-
-### Tell me about the formatting options on this source sheet builder!
-The buttons in the upper right-hand corner are the language controls. You can switch between Hebrew, Hebrew-English, and English with the Alef/A buttons. The paragraph buttons give you control over where the two languages go.
-In the bilingual mode, two sets of buttons with lines in them give you the ability to arrange the English and Hebrew side-by-side or stack them one on top of the other, with just a click of your mouse. 
-The options menu gives you the ability to number your sources, and to put boxes around your sources.
 
 ### Can I save my source sheet as a PDF?
 Yes - just go to "print" under the options menu. Click on it, and you will have the option to save it as a PDF. 
