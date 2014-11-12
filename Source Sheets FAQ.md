@@ -1,3 +1,6 @@
+### How do I get sources on to my source sheet?
+Click on the blue "Add" button at the top left side of the screen. Select "source," and Sefaria will give you the option to type in the citation, and then click "add this source" once you have the correct citation. Alternatively, after selecting "source," you can click on "Browse" within the box that pops up, and that menu will allow you to see and select the text that you want to add to your source sheet. Again, once you click "add this source," it will appear on your source sheet.
+
 ### What is a collaborative source sheet?
 A collaborative source sheet (here’s [an example](http://www.sefaria.org/sheets/3412)) is one that can be edited by multiple users. To make your source sheet collaborative, clic on the "options" menu at the top left of the screen. Then move your cursor down to “Collaboration,” and select “Anyone can Add.” If you make your collaborative source sheet public, any Sefaria user will be able to add sources to or otherwise edit your source sheet. If you make your collaborative source sheet private, then only those to whom you have given your source sheet’s link will be able to edit the source sheet. If another user adds a source to your collaborative source sheet, his or her name will appear underneath their contribution.
 
