@@ -1,4 +1,4 @@
-Currently, all texts are stored as Jagged Arrays.  
+Currently, all texts are assumed to have a Book-Chapter-Verse kind of structure, and are stored as Jagged Arrays - arrays of arrays.  
 
 The goal of the text structure refactor is to support more complex text formats, including introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, and named sections (intrinsic or extrinsic)
 
