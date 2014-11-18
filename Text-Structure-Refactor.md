@@ -1,4 +1,4 @@
-**The development described for this document is in progress on the [r2](https://github.com/blockspeiser/Sefaria-Project/tree/r2) branch**
+**This development is in progress on the [r2](https://github.com/blockspeiser/Sefaria-Project/tree/r2) branch**
 
 Currently, all texts are assumed to have a Book-Chapter-Verse kind of structure, and are stored as Jagged Arrays - arrays of arrays.  
 
