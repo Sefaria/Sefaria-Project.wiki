@@ -1,3 +1,5 @@
+**The development described for this document is in progress on the [r2](https://github.com/blockspeiser/Sefaria-Project/tree/r2) branch**
+
 Currently, all texts are assumed to have a Book-Chapter-Verse kind of structure, and are stored as Jagged Arrays - arrays of arrays.  
 
 The goal of the text structure refactor is to support more complex text formats, including introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, and named sections (intrinsic or extrinsic)
