@@ -1,1 +1,1 @@
-[The Sefaria Project](www.sefaria.org)
+[The Sefaria Project](http://www.sefaria.org)
