@@ -1,0 +1,30 @@
+Python's native regular expression engine uses Perl style regular expressions that can not be compiled to fast [DFA](http://en.wikipedia.org/wiki/Deterministic_finite_automaton)s.  For regular expressions that don't use Perl style extensions (like look-behinds) the [re2 library](https://code.google.com/p/re2) and its [Python wrapper](https://github.com/axiak/pyre2) can produce code that runs about 100 times faster.  Sefaria uses this library for compiling the regular expression that finds book titles in text.  
+
+# Installing re2
+To install the python re2 engine, you will need to install the Python development headers (e.g. sudo apt-get install python-dev) and install a build environment with g++ (e.g. sudo apt-get install build-essential), then install Google's re2, and the python re2 wrapper.
+
+## Google's re2
+Compile and install Google's re2 code (https://code.google.com/p/re2/wiki/Install?tm=4) with the following:
+
+```
+hg clone https://re2.googlecode.com/hg re2
+cd re2
+make test
+make install
+make testinstall
+``` 
+
+### Pthread Errors
+Some systems see pthread errors during compilation. (See: https://code.google.com/p/re2/issues/detail?id=100) 
+If you see this error, change the following in Makefile:
+`LDFLAGS?=-lpthread`
+In this case, you can ignore the errors in `make test install`
+
+## Python re2 wrappers 
+Compile and install pyre2 from the repository (https://github.com/axiak/pyre2). The version installable by PIP is out of date, as of this writing. 
+
+```
+git clone git://github.com/axiak/pyre2.git
+cd pyre2
+sudo python setup.py install
+```
