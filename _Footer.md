@@ -1,1 +1,1 @@
-[The Sefaria Project](http://www.sefaria.org)
+[[Wiki Home|Home]] | [Back to Sefaria](http://www.sefaria.org)
