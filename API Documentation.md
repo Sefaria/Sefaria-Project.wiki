@@ -16,48 +16,49 @@ Retrieves the text and other metadata for the text reference string ref (read mo
 ### GET http://www.sefaria.org/api/texts/Kohelet.5
 
 200 OK
-
-`{`
-	`'book': 'Ecclesiastes',`
-	`'categories': ['Tanach', 'Writings'],`
-	`'commentary': [{'_id': '4f1e04321c81c4cf8a4149c8',`
-	             `'anchorRef': 'Ecclesiastes 5:9',`
-	             `'anchorText': '',`
-	             `'anchorVerse': 9,`
-	             `'category': 'Halacha',`
-	             `'commentaryNum': 0,`
-	             `'commentator': 'Mishneh Torah',`
-	             `'he': '',`
-	             `'ref': 'Mishneh Torah 1:2:1:2',`
-	             `'sourceRef': 'Mishneh Torah 1:2:1:2',`
-	             `'text': 'A person may be very greedy, not satisfied by all the wealth in the world, as it says, "A lover of silver never has his fill of silver" (Ecclesiastes 5:9)...',`
-	             `'type': 'quotation'}],`
-	`'he': ["אַל תְּבַהֵל עַל פִּיךָ וְלִבְּךָ אַל יְמַהֵר לְהוֹצִיא דָבָר לִפְנֵי הָאֱלֹהִים כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל הָאָרֶץ עַל כֵּן יִהְיוּ דְבָרֶיךָ 	מְעַטִּים.",`
-		   `"כִּי בָּא הַחֲלוֹם בְּרֹב עִנְיָן וְקוֹל כְּסִיל בְּרֹב דְּבָרִים.",`
-		   `"כַּאֲשֶׁר תִּדֹּר נֶדֶר לֵאלֹהִים אַל תְּאַחֵר לְשַׁלְּמוֹ כִּי אֵין חֵפֶץ בַּכְּסִילִים אֵת אֲשֶׁר תִּדֹּר שַׁלֵּם.",`
-		   `...],`
-	`'heVersionSource': 'http://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90',`
-	`'heVersionTitle': 'Wikisource Tanach',`
-	`'length': 12,`
-	`'maps': [],`
-	`'next': 'Ecclesiastes 6',`
-	`'order': [33, 7],`
-	`'prev': 'Ecclesiastes 4',`
-	`'ref': 'Ecclesiastes 5',`
-	`'sectionNames': ['Chapter', 'Verse'],`
-	`'sections': [5],`
-	`'text': ['Be not rash with thy mouth, and let not thy heart be hasty to utter a word before God; for God is in heaven, and thou upon earth; therefore let thy words be few.',`
-	         `"For a dream cometh through a multitude of business; and a fool's voice through a multitude of words.",`
-	         `'When thou vowest a vow unto God, defer not to pay it; for He hath no pleasure in fools; pay that which thou vowest.',`
-	         `...],`
-	`'titleVariants': ['Ecclesiastes', 'Kohelet', 'Ecc', 'Ecc.'],`
-	`'toSections': [5],`
-	`'type': 'Tanach',`
-	`'versionSource': 'http://opensiddur.org/2010/08/the-holy-scriptures-a-new-translation-jps-1917/',`
-	`'versionTitle': 'The Hebrew Bible in English according to the JPS 1917 Edition',`
-	`'versions': [{'language': 'en', 'versionTitle': 'The Hebrew Bible in English according to the JPS 1917 Edition'},`
-	             `{'language': 'he', 'versionTitle': 'Wikisource Tanach'}]`
-`}`
+```
+{
+	'book': 'Ecclesiastes',
+	'categories': ['Tanach', 'Writings'],
+	'commentary': [{'_id': '4f1e04321c81c4cf8a4149c8',
+	             'anchorRef': 'Ecclesiastes 5:9',
+	             'anchorText': '',
+	             'anchorVerse': 9,
+	             'category': 'Halacha',
+	             'commentaryNum': 0,
+	             'commentator': 'Mishneh Torah',
+	             'he': '',
+	             'ref': 'Mishneh Torah 1:2:1:2',
+	             'sourceRef': 'Mishneh Torah 1:2:1:2',
+	             'text': 'A person may be very greedy, not satisfied by all the wealth in the world, as it says, "A lover of silver never has his fill of silver" (Ecclesiastes 5:9)...',
+	             'type': 'quotation'}],
+	'he': ["אַל תְּבַהֵל עַל פִּיךָ וְלִבְּךָ אַל יְמַהֵר לְהוֹצִיא דָבָר לִפְנֵי הָאֱלֹהִים כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל הָאָרֶץ עַל כֵּן יִהְיוּ דְבָרֶיךָ 	מְעַטִּים.",
+		   "כִּי בָּא הַחֲלוֹם בְּרֹב עִנְיָן וְקוֹל כְּסִיל בְּרֹב דְּבָרִים.",
+		   "כַּאֲשֶׁר תִּדֹּר נֶדֶר לֵאלֹהִים אַל תְּאַחֵר לְשַׁלְּמוֹ כִּי אֵין חֵפֶץ בַּכְּסִילִים אֵת אֲשֶׁר תִּדֹּר שַׁלֵּם.",
+		   ...],
+	'heVersionSource': 'http://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90',
+	'heVersionTitle': 'Wikisource Tanach',
+	'length': 12,
+	'maps': [],
+	'next': 'Ecclesiastes 6',
+	'order': [33, 7],
+	'prev': 'Ecclesiastes 4',
+	'ref': 'Ecclesiastes 5',
+	'sectionNames': ['Chapter', 'Verse'],
+	'sections': [5],
+	'text': ['Be not rash with thy mouth, and let not thy heart be hasty to utter a word before God; for God is in heaven, and thou upon earth; therefore let thy words be few.',
+	         "For a dream cometh through a multitude of business; and a fool's voice through a multitude of words.",
+	         'When thou vowest a vow unto God, defer not to pay it; for He hath no pleasure in fools; pay that which thou vowest.',
+	         ...],
+	'titleVariants': ['Ecclesiastes', 'Kohelet', 'Ecc', 'Ecc.'],
+	'toSections': [5],
+	'type': 'Tanach',
+	'versionSource': 'http://opensiddur.org/2010/08/the-holy-scriptures-a-new-translation-jps-1917/',
+	'versionTitle': 'The Hebrew Bible in English according to the JPS 1917 Edition',
+	'versions': [{'language': 'en', 'versionTitle': 'The Hebrew Bible in English according to the JPS 1917 Edition'},
+	             {'language': 'he', 'versionTitle': 'Wikisource Tanach'}]
+}
+```
 	
 **book**
 The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
