@@ -21,7 +21,7 @@ may be used to supress the default behavior of returning surounding texts when o
 will prevent searching for and returning connections to other texts along with the requested text.
 
 
-## Result fields in GET /api/texts/
+## Result fields of GET /api/texts/
 **book**
 The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
 
@@ -189,16 +189,20 @@ Before posting large datasets to www.sefaria.org, you may want to run a test on 
 ## POST /api/index/:title
 Creates a new index record for the text named title. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
 
-title
+**title**
 The primary title of this text (for now, this should be in Roman characters).
-titleVariants
+
+**titleVariants**
 An array of strings of title variants (alternate spellings, abbreviations) for this text. This must include the primary title, and each title variant must be unique among all text title variants and maps known to Sefaria.
-sectionNames
+
+**sectionNames**
 An array listing the names of the different levels of structure within this text. For a text like Bereishit, this would be ['Chapter', 'Verse']. For a larger text like Mishneh Torah this would be ['Book', 'Topic', 'Chapter', 'Halacha'].
-categories
+
+**categories**
 A hierachal array of category names that apply to this text.
 For example, say we want to add an index record a Musar text called "Sefer Ploni". In Python we might do the following:
 
+```
 import urllib
 import urllib2
 from urllib2 import URLError, HTTPError
@@ -227,22 +231,29 @@ def post_index(index):
 		print 'Error code: ', e.code
 
 post_index(index)
-		
-POST /api/texts/:ref
+```
+
+##POST /api/texts/:ref
 Posts the text named by ref. ref must name a text already known to Sefaria. When posting a new text, add a new index record first, either manually on the site or programatically as described above. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
 
-versionTitle
+**versionTitle**
 The name of this text version (e.g., "Wikisource Tanach").
-versionSource
+
+**versionSource**
 A URL identifying the original source of the posted text.
-language
+
+**language**
 The two character language code of the posted text.
-text
+
+**text**
 The text itself, as either a string (if ref names a lowest level segment, e.g., "Iyyov 3:2") or an array of strings (if ref names a higher level segment, e.g., "Shemot Rabbah 4").
-Two parameters, count_after and index_after, can help to improve effeciency when posting large texts or doing multiple posts one after another. By default, after saving a new segment of text Sefaria performs a count of the total number of sections and segments in the text. Additionally, new segments are sent to ElasticSearch for indexing. By setting count_after=0&index_after=0, you can bypass these steps which be performed in more effeciently in bulk afterwards.
+
+**count after, index after**
+Two parameters, count_after and index_after, can help to improve effeciency when posting large texts or doing multiple posts one after another. By default, after saving a new segment of text Sefaria performs a count of the total number of sections and segments in the text. Additionally, new segments are sent to ElasticSearch for indexing. By setting count_after=0&index_after=0, you can bypass these steps which be performed in more efficiently in bulk afterwards.
 
 For an example POST, let's assume we've added a text index record for Sefer Ploni as described above. To post the 5th chapter of this text in Python we could do the following:
 
+```
 import urllib
 import urllib2
 from urllib2 import URLError, HTTPError
@@ -273,9 +284,11 @@ def post_text(ref, text):
 		print e.read()
 
 post_text("Sefer Ploni 5", text)
+```
 		
 Texts can be posted at any level of granularity, from individual segments to sections to entire texts, so long as the depth of the nesting in the text field matches the depth of the ref passed. In the above example we posted a chapter, but we could also post an individual paragraph or the complete text like below:
 
+```
 text_paragraph = {
 	"versionTitle": "Example Sefer Ploni",
 	"versionSource": "http://www.example.com/Sefer_Ploni",
@@ -304,4 +317,4 @@ text_whole = {
 	]
 }
 post_text("Sefer Ploni", text_whole)
-		
+```	
