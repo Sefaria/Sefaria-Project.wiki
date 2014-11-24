@@ -1,4 +1,4 @@
-[[Home]]
+[[Sefaria Wiki Home|Home]]
 
 Forums:
 * [Discussion List](https://groups.google.com/forum/?fromgroups#!forum/sefaria)
