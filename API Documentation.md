@@ -10,10 +10,86 @@ Sefaria is still in its early life. This API is very rough, likely to be changin
 All API responses are in JSON. If there is an error that doesn't prevent a response, an error message is returned in the field error. All API methods support JSONP.
 
 ### GET /api/texts/:ref
-Retrieves the text and other metadata for the text reference string ref (read more on text references below). A successful response looks like:
+Retrieves the text and other metadata for the text reference string ref (read more on text references below).
+##Parameters
+You can request a particular version of a text by specifying a version title and langauge, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
+
+**context=0** 
+may be used to supress the default behavior of returning surounding texts when only a single segment is requested. 
+
+**commentary=0**
+will prevent searching for and returning connections to other texts along with the requested text.
 
 
-### GET http://www.sefaria.org/api/texts/Kohelet.5
+## Result fields in GET /api/texts/
+**book**
+The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
+
+**categories**
+A hierarchal array of categories to which this text belongs, begnning with the highest level.
+
+**commentary**
+An array of connections to this text including the connected text and information about it. Looking up connections can be slower and create larger response size. If you're only interested in the text you requested use the ?commentary=0 parameter.
+
+**he**
+The Hebrew (or Aramaic) text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you request, you can add the parameter ?context=0 in which case this field will be a string. If no Hebrew text exists for this ref, the value will be []. Note, Aramaic is not currently distinguished from Hebrew.
+
+**heVersions**
+Only present if multiple Hebrew versions of this text are available, this field contains an array of objects containing the versionTitle of each available version.
+
+**heVersionSource**
+The URL or book citation of the source of the Hebrew text.
+
+**heVersionTitle**
+The name of the version of the Hebrew text.
+
+**length**
+The length of the text in its highest level section, in this case Kohelet has 12 chapters.
+
+**maps**
+An array of maps between strings and deeper sections of the text (currently called "Shorthands" in the Sefaria interface). Used to give names to segments of text. E.g, "Rambam Laws of Human Dispositions" maps to "Mishneh Torah 1:2".
+
+**next**
+A ref of the next section of text, if any.
+
+**order**
+An array specifying the order of this text with regards to its categories. In this case, Kohelet is the 33rd book of the Tanach, and the 7th book of Writings.
+
+**prev**
+A ref of the previous section of this text, if any.
+
+**ref**
+A normalized version of the requested reference.
+
+**sectionNames**
+An array containing the type names of the sections of this text. The length of sectionNames gives the depth of the structure of this text. For example, Kohelet (["Chapter", "Verse"]) has depth 2, while Mishneh Torah (["Book", "Topic", "Section", "Law"]) has depth 4. Comparing this depth to the depth of sections will show if the request was for the lowest level, or a higher level, of the text.
+
+**sections**
+An array of ints which corresponds to sectionNames and represents the sections of the text requested. When sectionNames is ['Chatper', 'Verse'] a request for chapter 4 looks like [4] while a request for chapter 4, verse 7 would look like [4, 7]. Note, for Talmud, Dafs are represented by a string like '42a' or '12b'.
+
+**text**
+The English text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you requested, you can add the parameter ?context=0 in which case this field will be a string. If no English text exists for this ref, the value will be [].
+
+**titleVariants**
+An array of alternate titles for this text, including titles in other language, spelling variants and abbreviations.
+
+**toSections**
+An array parallel to sections which specifies the end range of the requested text For "Kohelet 3:1-4", this would be [3, 4] for chapter, 3, verse 4.
+
+**type**
+A convenience for categories[0], the highest level category of the text.
+
+**versionSource**
+The URL or book citation of the source of the English text.
+
+**versionTitle**
+The title of the version of the text that was returned in text.
+
+**versions**
+Only present if multiple English versions of this text are available, this field contains an array of objects containing the versionTitle of each available version.
+
+## /api/texts Example request/response
+**GET http://www.sefaria.org/api/texts/Kohelet.5**
 
 200 OK
 ```
@@ -59,69 +135,21 @@ Retrieves the text and other metadata for the text reference string ref (read mo
 	             {'language': 'he', 'versionTitle': 'Wikisource Tanach'}]
 }
 ```
-	
-**book**
-The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
-**categories**
-A hierarchal array of categories to which this text belongs, begnning with the highest level.
-**commentary**
-An array of connections to this text including the connected text and information about it. Looking up connections can be slower and create larger response size. If you're only interested in the text you requested use the ?commentary=0 parameter.
-he
-The Hebrew (or Aramaic) text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you request, you can add the parameter ?context=0 in which case this field will be a string. If no Hebrew text exists for this ref, the value will be []. Note, Aramaic is not currently distinguished from Hebrew.
-heVersions
-Only present if multiple Hebrew versions of this text are available, this field contains an array of objects containing the versionTitle of each available version.
-heVersionSource
-The URL or book citation of the source of the Hebrew text.
-heVersionTitle
-The name of the version of the Hebrew text.
-length
-The length of the text in its highest level section, in this case Kohelet has 12 chapters.
-maps
-An array of maps between strings and deeper sections of the text (currently called "Shorthands" in the Sefaria interface). Used to give names to segments of text. E.g, "Rambam Laws of Human Dispositions" maps to "Mishneh Torah 1:2".
-next
-A ref of the next section of text, if any.
-order
-An array specifying the order of this text with regards to its categories. In this case, Kohelet is the 33rd book of the Tanach, and the 7th book of Writings.
-prev
-A ref of the previous section of this text, if any.
-ref
-A normalized version of the requested reference.
-sectionNames
-An array containing the type names of the sections of this text. The length of sectionNames gives the depth of the structure of this text. For example, Kohelet (["Chapter", "Verse"]) has depth 2, while Mishneh Torah (["Book", "Topic", "Section", "Law"]) has depth 4. Comparing this depth to the depth of sections will show if the request was for the lowest level, or a higher level, of the text.
-sections
-An array of ints which corresponds to sectionNames and represents the sections of the text requested. When sectionNames is ['Chatper', 'Verse'] a request for chapter 4 looks like [4] while a request for chapter 4, verse 7 would look like [4, 7]. Note, for Talmud, Dafs are represented by a string like '42a' or '12b'.
-text
-The English text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you requested, you can add the parameter ?context=0 in which case this field will be a string. If no English text exists for this ref, the value will be [].
-titleVariants
-Ar array of alternate titles for this text, including titles in other language, spelling variants and abbreviations.
-toSections
-An array parallel to sections which specifies the end range of the requested text For "Kohelet 3:1-4", this would be [3, 4] for chapter, 3, verse 4.
-type
-A convenience for categories[0], the highest level category of the text.
-versionSource
-The URL or book citation of the source of the English text.
-versionTitle
-The title of the version of the text that was returned in text.
-versions
-Only present if multiple English versions of this text are available, this field contains an array of objects containing the versionTitle of each available version.
-Parameters
-You can request a particular version of a text by specifying a version title and langauge, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
 
-context=0 may be used to supress the default behavior of returning surounding texts when only a single segment is requested. commentary=0 will prevent searching for and returning connections to other texts along with the requested text.
 
-GET /api/index/
+## GET /api/index/
 Returns an object represeting the table of contents of all texts currently known. Texts are grouped by their categories and ordered along with basic metadata for each. Useful for building a table of contents.
 
-GET /api/index/titles/
+## GET /api/index/titles/
 Returns a list of all known text titles, including title variants and abbreviations. Useful for checking citations or user input of text names.
 
-GET /api/index/:title
+## GET /api/index/:title
 Returns metadata about the requested text, including section names, title variants, categories, and orders.
 
-GET /api/links/:ref
+## GET /api/links/:ref
 Returns a list of connections known for the given segment of text.
 
-Text References
+#Text References
 Sefaria depends on the ability to unambiguously refer to particular segments of text in the repository. The implementation of text references in Sefaria has the following goals:
 
 References should be human and machine readable.
@@ -129,23 +157,36 @@ References should be enviornment agnostic (i.e., they should not dependent on da
 References should flexibly accomdate human variation, such as alternate spellings.
 The following are all valid refs:
 
-BereishitJob 3Mishna Berakhot 4.2Sanhedrin 4bEx. 12:2-8Song_of_Songs.2.4-3.3Berakot.2a.10-13Rashi on Genesis 1:2:1M. Peah 3Rambam Laws of Repentence 2:1Masekhet Shabbat 7b:12-20Pirkei_Avot_2.1
+* Bereishit
+* Job 3
+* Mishna Berakhot 4.2
+* Sanhedrin 4b
+* Ex. 12:2-8
+* Song_of_Songs.2.4-3.3
+* Berakot.2a.10-13
+* Rashi on Genesis 1:2:1
+* M. Peah 3
+* Rambam Laws of Repentence 2:1
+* Masekhet Shabbat 7b:12-20
+* Pirkei_Avot_2.1
+
 A valid ref consists of a title string followed optionally by a sections string. A title string is any one of the known text titles, title variants, maps or a known commentator name plus  on  and another title string. A section string lists sections seperated by either ., : or  . A range can optionally be specified with -.
 
-Notes
-Talmud references use a special daf syntax, which allows a number plus either 'a' or 'b'.
-Commentary text names inherit the structure (depth and section names) of their base text and add an additional level called 'Comment'. Thus Ramban on Genesis 4:5:2 refers to Ramban's 2nd comment on the 5th verse of Genesis Chapter 4.
-Within a sections string, ., : and   are all interchangable.
-The range seperator - should appear 0 or 1 times and should never appear in the title string.
-Spaces may be replaced with _ for better display in URLs, but not by - for the reason above.
-POST Methods
+## Notes
+* Talmud references use a special daf syntax, which allows a number plus either 'a' or 'b'.
+* Commentary text names inherit the structure (depth and section names) of their base text and add an additional level called 'Comment'. Thus Ramban on Genesis 4:5:2 refers to Ramban's 2nd comment on the 5th verse of Genesis Chapter 4.
+* Within a sections string, ., : and   are all interchangable.
+* The range seperator - should appear 0 or 1 times and should never appear in the title string.
+* Spaces may be replaced with _ for better display in URLs, but not by - for the reason above.
+
+# POST Methods
 Building custom parsers for available digital texts is the fastest way to help Sefaria grow. POST methods allow conributors to work locally on parsing texts and post their results when ready.
 
 All POST methods require an API Key attached on the post parameter apikey. To obtain an API Key, please introduce yourself on the Sefaria developers mailing list.
 
 Before posting large datasets to www.sefaria.org, you may want to run a test on a different enviornment. dev.sefaria.org is availble for such testing and other environments can be brought up as needed.
 
-POST /api/index/:title
+## POST /api/index/:title
 Creates a new index record for the text named title. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
 
 title
