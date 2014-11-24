@@ -18,7 +18,7 @@ make testinstall
 Some systems see pthread errors during compilation. (See: https://code.google.com/p/re2/issues/detail?id=100) 
 If you see this error, change the following in Makefile:
 `LDFLAGS?=-lpthread`
-In this case, you can ignore the errors in `make test install`
+In this case, you can ignore the errors in `make testinstall`
 
 ## Python re2 wrappers 
 Compile and install pyre2 from the repository (https://github.com/axiak/pyre2). The version installable by PIP is out of date, as of this writing. 
