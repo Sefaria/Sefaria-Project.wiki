@@ -2,7 +2,7 @@
 The Torah Texts API allows live access to Sefaria's structured database of Jewish texts and their interconnections. It is designed to make getting up and running with a new web or mobile app as simple as possible. If you want to run your own database, please don't use this API to grab our data; instead you can download a complete dump of our data on GitHub.
 
 ## What texts are included?
-You can see a complete list of known texts and counts of their availabilty on the Sefaria Table of Contents.
+You can see a complete list of known texts and counts of their availability on the Sefaria Table of Contents.
 We're just getting started.
 Sefaria is still in its early life. This API is very rough, likely to be changing quickly, and shouldn't be considered stable. We're opening our API early because we want developers to be able to expand on our work in an open way from day one. If you build anything with it, we'd love for you to let us know. If you don't, be aware this version of the API may change without warning.
 
@@ -12,10 +12,10 @@ All API responses are in JSON. If there is an error that doesn't prevent a respo
 ### GET /api/texts/:ref
 Retrieves the text and other metadata for the text reference string ref (read more on text references below).
 ##Parameters
-You can request a particular version of a text by specifying a version title and langauge, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
+You can request a particular version of a text by specifying a version title and language, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
 
 **context=0** 
-may be used to supress the default behavior of returning surounding texts when only a single segment is requested. 
+may be used to suppress the default behavior of returning surrounding texts when only a single segment is requested. 
 
 **commentary=0**
 will prevent searching for and returning connections to other texts along with the requested text.
@@ -26,7 +26,7 @@ will prevent searching for and returning connections to other texts along with t
 The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
 
 **categories**
-A hierarchal array of categories to which this text belongs, begnning with the highest level.
+A hierarchal array of categories to which this text belongs, beginning with the highest level.
 
 **commentary**
 An array of connections to this text including the connected text and information about it. Looking up connections can be slower and create larger response size. If you're only interested in the text you requested use the ?commentary=0 parameter.
@@ -138,7 +138,7 @@ Only present if multiple English versions of this text are available, this field
 
 
 ## GET /api/index/
-Returns an object represeting the table of contents of all texts currently known. Texts are grouped by their categories and ordered along with basic metadata for each. Useful for building a table of contents.
+Returns an object representing the table of contents of all texts currently known. Texts are grouped by their categories and ordered along with basic metadata for each. Useful for building a table of contents.
 
 ## GET /api/index/titles/
 Returns a list of all known text titles, including title variants and abbreviations. Useful for checking citations or user input of text names.
@@ -153,8 +153,8 @@ Returns a list of connections known for the given segment of text.
 Sefaria depends on the ability to unambiguously refer to particular segments of text in the repository. The implementation of text references in Sefaria has the following goals:
 
 References should be human and machine readable.
-References should be enviornment agnostic (i.e., they should not dependent on database ids).
-References should flexibly accomdate human variation, such as alternate spellings.
+References should be environment agnostic (i.e., they should not dependent on database ids).
+References should flexibly accommodate human variation, such as alternate spellings.
 The following are all valid refs:
 
 * Bereishit
@@ -170,7 +170,7 @@ The following are all valid refs:
 * Masekhet Shabbat 7b:12-20
 * Pirkei_Avot_2.1
 
-A valid ref consists of a title string followed optionally by a sections string. A title string is any one of the known text titles, title variants, maps or a known commentator name plus  on  and another title string. A section string lists sections seperated by either ., : or  . A range can optionally be specified with -.
+A valid ref consists of a title string followed optionally by a sections string. A title string is any one of the known text titles, title variants, maps or a known commentator name plus  on  and another title string. A section string lists sections separated by either ., : or  . A range can optionally be specified with -.
 
 ## Notes
 * Talmud references use a special daf syntax, which allows a number plus either 'a' or 'b'.
