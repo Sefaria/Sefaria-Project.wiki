@@ -14,6 +14,10 @@
 * [[API Documentation]]
 * The [[Command Line Interface]]
 * A bit about [[testing]]
-* [[Parsing Projects]]
 * Plans for our upcoming [[Text Structure Refactor]]
 * [[Regular Expression Engines]]
+
+### Projects for Volunteer Developers
+* [[Parsing Projects]]
+* [[Autolinking Javascript Plugin]]
+* [[Datamining Mesorat HaShas]]
