@@ -26,7 +26,7 @@ Institutions (such as schools and synagogues) may email Sefaria (sara@sefaria.or
 You may also choose to have an institutional or group logo on the sheet. If you email that to Sefaria as well, it will automatically be added to any source sheet within your group.
 
 ### Can you give me some ideas as to how I might use Sefaria as an educational tool?
-So glad you asked! Here are a few of the ways that we know of that educators are using Sefaria in various teaching venues. If you have other ideas, or other features that would help you in your teaching or learning, please get in touch!
+So glad you asked! [educators](https://github.com/blockspeiser/Sefaria-Project/wiki/Sefaria-for-Educators) are a few of the ways that we know of that educators are using Sefaria in various teaching venues. If you have other ideas, or other features that would help you in your teaching or learning, please get in touch!
 ### Make your source sheets on Sefaria
 If you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with both students (send them a link, or print them out, or embed them on your website) and with colleagues (more details in the discussion of group source sheets above). 
 ### Create collaborative source sheets
