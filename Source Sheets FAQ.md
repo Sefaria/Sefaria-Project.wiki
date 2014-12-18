@@ -13,6 +13,9 @@ Once a source is on your source sheet, you can click and drag to move it somewhe
 ### Can I change fonts or text color in my source sheet?
 Yes! When you click in to a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around. 
 
+###How can I add images to my source sheet?
+When you click on a comment or text, our text editor will open. Click on the little picture, and you will have the option to add pictures (or images of texts) to your source sheet. 
+
 ### Tell me about the formatting options on this source sheet builder!
 The buttons in the upper right-hand corner are the language controls. You can switch between Hebrew, Hebrew-English, and English with the Alef/A buttons. The paragraph buttons give you control over where the two languages go.
 In the bilingual mode, two sets of buttons with lines in them give you the ability to arrange the English and Hebrew side-by-side or stack them one on top of the other, with just a click of your mouse. 
@@ -26,15 +29,7 @@ Institutions (such as schools and synagogues) may email Sefaria (sara@sefaria.or
 You may also choose to have an institutional or group logo on the sheet. If you email that to Sefaria as well, it will automatically be added to any source sheet within your group.
 
 ### Can you give me some ideas as to how I might use Sefaria as an educational tool?
-So glad you asked! [educators](https://github.com/blockspeiser/Sefaria-Project/wiki/Sefaria-for-Educators) are a few of the ways that we know of that educators are using Sefaria in various teaching venues. If you have other ideas, or other features that would help you in your teaching or learning, please get in touch!
-### Make your source sheets on Sefaria
-If you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with both students (send them a link, or print them out, or embed them on your website) and with colleagues (more details in the discussion of group source sheets above). 
-### Create collaborative source sheets
-Students can add their comments (with attribution below their comment or source), colleagues can brainstorm together. In addition, you can create a running blog or discussion group on a topic or source and have students or parents add at home. Students can also do this work during group work or chevruta time. 
-### Give students research opportunities
-Even students who don't have access to a vast library of books, or don't have the skills to access them, can easily follow connections between sources. Students of a variety of ages and skill levels can find all of the Biblical verses linked to a piece of Talmud, or find the legal codes that codify the material in that piece of Talmud. It is easy to find and compare multiple commentaries on a given verse or section of verses, or to research philosophical texts that connect to theme raised in another type of text. Students can even make their own source sheets!
-**Use Sefaria to teach texts in the classroom**
-Project Sefaria onto the wall, whiteboard, or SmartBoard. You can move easily between sources, display your source sheets, or show student work that they have done individually or in groups. With SmartInk, you can write on top of the text on Sefaria, adding punctuation, translation, or other notes, and then capture it and save it to SmartNotebook.
+So glad you asked! Check out our special page for[educators](https://github.com/blockspeiser/Sefaria-Project/wiki/Sefaria-for-Educators) to see some suggestions. 
 
 ### How do I make a source sheet public?
 When you make a new source sheet on Sefaria, it is private by default. To make a source sheet public, move your cursor to “Options” at the top left of the screen. Then move your cursor down to “Sharing,” and select “Public.” You can make your source sheet private again at any time by clicking “Private” under “Sharing.” To share a private source sheet with someone without making it public, you can send them your source sheet’s unique URL (by copying and pasting it into an email, onto Facebook, etc.).
