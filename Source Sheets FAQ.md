@@ -29,7 +29,7 @@ Institutions (such as schools and synagogues) may email Sefaria (sara@sefaria.or
 You may also choose to have an institutional or group logo on the sheet. If you email that to Sefaria as well, it will automatically be added to any source sheet within your group.
 
 ### Can you give me some ideas as to how I might use Sefaria as an educational tool?
-So glad you asked! Check out our special page for[educators](https://github.com/blockspeiser/Sefaria-Project/wiki/Sefaria-for-Educators) to see some suggestions. 
+So glad you asked! Check out our special page for [educators](https://github.com/blockspeiser/Sefaria-Project/wiki/Sefaria-for-Educators) to see some suggestions. 
 
 ### How do I make a source sheet public?
 When you make a new source sheet on Sefaria, it is private by default. To make a source sheet public, move your cursor to “Options” at the top left of the screen. Then move your cursor down to “Sharing,” and select “Public.” You can make your source sheet private again at any time by clicking “Private” under “Sharing.” To share a private source sheet with someone without making it public, you can send them your source sheet’s unique URL (by copying and pasting it into an email, onto Facebook, etc.).
