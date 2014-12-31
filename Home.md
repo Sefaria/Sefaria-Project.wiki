@@ -15,6 +15,7 @@
 
 ### Developers
 * [[API Documentation]]
+* [[Text References]]
 * The [[Command Line Interface]]
 * A bit about [[testing]]
 * Plans for our upcoming [[Text Structure Refactor]]
