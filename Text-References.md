@@ -16,7 +16,7 @@ The following are all valid refs:
 * Berakot.2a.10-13
 * Rashi on Genesis 1:2:1
 * M. Peah 3
-* Rambam Laws of Repentence 2:1
+* Rambam Laws of Repentance 2:1
 * Masekhet Shabbat 7b:12-20
 * Pirkei_Avot_2.1
 
@@ -25,6 +25,6 @@ A valid ref consists of a title string followed optionally by a sections string.
 ## Notes
 * Talmud references use a special daf syntax, which allows a number plus either 'a' or 'b'.
 * Commentary text names inherit the structure (depth and section names) of their base text and add an additional level called 'Comment'. Thus Ramban on Genesis 4:5:2 refers to Ramban's 2nd comment on the 5th verse of Genesis Chapter 4.
-* Within a sections string, ., : and   are all interchangable.
-* The range seperator - should appear 0 or 1 times and should never appear in the title string.
+* Within a sections string, ., : and   are all interchangeable.
+* The range separator - should appear 0 or 1 times and should never appear in the title string.
 * Spaces may be replaced with _ for better display in URLs, but not by - for the reason above.
