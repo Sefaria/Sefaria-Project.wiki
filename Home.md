@@ -25,3 +25,6 @@
 * [[Parsing Projects]]
 * [[Autolinking Javascript Plugin]]
 * [[Datamining Mesorat HaShas]]
+
+### Community
+* [[Projects Powered by Sefaria]]
