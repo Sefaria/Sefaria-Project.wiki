@@ -8,7 +8,7 @@ You can see a complete list of known texts on the [Sefaria Table of Contents](ht
 Sefaria is still in its early life. This API is very rough, likely to be changing quickly, and shouldn't be considered stable. We're opening our API early because we want developers to be able to expand on our work in an open way from day one. If you build anything with it, we'd love for you to let us know. If you don't, be aware this version of the API may change without warning.
 
 ## Text References
-A number of API calls depend on creating valid [[texts references]] (a.k.a citations) which are generally called "refs" in our code.
+A number of API calls depend on creating valid [[text references]] (a.k.a citations) which are generally called "refs" in our code.
 
 ## GET Methods
 All API responses are in JSON. If there is an error that doesn't prevent a response, an error message is returned in the field error. All API methods support JSONP.
