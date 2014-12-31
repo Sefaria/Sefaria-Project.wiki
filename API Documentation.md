@@ -4,7 +4,7 @@ The Torah Texts API allows live access to Sefaria's structured database of Jewis
 ## What texts are included?
 You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaira.org/texts).
 
-### CAVEAT
+## Caveat
 Sefaria is still in its early life. This API is very rough, likely to be changing quickly, and shouldn't be considered stable. We're opening our API early because we want developers to be able to expand on our work in an open way from day one. If you build anything with it, we'd love for you to let us know. If you don't, be aware this version of the API may change without warning.
 
 ## Text References
