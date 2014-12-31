@@ -1,9 +1,10 @@
-# Text References
+# Text References (a.k.a Citations)
 Sefaria depends on the ability to unambiguously refer to particular segments of text in the repository. The implementation of text references in Sefaria has the following goals:
 
 1. References should be human and machine readable.
 1. References should be environment agnostic (i.e., they should not dependent on database ids).
 1. References should flexibly accommodate human variation, such as alternate spellings.
+
 The following are all valid refs:
 
 * Bereishit
