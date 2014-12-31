@@ -21,7 +21,7 @@
 * [[Regular Expression Engines]]
 
 ### Projects for Volunteer Developers
-* Look for small projects in [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues), those marked "Starter Project may be easiest to get going.
+* Look for small projects in [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues), those marked "Starter Project" may be easiest to get going.
 * [[Parsing Projects]]
 * [[Autolinking Javascript Plugin]]
 * [[Datamining Mesorat HaShas]]
