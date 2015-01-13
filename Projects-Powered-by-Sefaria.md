@@ -1,0 +1,7 @@
+
+* [Yalaroo Library of Jewish Texts, iOS app](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8)
+* [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
+* [TorahSummary](http://www.torahsummary.com/)
+* (Liz Shayne's Visuaizations of our Links)[https://lizshayne.wordpress.com/tag/sefaria/], (Gephi code)[https://github.com/LizShayne/Sefaria-Data-Viz]
+* [Jewish Interactive](http://jewishinteractive.net/)
+* Android App - in progress!
