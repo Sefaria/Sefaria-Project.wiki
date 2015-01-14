@@ -23,4 +23,4 @@
 * Bet Shmuel on Shulchan Aruch
 
 **Contact**
-To help with any of the parsing projects, contact ari@sefaria.org
+To help with any of the parsing projects, contact hello@sefaria.org
