@@ -26,7 +26,7 @@ Let them disagree! Sefaria is built to support multiple translations of each tex
 Yes. The Sefaria platform was designed with multiple languages in mind. We’d love to see texts available in Russian, Spanish, French or any other language our community requests. We’ll be opening up the ability to add translations in languages other than English soon.
 
 ### What features are you developing next?
-Take a look at our Roadmap for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
+Take a look at our [Roadmap](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd7da3e0822) for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app?
 Not yet, but some community members have created apps for [iOS](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) and Android using our textual library. 
