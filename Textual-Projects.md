@@ -17,3 +17,10 @@
 * Penei Yehoshua on Talmud
 * Tosafot Rid on the Talmud
 * Teshuvot HaRashba
+* Avi Ezri on Ibn Ezra's Torah commentary.
+* Magen Avraham on Shulchan Aruch
+* Chelkak Mechokek on Shulchan Aruch
+* Bet Shmuel on Shulchan Aruch
+
+**Contact**
+To help with any of the parsing projects, contact ari@sefaria.org
