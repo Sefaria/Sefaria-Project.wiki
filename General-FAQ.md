@@ -29,7 +29,7 @@ Yes. The Sefaria platform was designed with multiple languages in mind. We’d l
 Take a look at our Roadmap for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app?
-Not yet, but some third parties have created apps for [iOS](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) and Android using our textual library. 
+Not yet, but some community members have created apps for [iOS](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) and Android using our textual library. 
 
 ### Can I print your texts or reuse them on my website?
 Yes! Click the "About Text" button on any text, and check out its Source first. You may be required to give attribution when you reuse a text.
