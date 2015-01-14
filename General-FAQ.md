@@ -1,12 +1,6 @@
 ### What’s with the name?
 Something old, something new—just like what we’re developing. Sefaria comes from the Hebrew root Sefer (a scroll or book), playing off of the Hebrew word Sifria (library), while at the same time evoking something new. We hope Sefaria will allow more people around the world to explore the world of Jewish texts.
 
-### Can I trust that texts and translations on Sefaria are accurate?
-Sefaria is transparent about where our texts come from and who was involved in bringing them online. For any text you can see which people were involved in copying, editing or translating, and for every person you can see their complete history of activity on Sefaria. To get this project off the ground, we do not currently require that new texts or translations be formally reviewed before becoming visible on the site. Soon, however, that won’t be the case. We are working now on designing and building a review process to help ensure that all of our texts are vetted and of the highest quality.
-
-### What if two people can’t agree on how to translate a text?
-Let them disagree! Sefaria is built to support multiple translations of each text and to make it easy for anyone to move between, or compare, different ways of translating. The translation we show you by default may be determined by its popularity, how favorably it’s been reviewed or (eventually) according to what fits with the personal preferences you’ve indicated to Sefaria.
-
 ### How does Sefaria make money?
 Sefaria is a non-commercial project, supported by donations from individuals and foundations. We’re not trying to make money, we’re trying to increase access to the Jewish textual tradition.
 
@@ -22,15 +16,22 @@ Yes, although they may be presented differently than traditional, canonical comm
 ### Can just anyone come in and edit a text in Sefaria?
 Unlike Wikipedia, Sefaria requires contributors to create an account and sign in before editing a text. Once an edit is made, it’s visible to the entire community on our Recent Activity page and recorded publicly on the user’s profile. Members of our community watch changes in real time, and may undo any edits that aren’t productive. If any user were to continually make inappropriate or abusive edits, we will ban their account and undo their edits per our Terms of Use. We will soon be implementing a formal review process to make sure that all contributions to Sefaria have been actively vetted by a team of reviewers.
 
+### Can I trust that texts and translations on Sefaria are accurate?
+Sefaria is transparent about where our texts come from and who was involved in bringing them online. For any text you can see which people were involved in copying, editing or translating, and for every person you can see their complete history of activity on Sefaria. To get this project off the ground, we do not currently require that new texts or translations be formally reviewed before becoming visible on the site. Soon, however, that won’t be the case. We are working now on designing and building a review process to help ensure that all of our texts are vetted and of the highest quality.
+
+### What if two people can’t agree on how to translate a text?
+Let them disagree! Sefaria is built to support multiple translations of each text and to make it easy for anyone to move between, or compare, different ways of translating. The translation we show you by default may be determined by its popularity, how favorably it’s been reviewed or (eventually) according to what fits with the personal preferences you’ve indicated to Sefaria.
+
 ### Will Sefaria host translations in languages besides English?
 Yes. The Sefaria platform was designed with multiple languages in mind. We’d love to see texts available in Russian, Spanish, French or any other language our community requests. We’ll be opening up the ability to add translations in languages other than English soon.
 
 ### What features are you developing next?
 Take a look at our Roadmap for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
-### Do you have a mobile app? 
+### Do you have a mobile app?
+Not yet, but some third parties have created apps for [iOS](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) and Android using our textual library. 
 
 ### Can I print your texts or reuse them on my website?
-
+Yes! Click the "About Text" button on any text, and check out its Source first. You may be required to give attribution when you reuse a text.
 
 Still have questions? Post them to our forum for discussion or send us an email.
