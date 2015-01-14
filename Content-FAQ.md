@@ -10,3 +10,6 @@ Many places. You can find out more by clicking on the "about text" button at the
 
 ### What books have you OCRed and imported to date?
 The current list of what Sefaria has digitized is [here](http://www.sefaria.org/digitized-by-sefaria)
+
+### I am an author, or the descendant of one, and I own the rights to a book I would like to contribute to Sefaria. Are you interested?
+We would love to talk to you - we've had several people donate books and translations and we would love to have more. When you contribute to Sefaria, you're not really contributing to Sefaria, you're donating the work to the public domain for everyone to use. Sefaria will simply digitize the work (if necessary), host it, and make it accessible for the world to see. For more details, please email hello@sefaria.org.
