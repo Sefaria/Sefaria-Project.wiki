@@ -1,16 +1,19 @@
 **Projects run by Staff**
 
-1. Segmenting Talmud Bavli per Steinsaltz lines
 1. Placing Rashi & Tosafot on Shas
 1. Review of Mishnah Translations
 
 **Copying Projects**
-* Michilta (Wikisource)
-* Tanya (Wikisource)
-* Likutei Moharan (Wikisource)
-* Duties of the Heart (Internet Sacred Text Archive)
+* Sifre (Wikisource)
+* [Tanya](https://he.wikisource.org/wiki/ספר_התניא) (Wikisource)
+* [Likutei Moharan](https://he.wikisource.org/wiki/%D7%9C%D7%99%D7%A7%D7%95%D7%98%D7%99_%D7%9E%D7%95%D7%94%D7%A8%22%D7%9F) (Wikisource)
+* [Duties of the Heart](www.sacred-texts.com/jud/doth/index.htm) (Internet Sacred Text Archive)
 
 **Parsing Projects in need of a Developer**
-* Torat Emet
-* Daat
-* Wikisource
+* Ralbag on the five Megillot
+* Rashba on Talmud
+* Rosh on Talmud
+* Ramban on Talmud
+* Penei Yehoshua on Talmud
+* Tosafot Rid on the Talmud
+* Teshuvot HaRashba
