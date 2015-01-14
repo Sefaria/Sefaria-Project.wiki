@@ -2,9 +2,9 @@
 
 ### Frequently Asked Questions
 * [[General FAQ]]
+* [[Source Sheets FAQ]]
 * [[Content FAQ]]
 * [[Copyright FAQ]]
-* [[Source Sheets FAQ]]
 
 ### Educators
 * [[Sefaria for Educators]]
