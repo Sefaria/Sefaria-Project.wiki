@@ -1,4 +1,4 @@
-[[Sefaria Wiki Home|Home]
+[[Sefaria Wiki Home]]
 
 [Back to Sefaria](http://www.sefaira.org)
 
