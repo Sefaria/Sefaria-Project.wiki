@@ -2,7 +2,7 @@ If you can spare 10 minutes, you can bring one piece of Jewish learning into the
 
 
 ### About the Public Domain
-Everything that you contribute to Sefaria (texts and data like connections) is published with a Public License (either CC0 or CC BY-SA) so that anyone in the future will be free to copy and build upon it. This page says "Contributing to Sefaria", but actually you are contibuting to the Public Domain. Even if Sefaria can't finish its ambitious project, the next person or group to try will be able to pick up right where we left off.
+Everything that you contribute to Sefaria (texts and data like connections) is published with a Public License (either CC0 or CC BY-SA) so that anyone in the future will be free to copy and build upon it. This page says "Contributing to Sefaria", but actually you are contributing to the Public Domain. Even if Sefaria can't finish its ambitious project, the next person or group to try will be able to pick up right where we left off.
 
 ## Ways You Can Contribute
 1. Add Connections
@@ -18,13 +18,6 @@ We want to hear your questions, ideas, feedback and concerns.
 * Email hello@sefaria.org
 * Connect on Facebook
 * Ask @SefariaProject
-
-## Texts to Copy
-* Michilta
-* Tanya
-* Likutei Moharan
-* Duties of the Heart
-
 
 ## 1. Add Connections 
 [Watch a Video]
