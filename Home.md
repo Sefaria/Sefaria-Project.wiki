@@ -18,7 +18,7 @@
 * [[Text References]]
 * The [[Command Line Interface]]
 * A bit about [[testing]]
-* Plans for our upcoming [[Text Structure Refactor]]
+* [[Index Records for Simple & Complex Texts]] (In progress. Updates the older plans for [[Text Structure Refactor]])
 * [[Regular Expression Engines]]
 
 ### Projects for Volunteer Developers
