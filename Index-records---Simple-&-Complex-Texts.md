@@ -99,19 +99,16 @@ The first two are pretty easy:
 * "nodeType": This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
 
 The other two are a bit more complex:
-* "titles": is an array of dictionaries specifying title for this node. 
-Each dictionary has keys:
+* "titles": is an array of dictionaries specifying title for this node. Each dictionary has keys:
     * "text": the title string
     * "lang": either "en" or "he"
-and optionally
-    * "primary": this field needs to be present and true for exactly one Hebrew and one English title.
+    * and optionally, "primary": this field needs to be present and true for exactly one Hebrew and one English title.
  
 * "nodeParameters":  a dictionary of parameters describing the jagged array. 
     * "depth": Integer: the depth of the Jagged Array
     * "addressTypes": Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
     * "sectionNames": Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
-    and optionally,
-    * "lengths": Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
+    * and optionally, "lengths": Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
 
 
 
