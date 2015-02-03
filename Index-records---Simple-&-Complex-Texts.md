@@ -32,7 +32,7 @@ The content for this book looks like this:
 [["Verse 1:1", "Verse 1:2", ...]["Verse 2:1", "Verse 2:2", ...][...]]
 ```
 
-The Index schema describing the book looks like this:
+The Index schema describing the book looks like this.  (We'll discuss the contents below.):
 ```
 {
 	"key" : "Genesis",
@@ -94,14 +94,38 @@ The Index schema describing the book looks like this:
 	]
 }
 ```
+The first two are pretty easy:
+* "key": a text field.  For a single node schema like this, the value of "key" is the same as the value of the "title" field on the Index record.  
+* "nodeType": This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
 
----------------- Ad Kan --------------
+The other two are a bit more complex:
+* "titles": is an array of dictionaries specifying title for this node. 
+Each dictionary has keys:
+    * "text": the title string
+    * "lang": either "en" or "he"
+and optionally
+    * "primary": this field needs to be present and true for exactly one Hebrew and one English title.
+ 
+* "nodeParameters":  a dictionary of parameters describing the jagged array. 
+    * "depth": Integer: the depth of the Jagged Array
+    * "addressTypes": Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
+    * "sectionNames": Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
+    and optionally,
+    * "lengths": Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
 
-* "key":
-" "titles":
-* "nodeType": Specifies the structure of the document from this point on.  Corresponds to a related class in the Python code. 
-* "nodeParameters":  required with certain "nodeType" arguments.  If present, it is a dictionary of keyword arguments that further specify the structure of the document from this point on.   
 
+
+
+
+# Structure nodes
+# Shared Titles (Terms)
+# Title Nodes
+   * presentation
+
+
+
+
+------- etc -------
 
 ### Intermediate Nodes (Structure Nodes)
 A structure node has one required members:
@@ -113,6 +137,8 @@ A structure node has one required members:
     			{ <structure or content node...> }
     		]
     	}
+
+
 
 
 ## Every Node
@@ -153,85 +179,6 @@ The 'key' field is what is used in the version document as the key to the node
      	}
      ]
 
-	     	
-
-**shared title**
-
-     "sharedTitle" : "Noah"
-
-# Shared Titles
-
-## Record: TermScheme
-
-     {
-      "name": "Parsha"
-     }
-
-## Record: Term
-
-     {
-      "name": "Noah", 
-      "scheme": "Parsha",
-      "order": 2,
-      "ref": "Genesis 6:12 - 11:29",
-      "titles" : [
-        { 
-     	  "lang": "en",
-          "text": "Noah",
-          "primary": true
-        },
-        {
-          "lang": "he", 
-          "text": "נח",
-          "primary": true
-        }
-      ]
-     }
-
-# Python Classes used to represent structure trees
-## Node types
-
-
-     class Index_Node(object):
-          def getChildren():
-          def hasChildren():
-          def getParent():
-          def getPhysicalPath():
-          def isDefault():
-          def isOnlyRootTitle(lang): # Does this node only have 'alone' representations?
-
-     class Index_Structure_Node(Index_Node):
-          
-
-     class Index_Content_Node(Index_Node):
-          def getRegex():
-     
-     class JaggedArrayNode(Index_Content_Node):
-          def __init__(depth, address_types, section_names):
-               """
-               depth: Integer depth of this JaggedArray
-               address_types: A list of length (depth), with string values indicating class names for address types for each level
-               section_names:      A list of length (depth), with string values of section names for each level
-               """
-               pass
-
-     class StringNode(Index_Content_Node):
-          pass
-
-## Addressing Schemes
-
-     class Address_Type(object):
-          def toIndex():
-               pass
-     
-     class Address_Integer(Address_Type):
-          pass
-     
-     class Address_BavliDafAmud(Address_Type):
-          pass
-
-     class Address_YerushalmiDafAmud(Address_Type):
-          pass
 
 # Structure of Version documents
 Version documents are currently stored in the 'texts' collection, and the textual content is stored as a jagged array in the attribute 'chapter'. 
@@ -267,75 +214,11 @@ The collection will be moved from 'texts' to 'version', and the attribute 'chapt
 
 #Examples
 ##Job
-###Complete Old Index Record
-
-     {
-          "sectionNames" : [ 
-               "Chapter", 
-               "Verse"
-          ],
-          "title" : "Job",
-          "lengths" : [ 
-               42, 
-               1070
-          ],
-          "heTitleVariants" : [ 
-               "איוב"
-          ],
-          "heTitle" : "איוב",
-          "maps" : [],
-          "length" : 42,
-          "titleVariants" : [ 
-               "Job", 
-               "Iyov"
-          ],
-          "order" : [ 
-               29, 
-               3
-          ],
-          "categories" : [ 
-               "Tanach", 
-               "Writings"
-          ]
-     }
-
-###Complete New Index Record
-
-     {
-       "order" : [ 
-            29, 
-            3
-       ],
-       "categories" : [ 
-            "Tanach", 
-            "Writings"
-       ]
-       "schema": {
-          "titles" : [
-            { 
-     	      "lang": "en",
-              "text": "Job",
-              "primary": true
-            },
-            { 
-     	      "lang": "en",
-              "text": "Iyov"
-            },          
-            {
-              "lang": "he", 
-              "text": "איוב",
-              "primary": true
-            }
-          ],
-          "nodeType": "JaggedArrayNode",
           "nodeParameters": {
                  "depth": 2, 
                  "addressTypes": ["Integer","Integer"], 
                  "sectionNames": ["Chapter","Verse"],
                  "lengths": [42, 1070]
-          }
-        }
-     }
 
 ##Talmud Shabbat - nodeType and nodeParameters
 
