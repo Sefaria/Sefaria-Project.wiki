@@ -20,9 +20,9 @@ Text structures are trees made up of nodes.
 In the Python code, these are nodes are instances of the class `sefaria.model.schema.SchemaNode` and its children.  The trees are stored in the database and transmitted through the API in a serialized form. 
 
 ## Serialized form
-The simplest Index records in the system have schema trees with just one node - a content node.  Specifically, they have a JaggedArrayNode.
+The simplest Index records in the system have schema trees with just one node - a content node.  Specifically, they have a JaggedArrayNode, which is a type of content node.  
 
-### Content Nodes
+### Simple Schemas (Single Node Trees)
 Content nodes describe a repeating structure that text can be stored in.  Currently they are all JaggedArrayNodes - they describe a jagged array (array of arrays) structure.  
 
 An example of a is the book of Genesis.  The text for Genesis is stored in a depth 2 jagged array - An array with 50 elements, each representing a chapter, and each element being an array containing strings, which are verses. 
@@ -63,30 +63,6 @@ The Index schema describing the book looks like this.  (We'll discuss the conten
 			"text" : "Bereshit"
 		}, 
 		{
-			"lang" : "en",
-			"text" : "Gen"
-		}, 
-		{
-			"lang" : "en",
-			"text" : "Gen."
-		}, 
-		{
-			"lang" : "en",
-			"text" : "Breishit"
-		}, 
-		{
-			"lang" : "en",
-			"text" : "Ber"
-		}, 
-		{
-			"lang" : "en",
-			"text" : "Bereishit"
-		}, 
-		{
-			"lang" : "en",
-			"text" : "Ber."
-		}, 
-		{
 			"lang" : "he",
 			"text" : "בראשית",
 			"primary" : true
@@ -99,7 +75,7 @@ The first two are pretty easy:
 * "nodeType": This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
 
 The other two are a bit more complex:
-* "titles": is an array of dictionaries specifying title for this node. Each dictionary has keys:
+* "titles": is an array of dictionaries specifying titles for this node. Each dictionary has keys:
     * "text": the title string
     * "lang": either "en" or "he"
     * and optionally, "primary": this field needs to be present and true for exactly one Hebrew and one English title.
@@ -110,15 +86,100 @@ The other two are a bit more complex:
     * "sectionNames": Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
     * and optionally, "lengths": Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
 
+### Complex Schemas (Multi-Node Trees)
 
+Texts which are more complex than a simple Jagged Array need a complex Index schema.  Complex schemas are always structured as trees made up of many nodes.  Each node has a key and titles, and either has other nodes as children, or else describes Jagged Array content, as the node above does.  
 
+Let's look at a moderately complex text, and then at the Index Schema that describes it.
+This text has an introduction section, a main body, and a conclusion. 
+The introduction and conclusion both have a series of paragraphs, while the main body is structured as chapter and section. 
 
+The text looks like this.  
+```
+{
+"Introduction": ["Intro Paragraph 1", "Intro Paragraph 2", ...],
+"default": [["Chapter 1, Section 1", "Chapter 1, Section 2"],["Chapter 2, Section 1", "Chapter 2, Section 2"], ...],
+"Conclusion": ["Conclusion Paragraph 1", "Conclusion Paragraph 2", ...]
+}
 
-# Structure nodes
-# Shared Titles (Terms)
-# Title Nodes
+```
+
+The Index record looks like this:
+```
+{
+    "key": "Example Book"
+    "titles" : [
+		{
+			"lang" : "en",
+			"text" : "Example Book",
+			"primary" : true
+		}, 
+		{
+			"lang" : "he",
+			"text" : "דוגמא",
+			"primary" : true
+		}
+    ]
+    "nodes" : [
+        {
+            "key": "Introduction",
+	    "nodeType" : "JaggedArrayNode",
+	    "nodeParameters" : {
+		"depth" : 1,
+		"sectionNames" : [ 
+			"Paragraph"
+		],
+		"addressTypes" : [ 
+			"Integer"
+		]
+	    },
+        },
+        {
+            "key": "default",
+            "default": True,
+	    "nodeType" : "JaggedArrayNode",
+	    "nodeParameters" : {
+		"depth" : 2,
+		"sectionNames" : [ 
+			"Chapter",
+			"Section
+		],
+		"addressTypes" : [ 
+			"Integer",
+			"Integer
+		]
+	    },
+        },
+        {
+            "key": "Conclusion",
+	    "nodeType" : "JaggedArrayNode",
+	    "nodeParameters" : {
+		"depth" : 1,
+		"sectionNames" : [ 
+			"Paragraph"
+		],
+		"addressTypes" : [ 
+			"Integer"
+		]
+	    }
+        }
+    ]
+}
+```
+
+The root node in the schema, besides the required `key` and `titles` attributes, has an attribute called `nodes`.  This is a list of dictionaries, each of those dictionaries itself containing a node.  Look at the keys of each of those children.  They match the keys of the dictionary of the text.  Each of those children nodes in the Index record describes how that section of the text is structured.  
+
+These trees can descend to any depth.  A text like the Mishnah Torah contains many nodes: general introductions followed by 14 books, each with an introductory verse and then many sections, and then each section has chapters and laws. 
+
+Did you notice the `"default": True` in the node with key `default`?  In order to understand that, we need to look a bit deeper into how titles are handled.  
+
+# Titles
+## Title Nodes
    * presentation
+## How titles are put together 
+## Shared Titles (Terms)
 
+# Alternate Structures
 
 
 
