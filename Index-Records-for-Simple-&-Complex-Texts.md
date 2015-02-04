@@ -97,9 +97,9 @@ The introduction and conclusion both have a series of paragraphs, while the main
 The text looks like this.  
 ```
 {
-"Introduction": ["Intro Paragraph 1", "Intro Paragraph 2", ...],
-"Contents": [["Chapter 1, Section 1", "Chapter 1, Section 2"],["Chapter 2, Section 1", "Chapter 2, Section 2"], ...],
-"Conclusion": ["Conclusion Paragraph 1", "Conclusion Paragraph 2", ...]
+    "Introduction": ["Intro Paragraph 1", "Intro Paragraph 2", ...],
+    "Contents": [["Chapter 1, Section 1", "Chapter 1, Section 2"],["Chapter 2, Section 1", "Chapter 2, Section 2"], ...],
+    "Conclusion": ["Conclusion Paragraph 1", "Conclusion Paragraph 2", ...]
 }
 
 ```
@@ -172,6 +172,7 @@ These trees can descend to any depth.  A text like the Mishnah Torah contains ma
 
 
 # Titles
+
 ## Title Nodes
    * presentation
 
