@@ -7,13 +7,13 @@ And it can make index records quite a bit more complicated.
 
 #Structure of an Index record
 ## Required Attributes
-* schema (A dictionary, see [Index Schemas](#index-schemas) below)
-* categories (array of strings)
-* title (string) - This field is the PK of the Index record.  It's value should be identical to the 'key' field of the root schema node.
+* `schema` (A dictionary, see [Index Schemas](#index-schemas) below)
+* `categories` (array of strings)
+* `title` (string) - This field is the PK of the Index record.  It's value should be identical to the 'key' field of the root schema node.
 
 ## Optional Attributes
-* alt_structs (A dictionary, see [Alternate Structures](#alternate-structures) below)
-* order (array of integers)
+* `alt_structs` (A dictionary, see [Alternate Structures](#alternate-structures) below)
+* `order` (array of integers)
 
 # Index Schemas
 Text structures are trees made up of nodes.
@@ -71,20 +71,20 @@ The Index schema describing the book looks like this.  (We'll discuss the conten
 }
 ```
 The first two are pretty easy:
-* "key": a text field.  For a single node schema like this, the value of "key" is the same as the value of the "title" field on the Index record.  
-* "nodeType": This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
+* `key`: a text field.  For a single node schema like this, the value of "key" is the same as the value of the "title" field on the Index record.  
+* `nodeType`: This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
 
 The other two are a bit more complex:
-* "titles": is an array of dictionaries specifying titles for this node. Each dictionary has keys:
-    * "text": the title string
-    * "lang": either "en" or "he"
-    * and optionally, "primary": this field needs to be present and true for exactly one Hebrew and one English title.
+* `titles`: is an array of dictionaries specifying titles for this node. (For the full description of how titles work, see [Titles](#titles) below) Each title dictionary has two required keys:
+    * `text`: the title string
+    * `lang`: either "en" or "he"
+    * and optionally, `primary`: this field needs to be present and true for exactly one Hebrew and one English title.
  
-* "nodeParameters":  a dictionary of parameters describing the jagged array. 
-    * "depth": Integer: the depth of the Jagged Array
-    * "addressTypes": Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
-    * "sectionNames": Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
-    * and optionally, "lengths": Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
+* `nodeParameters`:  a dictionary of parameters describing the jagged array. 
+    * `depth`: Integer: the depth of the Jagged Array
+    * `addressTypes`: Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
+    * `sectionNames`: Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
+    * and optionally, `lengths`: Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
 
 ### Complex Schemas (Multi-Node Trees)
 
@@ -123,6 +123,22 @@ The Index record looks like this:
     "nodes": [
         {
             "key": "Introduction",
+            "titles": [
+                {
+                    "lang": "en",
+                    "text": "Introduction",
+                    "primary": True
+                },
+                {
+                    "lang": "en",
+                    "text": "Intro",
+                },
+                {
+                    "lang": "he",
+                    "text": "הקדמה",
+                    "primary": True
+                }
+            ],
             "nodeType": "JaggedArrayNode",
             "nodeParameters": {
                 "depth": 1,
@@ -136,6 +152,18 @@ The Index record looks like this:
         },
         {
             "key": "Contents",
+            "titles": [
+                {
+                    "lang": "en",
+                    "text": "Contents",
+                    "primary": True
+                },
+                {
+                    "lang": "he",
+                    "text": "תוכן",
+                    "primary": True
+                }
+            ],
             "nodeType": "JaggedArrayNode",
             "nodeParameters": {
                 "depth": 2,
@@ -151,6 +179,22 @@ The Index record looks like this:
         },
         {
             "key": "Conclusion",
+            "titles": [
+                {
+                    "lang": "en",
+                    "text": "Conclusion",
+                    "primary": True
+                },
+                {
+                    "lang": "en",
+                    "text": "Ending",
+                },
+                {
+                    "lang": "he",
+                    "text": "סיום",
+                    "primary": True
+                }
+            ],
             "nodeType": "JaggedArrayNode",
             "nodeParameters": {
                 "depth": 1,
@@ -172,11 +216,18 @@ These trees can descend to any depth.  A text like the Mishnah Torah contains ma
 
 
 # Titles
-
-## Title Nodes
-   * presentation
+Above we saw a few cases of simple node titling.  For all of these, the node titles were listed explicitly on the node.  That is one of three potential ways that nodes can be titled.  They can also refer to a shared title (or "term"), shared by many nodes across the library, or they can be an untitled 'default' node.  These options are discussed below, but first, let's look at how titles of nodes in a complex tree are put together. 
 
 ## How titles are put together 
+The full title of any node is built up from the title of all of its parents, in order.  
+
+## Title Nodes
+As we said above, each title dictionary has two required keys:
+    * `text`: the title string
+    * `lang`: either "en" or "he"
+    * and optionally, `primary`: this field needs to be present and true for exactly one Hebrew and one English title.
+   * presentation
+
 ## Shared Titles (Terms)
 ## Default Nodes
 
@@ -210,6 +261,22 @@ The Index record looks like this:
     "nodes": [
         {
             "key": "Introduction",
+            "titles": [
+                {
+                    "lang": "en",
+                    "text": "Introduction",
+                    "primary": True
+                },
+                {
+                    "lang": "en",
+                    "text": "Intro",
+                },
+                {
+                    "lang": "he",
+                    "text": "הקדמה",
+                    "primary": True
+                }
+            ],
             "nodeType": "JaggedArrayNode",
             "nodeParameters": {
                 "depth": 1,
@@ -223,7 +290,7 @@ The Index record looks like this:
         },
         {
             "key": "default",
-            "default": True
+            "default": True,
             "nodeType": "JaggedArrayNode",
             "nodeParameters": {
                 "depth": 2,
@@ -239,6 +306,22 @@ The Index record looks like this:
         },
         {
             "key": "Conclusion",
+            "titles": [
+                {
+                    "lang": "en",
+                    "text": "Conclusion",
+                    "primary": True
+                },
+                {
+                    "lang": "en",
+                    "text": "Ending",
+                },
+                {
+                    "lang": "he",
+                    "text": "סיום",
+                    "primary": True
+                }
+            ],
             "nodeType": "JaggedArrayNode",
             "nodeParameters": {
                 "depth": 1,
