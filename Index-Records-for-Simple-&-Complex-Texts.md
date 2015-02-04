@@ -107,60 +107,60 @@ The text looks like this.
 The Index record looks like this:
 ```
 {
-    "key": "Example Book"
-    "titles" : [
-		{
-			"lang" : "en",
-			"text" : "Example Book",
-			"primary" : true
-		}, 
-		{
-			"lang" : "he",
-			"text" : "דוגמא",
-			"primary" : true
-		}
-    ]
-    "nodes" : [
+    "key": "Example Book",
+    "titles": [
+        {
+            "lang": "en",
+            "text": "Example Book",
+            "primary": True
+        },
+        {
+            "lang": "he",
+            "text": "דוגמא",
+            "primary": True
+        }
+    ],
+    "nodes": [
         {
             "key": "Introduction",
-	    "nodeType" : "JaggedArrayNode",
-	    "nodeParameters" : {
-		"depth" : 1,
-		"sectionNames" : [ 
-			"Paragraph"
-		],
-		"addressTypes" : [ 
-			"Integer"
-		]
-	    },
+            "nodeType": "JaggedArrayNode",
+            "nodeParameters": {
+                "depth": 1,
+                "sectionNames": [
+                    "Paragraph"
+                ],
+                "addressTypes": [
+                    "Integer"
+                ]
+            },
         },
         {
             "key": "Contents",
-	    "nodeType" : "JaggedArrayNode",
-	    "nodeParameters" : {
-		"depth" : 2,
-		"sectionNames" : [ 
-			"Chapter",
-			"Section
-		],
-		"addressTypes" : [ 
-			"Integer",
-			"Integer
-		]
-	    },
+            "nodeType": "JaggedArrayNode",
+            "nodeParameters": {
+                "depth": 2,
+                "sectionNames": [
+                    "Chapter",
+                    "Section"
+                ],
+                "addressTypes": [
+                    "Integer",
+                    "Integer"
+                ]
+            },
         },
         {
             "key": "Conclusion",
-	    "nodeType" : "JaggedArrayNode",
-	    "nodeParameters" : {
-		"depth" : 1,
-		"sectionNames" : [ 
-			"Paragraph"
-		],
-		"addressTypes" : [ 
-			"Integer"
-		]
-	    }
+            "nodeType": "JaggedArrayNode",
+            "nodeParameters": {
+                "depth": 1,
+                "sectionNames": [
+                    "Paragraph"
+                ],
+                "addressTypes": [
+                    "Integer"
+                ]
+            }
         }
     ]
 }
@@ -193,61 +193,61 @@ Index Record:
 The Index record looks like this:
 ```
 {
-    "key": "Example Book"
-    "titles" : [
-		{
-			"lang" : "en",
-			"text" : "Example Book",
-			"primary" : true
-		}, 
-		{
-			"lang" : "he",
-			"text" : "דוגמא",
-			"primary" : true
-		}
-    ]
-    "nodes" : [
+    "key": "Example Book",
+    "titles": [
+        {
+            "lang": "en",
+            "text": "Example Book",
+            "primary": True
+        },
+        {
+            "lang": "he",
+            "text": "דוגמא",
+            "primary": True
+        }
+    ],
+    "nodes": [
         {
             "key": "Introduction",
-	    "nodeType" : "JaggedArrayNode",
-	    "nodeParameters" : {
-		"depth" : 1,
-		"sectionNames" : [ 
-			"Paragraph"
-		],
-		"addressTypes" : [ 
-			"Integer"
-		]
-	    },
+            "nodeType": "JaggedArrayNode",
+            "nodeParameters": {
+                "depth": 1,
+                "sectionNames": [
+                    "Paragraph"
+                ],
+                "addressTypes": [
+                    "Integer"
+                ]
+            },
         },
         {
             "key": "default",
-            "default": True,
-	    "nodeType" : "JaggedArrayNode",
-	    "nodeParameters" : {
-		"depth" : 2,
-		"sectionNames" : [ 
-			"Chapter",
-			"Section
-		],
-		"addressTypes" : [ 
-			"Integer",
-			"Integer
-		]
-	    },
+            "default": True
+            "nodeType": "JaggedArrayNode",
+            "nodeParameters": {
+                "depth": 2,
+                "sectionNames": [
+                    "Chapter",
+                    "Section"
+                ],
+                "addressTypes": [
+                    "Integer",
+                    "Integer"
+                ]
+            },
         },
         {
             "key": "Conclusion",
-	    "nodeType" : "JaggedArrayNode",
-	    "nodeParameters" : {
-		"depth" : 1,
-		"sectionNames" : [ 
-			"Paragraph"
-		],
-		"addressTypes" : [ 
-			"Integer"
-		]
-	    }
+            "nodeType": "JaggedArrayNode",
+            "nodeParameters": {
+                "depth": 1,
+                "sectionNames": [
+                    "Paragraph"
+                ],
+                "addressTypes": [
+                    "Integer"
+                ]
+            }
         }
     ]
 }
