@@ -1,6 +1,6 @@
-**This development is in progress on the [r3](https://github.com/blockspeiser/Sefaria-Project/tree/r3) branch**
+**This document is in progress.  It describes the new format of Index records that will be live once the development on the [r3](https://github.com/blockspeiser/Sefaria-Project/tree/r3) branch is pushed to master**
 
-#Overview 
+# Overview 
 For the first couple years, all texts in Sefaria has a Book-Chapter-Verse kind of structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a reactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.  We believe that this will allow us to support a broad range of text structures.
 
 And it can make index records quite a bit more complicated. 
@@ -98,12 +98,98 @@ The text looks like this.
 ```
 {
 "Introduction": ["Intro Paragraph 1", "Intro Paragraph 2", ...],
+"Contents": [["Chapter 1, Section 1", "Chapter 1, Section 2"],["Chapter 2, Section 1", "Chapter 2, Section 2"], ...],
+"Conclusion": ["Conclusion Paragraph 1", "Conclusion Paragraph 2", ...]
+}
+
+```
+
+The Index record looks like this:
+```
+{
+    "key": "Example Book"
+    "titles" : [
+		{
+			"lang" : "en",
+			"text" : "Example Book",
+			"primary" : true
+		}, 
+		{
+			"lang" : "he",
+			"text" : "דוגמא",
+			"primary" : true
+		}
+    ]
+    "nodes" : [
+        {
+            "key": "Introduction",
+	    "nodeType" : "JaggedArrayNode",
+	    "nodeParameters" : {
+		"depth" : 1,
+		"sectionNames" : [ 
+			"Paragraph"
+		],
+		"addressTypes" : [ 
+			"Integer"
+		]
+	    },
+        },
+        {
+            "key": "Contents",
+	    "nodeType" : "JaggedArrayNode",
+	    "nodeParameters" : {
+		"depth" : 2,
+		"sectionNames" : [ 
+			"Chapter",
+			"Section
+		],
+		"addressTypes" : [ 
+			"Integer",
+			"Integer
+		]
+	    },
+        },
+        {
+            "key": "Conclusion",
+	    "nodeType" : "JaggedArrayNode",
+	    "nodeParameters" : {
+		"depth" : 1,
+		"sectionNames" : [ 
+			"Paragraph"
+		],
+		"addressTypes" : [ 
+			"Integer"
+		]
+	    }
+        }
+    ]
+}
+```
+
+The root node in the schema, besides the required `key` and `titles` attributes, has an attribute called `nodes`.  This is a list of dictionaries, each of those dictionaries itself containing a node.  Look at the keys of each of those children.  They match the keys of the dictionary of the text.  Each of those children nodes in the Index record describes how that section of the text is structured.  
+
+These trees can descend to any depth.  A text like the Mishnah Torah contains many nodes: general introductions followed by 14 books, each with an introductory verse and then many sections, and then each section has chapters and laws. 
+
+
+# Titles
+## Title Nodes
+   * presentation
+
+## How titles are put together 
+## Shared Titles (Terms)
+## Default Nodes
+
+Text:
+```
+{
+"Introduction": ["Intro Paragraph 1", "Intro Paragraph 2", ...],
 "default": [["Chapter 1, Section 1", "Chapter 1, Section 2"],["Chapter 2, Section 1", "Chapter 2, Section 2"], ...],
 "Conclusion": ["Conclusion Paragraph 1", "Conclusion Paragraph 2", ...]
 }
 
 ```
 
+Index Record:
 The Index record looks like this:
 ```
 {
@@ -167,17 +253,8 @@ The Index record looks like this:
 }
 ```
 
-The root node in the schema, besides the required `key` and `titles` attributes, has an attribute called `nodes`.  This is a list of dictionaries, each of those dictionaries itself containing a node.  Look at the keys of each of those children.  They match the keys of the dictionary of the text.  Each of those children nodes in the Index record describes how that section of the text is structured.  
+If a node has `"default": True`, then its key must be `default` and it can not have titles or a shared title. 
 
-These trees can descend to any depth.  A text like the Mishnah Torah contains many nodes: general introductions followed by 14 books, each with an introductory verse and then many sections, and then each section has chapters and laws. 
-
-Did you notice the `"default": True` in the node with key `default`?  In order to understand that, we need to look a bit deeper into how titles are handled.  
-
-# Titles
-## Title Nodes
-   * presentation
-## How titles are put together 
-## Shared Titles (Terms)
 
 # Alternate Structures
 
