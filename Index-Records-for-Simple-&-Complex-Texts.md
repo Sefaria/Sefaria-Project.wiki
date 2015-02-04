@@ -7,12 +7,12 @@ And it can make index records quite a bit more complicated.
 
 #Structure of an Index record
 ## Required Attributes
-* schema (dict, see below)
+* schema (A dictionary, see [Index Schemas](#index-schemas) below)
 * categories (array of strings)
 * title (string) - This field is the PK of the Index record.  It's value should be identical to the 'key' field of the root schema node.
 
 ## Optional Attributes
-* alt_structs (dict, see below)
+* alt_structs (A dictionary, see [Alternate Structures](#alternate-structures) below)
 * order (array of integers)
 
 # Index Schemas
