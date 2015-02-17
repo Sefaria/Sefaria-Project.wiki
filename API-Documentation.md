@@ -154,6 +154,29 @@ Returns metadata about the requested text, including section names, title varian
 ## GET /api/links/:ref
 Returns a list of connections known for the given segment of text.
 
+e.g. `http://www.sefaria.org/api/links/Exodus.1.12`
+
+Returns an array, with each element of the array looking like:
+```
+{
+	"category": "Commentary",
+	"commentator": "Rashi",
+	"heCommentator": "רש\"י",
+	"type": "commentary",
+	"anchorRef": "Exodus 1:12",
+	"anchorText": "",
+	"sourceRef": "Rashi on Exodus 1:12:1",
+	"commentaryNum": 1,
+	"anchorVerse": 12,
+	"heTitle": "רש\"י על שמות",
+	"text": "In any way in which they deigned to oppress, that was where the heart of the Holy Blessed One [saw fit to] increase and spread out.",
+	"_id": "5234a6adedbab465c9549b14",
+	"ref": "Rashi on Exodus 1.12.1",
+	"he": "<b>וכאשר יענו אתו.</b> בכל מה שהם נותנין לב לענות, כן לב הקדוש ברוך הוא להרבות ולהפריץ: "
+},
+
+```
+
 # POST Methods
 Building custom parsers for available digital texts is the fastest way to help Sefaria grow. POST methods allow conributors to work locally on parsing texts and post their results when ready.
 
@@ -292,4 +315,50 @@ text_whole = {
 	]
 }
 post_text("Sefer Ploni", text_whole)
-```	
+```
+
+## POST /api/links/
+Adds links.  
+
+Payload can be one Link object, or an array of many.
+
+Each link object has two required fields - `refs` which is an array of two references, and `type` which is a string indicating the type of the link.  `type` can be any text value or an empty string.   
+
+Commonly used values of `type`:
+```
+commentary
+quotation
+reference
+summary
+explication
+related
+midrash
+ein mishpat
+mesorat hashas
+```
+
+Optional attributes are `auto` which is Boolean, and `generated_by` which is included if `auto` is true, and is a string identifying the process that added the link.
+
+Example payload:
+```
+            {
+                "refs": [
+                		"Shabbat 15b:6", 
+                		"Exodus 3:4"
+                	],
+                "type": "quotation",
+            }
+```
+
+Example payload of an automated process:
+```
+            {
+                "refs": [
+                		"Shabbat 5b:4-8", 
+                		"Mishnah Shabbat 1:3-4"
+                	],
+                "type": "Mishnah in Talmud",
+                "auto": True,
+                "generated_by": "connect_mishnah",
+            }
+```
