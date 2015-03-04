@@ -1,7 +1,7 @@
 We would like to offer third party websites and bloggers a simple Javascript Plugin which would automatically turn any citations to Jewish texts found on a page into links which could either bring up a modal window to display the text on site, or a link out to the text on Sefaria.
 
 ## 1. Scan the current page for any citations that Sefaria understands, wrap them in a tag.
-Sefaria currently undergoes a similar process for creating links from inline text citations. The code this is here: https://github.com/blockspeiser/Sefaria-Project/blob/master/static/js/util.js#L1180
+Sefaria currently undergoes a similar process for creating links from inline text citations. The code this is here: https://github.com/blockspeiser/Sefaria-Project/blob/master/static/js/util.js#L1324
 
 This technique creates one gigantic regular expression out of the full list of known text titles. For development purposes, an up-to-date list can be obtained from our API here: http://www.sefaria.org/api/index/titles. When we move to serve this plugin from production, we can dynamically include this data in the body of the script. 
 
