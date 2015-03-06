@@ -7,8 +7,11 @@ This technique creates one gigantic regular expression out of the full list of k
 
 Applying a regular expression to wrap found text across and entire DOM tree reliably can be tricky. The Sefaria Source Sheet builder makes use https://github.com/padolsey/findAndReplaceDOMText
 
+## 1.1 Dealing with Ibid
+We will also need a way to link et. al.-style links and Ibid style links, such as "(20:40)" or (Ibid 2:34), which need to be interpreted as a reference to the last book crawled by the script.
+
 ## 1.5 Make citations link out to Sefaria
-Turning full citations into outbound links to Sefaria should be easy -- any valid citation can be used as a Sefaria URL. We will also need a way to link et. al.-style links, such as "(20:40)", which needs to be interpreted as a reference to the last book crawled by the script.
+Turning full citations into outbound links to Sefaria should be easy -- any valid citation can be used as a Sefaria URL.
 
 ## 2. Display text in a modal window on site
 With a valid citation you can call http://www.sefaria.org/api/texts/:citaton to retrieve any available text. When a response is available in the `text` and/or `he` fields, they can be used to populate a modal window anchored to the citation show the text. A link in the modal window can also be available to bring users from the preview to our site. 
