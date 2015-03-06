@@ -11,8 +11,9 @@ Applying a regular expression to wrap found text across and entire DOM tree reli
 Turning full citations into outbound links to Sefaria should be easy -- any valid citation can be used as a Sefaria URL. We will also need a way to link et. al.-style links, such as "(20:40)", which needs to be interpreted as a reference to the last book crawled by the script.
 
 ## 2. Display text in a modal window on site
+With a valid citation you can call http://www.sefaria.org/api/texts/:citaton to retrieve any available text. When a response is available in the `text` and/or `he` fields, they can be used to populate a modal window anchored to the citation show the text. A link in the modal window can also be available to bring users from the preview to our site. 
 
-
+You'll want to use the parameters `context=0&commentary=0` on this API call. Full documentation for our API can be found on our [[API Documentation]] page.
 
 ## Challenges
 1. Playing safe with host Javascript - don't break anyone's page!
