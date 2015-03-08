@@ -37,21 +37,19 @@ The Index schema describing the book looks like this.  (We'll discuss the conten
 {
 	"key" : "Genesis",
 	"nodeType" : "JaggedArrayNode",
-	"nodeParameters" : {
-		"lengths" : [ 
-			50, 
-			1533
-		],
-		"depth" : 2,
-		"sectionNames" : [ 
-			"Chapter", 
-			"Verse"
-		],
-		"addressTypes" : [ 
-			"Integer", 
-			"Integer"
-		]
-	},
+	"lengths" : [ 
+		50, 
+		1533
+	],
+	"depth" : 2,
+	"sectionNames" : [ 
+		"Chapter", 
+		"Verse"
+	],
+	"addressTypes" : [ 
+		"Integer", 
+		"Integer"
+	],
 	"titles" : [ 
 		{
 			"lang" : "en",
@@ -80,11 +78,11 @@ The other two are a bit more complex:
     * `lang`: either "en" or "he"
     * and optionally, `primary`: this field needs to be present and true for exactly one Hebrew and one English title.
  
-* `nodeParameters`:  a dictionary of parameters describing the jagged array. 
-    * `depth`: Integer: the depth of the Jagged Array
-    * `addressTypes`: Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
-    * `sectionNames`: Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
-    * and optionally, `lengths`: Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
+JaggedArray nodes have these attributes as well:
+* `depth`: Integer: the depth of the Jagged Array
+* `addressTypes`: Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
+* `sectionNames`: Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
+* and optionally, `lengths`: Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
 
 ### Complex Schemas (Multi-Node Trees)
 
@@ -140,15 +138,13 @@ The Index record looks like this:
                 }
             ],
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "depth": 1,
-                "sectionNames": [
-                    "Paragraph"
-                ],
-                "addressTypes": [
-                    "Integer"
-                ]
-            },
+            "depth": 1,
+            "sectionNames": [
+                "Paragraph"
+            ],
+            "addressTypes": [
+                "Integer"
+            ]
         },
         {
             "key": "Contents",
@@ -165,17 +161,15 @@ The Index record looks like this:
                 }
             ],
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "depth": 2,
-                "sectionNames": [
-                    "Chapter",
-                    "Section"
-                ],
-                "addressTypes": [
-                    "Integer",
-                    "Integer"
-                ]
-            },
+            "depth": 2,
+            "sectionNames": [
+                "Chapter",
+                "Section"
+            ],
+            "addressTypes": [
+                "Integer",
+                "Integer",
+            ]
         },
         {
             "key": "Conclusion",
@@ -196,15 +190,13 @@ The Index record looks like this:
                 }
             ],
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "depth": 1,
-                "sectionNames": [
-                    "Paragraph"
-                ],
-                "addressTypes": [
-                    "Integer"
-                ]
-            }
+            "depth": 1,
+            "sectionNames": [
+                "Paragraph"
+            ],
+            "addressTypes": [
+                "Integer"
+            ]
         }
     ]
 }
@@ -244,17 +236,15 @@ An Example node with shared titles"
 	"key" : "Genesis",
         "sharedTitle" : "Genesis",
 	"nodeType" : "JaggedArrayNode",
-	"nodeParameters" : {
-		"depth" : 2,
-		"sectionNames" : [ 
-			"Chapter", 
-			"Verse"
-		],
-		"addressTypes" : [ 
-			"Integer", 
-			"Integer"
-		]
-	}
+	"depth" : 2,
+	"sectionNames" : [ 
+		"Chapter", 
+		"Verse"
+	],
+	"addressTypes" : [ 
+		"Integer", 
+		"Integer"
+	]
 }
 ```
 ## Default Nodes
@@ -308,31 +298,27 @@ Example Index Record using `default`:
                 }
             ],
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "depth": 1,
-                "sectionNames": [
-                    "Paragraph"
-                ],
-                "addressTypes": [
-                    "Integer"
-                ]
-            },
+            "depth": 1,
+            "sectionNames": [
+                "Paragraph"
+            ],
+            "addressTypes": [
+                "Integer"
+            ]
         },
         {
             "key": "default",
             "default": True,
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "depth": 2,
-                "sectionNames": [
-                    "Chapter",
-                    "Section"
-                ],
-                "addressTypes": [
-                    "Integer",
-                    "Integer"
-                ]
-            },
+            "depth": 2,
+            "sectionNames": [
+                "Chapter",
+                "Section"
+            ],
+            "addressTypes": [
+                "Integer",
+                "Integer"
+            ]
         },
         {
             "key": "Conclusion",
@@ -353,15 +339,13 @@ Example Index Record using `default`:
                 }
             ],
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "depth": 1,
-                "sectionNames": [
-                    "Paragraph"
-                ],
-                "addressTypes": [
-                    "Integer"
-                ]
-            }
+            "depth": 1,
+            "sectionNames": [
+                "Paragraph"
+            ],
+            "addressTypes": [
+                "Integer"
+            ]
         }
     ]
 }
@@ -374,11 +358,9 @@ In these cases, the intermediate node, which usually does not have a `nodeType` 
 
 ```
             "nodeType": "JaggedArrayNode",
-            "nodeParameters": {
-                "sectionNames": ["Chapter"],
-                "addressTypes": ["Integer"],
-                "depth": 1,
-            }
+            "sectionNames": ["Chapter"],
+            "addressTypes": ["Integer"],
+            "depth": 1,
 ```
 
 # Alternate Structures
@@ -403,71 +385,65 @@ Here is an example of one section of the alternate structure of the book of Exod
                 {
                     "sharedTitle" : "Shemot",
                     "nodeType" : "ArrayMapNode",
-                    "nodeParameters" : {
-                        "depth" : 1,
-                        "sectionNames" : [ 
-                            "Aliyah"
-                        ],
-                        "wholeRef" : "Exodus 1:1-6:1",
-                        "refs" : [ 
-                            "Exodus 1:1-1:17", 
-                            "Exodus 1:18-2:10", 
-                            "Exodus 2:11-2:25", 
-                            "Exodus 3:1-3:15", 
-                            "Exodus 3:16-4:17", 
-                            "Exodus 4:18-4:31", 
-                            "Exodus 5:1-6:1"
-                        ],
-                        "addressTypes" : [ 
-                            "Integer"
-                        ]
-                    }
+                    "depth" : 1,
+                    "sectionNames" : [ 
+                       "Aliyah"
+                    ],
+                    "wholeRef" : "Exodus 1:1-6:1",
+                    "refs" : [ 
+                        "Exodus 1:1-1:17", 
+                        "Exodus 1:18-2:10", 
+                        "Exodus 2:11-2:25", 
+                        "Exodus 3:1-3:15", 
+                        "Exodus 3:16-4:17", 
+                        "Exodus 4:18-4:31", 
+                        "Exodus 5:1-6:1"
+                    ],
+                    "addressTypes" : [ 
+                        "Integer"
+                    ]
                 }, 
                 {
                     "sharedTitle" : "Vaera",
                     "nodeType" : "ArrayMapNode",
-                    "nodeParameters" : {
-                        "depth" : 1,
-                        "sectionNames" : [ 
-                            "Aliyah"
-                        ],
-                        "wholeRef" : "Exodus 6:2-9:35",
-                        "refs" : [ 
-                            "Exodus 6:2-6:13", 
-                            "Exodus 6:14-6:28", 
-                            "Exodus 6:29-7:7", 
-                            "Exodus 7:8-8:6", 
-                            "Exodus 8:7-8:18", 
-                            "Exodus 8:19-9:16", 
-                            "Exodus 9:17-9:35"
-                        ],
-                        "addressTypes" : [ 
-                            "Integer"
-                        ]
-                    }
+                    "depth" : 1,
+                    "sectionNames" : [ 
+                        "Aliyah"
+                    ],
+                    "wholeRef" : "Exodus 6:2-9:35",
+                    "refs" : [ 
+                        "Exodus 6:2-6:13", 
+                        "Exodus 6:14-6:28", 
+                        "Exodus 6:29-7:7", 
+                        "Exodus 7:8-8:6", 
+                        "Exodus 8:7-8:18", 
+                        "Exodus 8:19-9:16", 
+                        "Exodus 9:17-9:35"
+                    ],
+                    "addressTypes" : [ 
+                        "Integer"
+                    ]
                 }, 
                 {
                     "sharedTitle" : "Bo",
                     "nodeType" : "ArrayMapNode",
-                    "nodeParameters" : {
-                        "depth" : 1,
-                        "sectionNames" : [ 
-                            "Aliyah"
-                        ],
-                        "wholeRef" : "Exodus 10:1-13:16",
-                        "refs" : [ 
-                            "Exodus 10:1-10:11", 
-                            "Exodus 10:12-10:23", 
-                            "Exodus 10:24-11:3", 
-                            "Exodus 11:4-12:20", 
-                            "Exodus 12:21-12:28", 
-                            "Exodus 12:29-12:51", 
-                            "Exodus 13:1-13:16"
-                        ],
-                        "addressTypes" : [ 
-                            "Integer"
-                        ]
-                    }
+                    "depth" : 1,
+                    "sectionNames" : [ 
+                        "Aliyah"
+                    ],
+                    "wholeRef" : "Exodus 10:1-13:16",
+                    "refs" : [ 
+                        "Exodus 10:1-10:11", 
+                        "Exodus 10:12-10:23", 
+                        "Exodus 10:24-11:3", 
+                        "Exodus 11:4-12:20", 
+                        "Exodus 12:21-12:28", 
+                        "Exodus 12:29-12:51", 
+                        "Exodus 13:1-13:16"
+                    ],
+                    "addressTypes" : [ 
+                        "Integer"
+                    ]
                 }, 
 ...
 ```
