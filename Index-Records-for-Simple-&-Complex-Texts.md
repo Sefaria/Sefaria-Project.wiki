@@ -354,7 +354,7 @@ Example Index Record using `default`:
 # Numbered sections
 Intermediate nodes, meaning nodes that have children, generally reference their children by means of titles.  Optionally, these children can be references by number as well.  This is useful for books that have chapters that are both named and numbered.  
 
-In these cases, the intermediate node, which usually does not have a `nodeType` or `nodeParameters` field, will have them.  The two fields below, added to an intermediate node, would allow its children to be addressed by integer as well as by their titles. 
+In these cases, the intermediate node, which usually does not have `nodeType`, `sectionNames`, `addressTypes` and `depth` fields, will have them.  The fields and values below, added to an intermediate node, would allow its children to be addressed by integer as well as by their titles. 
 
 ```
             "nodeType": "JaggedArrayNode",
