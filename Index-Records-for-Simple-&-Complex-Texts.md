@@ -33,39 +33,53 @@ The content for this book looks like this:
 ```
 
 The Index schema describing the book looks like this.  (We'll discuss the contents below.):
+(Note: This is an example of a complete Index record, including the schema node in it. Other examples below might only show the schema node of the index record)
 ```
 {
-	"key" : "Genesis",
-	"nodeType" : "JaggedArrayNode",
-	"lengths" : [ 
-		50, 
-		1533
-	],
-	"depth" : 2,
-	"sectionNames" : [ 
-		"Chapter", 
-		"Verse"
-	],
-	"addressTypes" : [ 
-		"Integer", 
-		"Integer"
-	],
-	"titles" : [ 
-		{
-			"lang" : "en",
-			"text" : "Genesis",
-			"primary" : true
-		}, 
-		{
-			"lang" : "en",
-			"text" : "Bereshit"
-		}, 
-		{
-			"lang" : "he",
-			"text" : "בראשית",
-			"primary" : true
-		}
-	]
+    "_id" : ObjectId("4e4ab86cedbab45833000000"),
+    "title" : "Genesis",
+    "maps" : [],
+    "order" : [ 
+        1, 
+        1
+    ],
+    "categories" : [ 
+        "Tanach", 
+        "Torah"
+    ],
+    "schema" : {
+        "titles" : [ 
+            {
+                "lang" : "en",
+                "text" : "Genesis",
+                "primary" : True
+            }, 
+            {
+                "lang" : "en",
+                "text" : "Bereishit"
+            }, 
+            {
+                "lang" : "he",
+                "text" : "בראשית",
+                "primary" : True
+            }
+        ],
+        "nodeType" : "JaggedArrayNode",
+        "lengths" : [ 
+            50, 
+            1533
+        ],
+        "depth" : 2,
+        "sectionNames" : [ 
+            "Chapter", 
+            "Verse"
+        ],
+        "addressTypes" : [ 
+           "Integer", 
+            "Integer"
+        ],
+        "key" : "Genesis"
+    }
 }
 ```
 The first two are pretty easy:
