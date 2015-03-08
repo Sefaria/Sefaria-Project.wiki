@@ -36,7 +36,6 @@ The Index schema describing the book looks like this.  (We'll discuss the conten
 (Note: This is an example of a complete Index record, including the schema node in it. Other examples below might only show the schema node of the index record)
 ```
 {
-    "_id" : ObjectId("4e4ab86cedbab45833000000"),
     "title" : "Genesis",
     "maps" : [],
     "order" : [ 
