@@ -50,7 +50,7 @@ Some texts can be just be copy-and-pasted from other websites. Other texts will 
 It's important that Sefaria understand the correct structure of a text; that is, how it's divided up into appropriate subsections. For Tanach this means splitting it into "verses", for Mishnah it's splitting it into "mishnahs". Each text may have its own names for what these sections are called.
 
 ### How to add texts:
-1. Click Add new text + in the texts menu at the top left.
+1. Click "Add a Text" in the [table of contents](http://www.sefaria.org/texts).
 1. Type the name of the text you want to add. If Sefaria knows about the text already, it may replace what you write with a name variant that Sefaria considers to be the default.
 1. If Sefaria doesn't know anyting about the text yet, you'll have to describe the text first (see below).
 1. Follow the prompts that Sefaria gives to specify which part (chapter, page, section) of that text you want to add, then click OK.
