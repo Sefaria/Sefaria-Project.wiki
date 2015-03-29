@@ -1,7 +1,7 @@
 # Overview 
-For the first couple years, all texts in Sefaria has a Book-Chapter-Verse kind of structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a reactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.  We believe that this will allow us to support a broad range of text structures.
+For the first couple years, all texts in Sefaria has a Book-Chapter-Verse kind of structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a refactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.  This will allow us to support a broad range of text structures.
 
-And it can make index records quite a bit more complicated. 
+It makes index records quite a bit more complicated. 
 
 #Structure of an Index record
 ## Required Attributes
