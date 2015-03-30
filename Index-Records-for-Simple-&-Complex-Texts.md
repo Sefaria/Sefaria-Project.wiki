@@ -1,29 +1,29 @@
 # Overview 
-For the first couple years, all texts in Sefaria has a Book-Chapter-Verse kind of structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a refactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.  This will allow us to support a broad range of text structures.
+For the first couple years, all texts in Sefaria has a Book-Chapter-Verse kind of structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a refactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.  This allows us to support a broad range of text structures.
 
 It makes index records quite a bit more complicated. 
 
 #Structure of an Index record
 ## Required Attributes
-* `schema` (A dictionary, see [Index Schemas](#index-schemas) below)
-* `categories` (array of strings)
-* `title` (string) - This field is the PK of the Index record.  It's value should be identical to the 'key' field of the root schema node.
+* `schema` (dict) - Storage format and primary addressing scheme of the text. See [Index Schemas](#index-schemas).
+* `categories` (array of strings) - List of categories that the text is kept in, starting with the top level category
+* `title` (string) - Identifying string for the Index record.  It's value must be identical to the 'key' field of the root schema node and the primary title of the root schema node.
 
 ## Optional Attributes
-* `alt_structs` (A dictionary, see [Alternate Structures](#alternate-structures) below)
-* `order` (array of integers)
+* `alt_structs` (dict) - one or more alternate addressing scheme for this text [Alternate Structures](#alternate-structures).
+* `order` (array of integers) - Order that this text appears in, within its category
 
 # Index Schemas
-Text structures are trees made up of nodes.
+Index schemas define the structure of texts within the database.  These schemas are trees made up of nodes.
 In the Python code, these are nodes are instances of the class `sefaria.model.schema.SchemaNode` and its children.  The trees are stored in the database and transmitted through the API in a serialized form. 
 
 ## Serialized form
 The simplest Index records in the system have schema trees with just one node - a content node.  Specifically, they have a JaggedArrayNode, which is a type of content node.  
 
 ### Simple Schemas (Single Node Trees)
-Content nodes describe a repeating structure that text can be stored in.  Currently they are all JaggedArrayNodes - they describe a jagged array (array of arrays) structure.  
+Content nodes describe a repeating structure that the text is stored in, from that level of the tree on.  Currently, all content nodes are JaggedArrayNodes - they describe a jagged array (array of arrays) structure.  
 
-An example of a is the book of Genesis.  The text for Genesis is stored in a depth 2 jagged array - An array with 50 elements, each representing a chapter, and each element being an array containing strings, which are verses. 
+An example of a simple schema is the book of Genesis.  The text for Genesis is stored in a depth 2 jagged array - An array with 50 elements, each representing a chapter, and each element being an array containing strings, which are verses. 
 
 The content for this book looks like this:
 ```
@@ -79,11 +79,9 @@ The Index schema describing the book looks like this.  (We'll discuss the conten
     }
 }
 ```
-The first two are pretty easy:
+Properties of the schema:
 * `key`: a text field.  For a single node schema like this, the value of "key" is the same as the value of the "title" field on the Index record.  
 * `nodeType`: This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
-
-The other two are a bit more complex:
 * `titles`: is an array of dictionaries specifying titles for this node. (For the full description of how titles work, see [Titles](#titles) below) Each title dictionary has two required keys:
     * `text`: the title string
     * `lang`: either "en" or "he"
@@ -458,7 +456,6 @@ Here is an example of one section of the alternate structure of the book of Exod
                 }, 
 ...
 ```
-
 
 
 
