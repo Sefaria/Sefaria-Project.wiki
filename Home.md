@@ -1,3 +1,4 @@
+[<< Back to Sefaria](http://www.sefaria.org)
 ![The Sefaria Project](http://www.sefaria.org/static/img/sefaria-project.png)
 
 ### Frequently Asked Questions
