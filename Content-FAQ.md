@@ -19,3 +19,6 @@ We appreciate all of your suggestions — they help us prioritize which texts to
 
 ### Can you add more translations to the library? 
 We agree — the more translations, the better! As part of our commitment to making Jewish texts accessible to everyone, we provide texts in both Hebrew and translation (English, for now). We have imported public domain translations and allowed users to create crowd-sourced translations, but that’s not the only avenue we’ve been pursuing. We are also actively working with authors and publishers to release texts from copyright restrictions, making them free for use and reuse via Sefaria. [Read] (http://blog.sefaria.org/2015/02/11/sefaria-and-urim-publications-strike-unprecedented/) about our recent deal with Urim Publications to release the translation Mikraot Gedolot Hachut Hameshulash by Eliyahu Munk. 
+
+### Where are the vowels? 
+Getting the vowels for every text we have is no small task if they need to be inserted manually. We’re currently researching methods for automated vocalization, which we hope can give us a head start. If there are particular texts for which you think vowels are especially important, let us know so we can prioritize them. 
