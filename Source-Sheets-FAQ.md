@@ -44,5 +44,14 @@ Yes! Simply open up the source sheet and go to the “Options” at the top left
 ### Can I save my source sheet as a PDF?
 Yes - just go to "print" under the options menu. Click on it, and you will have the option to save it as a PDF. 
 
+### What’s the best way to print a source sheet? 
+Unfortunately, creating a web application that prints consistently across all browsers and operating systems is not a simple task. Be aware that your source sheet may look slightly different depending on the browser you print it from. We very much want to do the work to fix these issues, but in the meantime here are some tips for printing: 
+
+1.  Make use of the “Print Preview” feature in your browser's print dialog.   This will give you a preview of how your sheet will break over pages, and allow you to make any adjustments before printing. 
+
+2.  From the print dialog, you can also save a sheet as a PDF. Once saved as a PDF, your sheet will print reliably across systems. 
+
+3.  If you want to add black space between sources to ensure the pages break as you like, you can add a comment between sources and then hit “enter” as needed in the comment to add space. 
+
 ### What if I want to put a Sefaria source sheet on my own blog or website?
 No problem! You can put a Sefaria source sheet anywhere you like. Within the options menu, click on "embed sheet," and Sefaria will give you embed code to use on your site.
