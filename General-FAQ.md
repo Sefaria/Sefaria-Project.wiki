@@ -10,9 +10,6 @@ No. Because of our people’s quirky weekend and holiday reading habits, there w
 ### It seems like Sefaria is missing a lot of texts. When will it be complete?
 Sefaria is an ambitious project and will take many years to complete. Our scope is huge, but it isn’t infinite. What we’re thinking of as the core Jewish canon comprises around 1,000 texts. How long it will take us to get through these texts depends on two factors: (1) how many volunteers rise to the challenge and decide to contribute, and (2) how many people or institutions with existing texts and translations decide that Sefaria is a project they want to participate in. It’s currently too early to know for sure how these two factors will play out over the coming years.
 
-### Can you add _____ text to the library? 
-We appreciate all of your suggestions — they help us prioritize which texts to work on acquiring next. Our goal is to make all Jewish texts available in Sefaria’s library, and by the end of 2015, we expect to have twice as much content in our library. If you have ideas, please email our Content Director, Ari Elias Bachrach. 
-
 ### Will modern commentaries be included in Sefaria?
 Yes, although they may be presented differently than traditional, canonical commentaries. We want to offer access to as many points of view as possible, but we don’t want to impose points of view on anyone. Our first focus is in making the core texts of our tradition available. When we get to including modern and contemporary texts we may only display them once a reader has expressly asked to see them. Additionally, modern and contemporary texts that are under copyright will not be included without permission of the author or copyright holder.
 
