@@ -29,7 +29,15 @@ Yes. The Sefaria platform was designed with multiple languages in mind. We’d l
 Take a look at our [Roadmap](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd7da3e0822) for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app?
-Not yet, but some community members have created apps for [iOS](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) and Android using our textual library. 
+Not yet, but some community members have created apps for iOS and Android using our textual library. 
+
+### Android Apps
+[BetaMidrash] (https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash)
+
+### iOS Apps
+[Mishnah to Go] (https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8)
+[Daf Yomi] (https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=981030098&mt=8)
+[Yolaroo - Library of Jewish Texts] (https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8)
 
 ### Can I print your texts or reuse them on my website?
 Yes! Click the "About Text" button on any text, and check out its Source first. You may be required to give attribution when you reuse a text.
