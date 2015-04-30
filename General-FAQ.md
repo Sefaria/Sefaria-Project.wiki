@@ -32,12 +32,16 @@ Take a look at our [Roadmap](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd
 Not yet, but some community members have created apps for iOS and Android using our textual library. 
 
 _Android Apps_
-*[BetaMidrash] (https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash)
+
+[BetaMidrash] (https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash)
 
 _iOS Apps_
-*[Mishnah to Go] (https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8)
-*[Daf Yomi] (https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=981030098&mt=8)
-*[Yolaroo - Library of Jewish Texts] (https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8)
+
+[Mishnah to Go] (https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8)
+
+[Daf Yomi] (https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=981030098&mt=8)
+
+[Yolaroo - Library of Jewish Texts] (https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8)
 
 ### Can I print your texts or reuse them on my website?
 Yes! Click the "About Text" button on any text, and check out its Source first. You may be required to give attribution when you reuse a text.
