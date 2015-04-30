@@ -10,6 +10,12 @@ No. Because of our people’s quirky weekend and holiday reading habits, there w
 ### It seems like Sefaria is missing a lot of texts. When will it be complete?
 Sefaria is an ambitious project and will take many years to complete. Our scope is huge, but it isn’t infinite. What we’re thinking of as the core Jewish canon comprises around 1,000 texts. How long it will take us to get through these texts depends on two factors: (1) how many volunteers rise to the challenge and decide to contribute, and (2) how many people or institutions with existing texts and translations decide that Sefaria is a project they want to participate in. It’s currently too early to know for sure how these two factors will play out over the coming years.
 
+### Are you taking steps to make it easier to navigate the library? 
+With the help of professional graphic and user experience designers, we’re in the midst of the biggest and deepest redesign project that we’ve ever undertaken for Sefaria. We think you’ll be impressed with our results, so stay tuned! 
+
+### Why can’t I find what I’m looking for when I use the search function? 
+Our current search feature only works at the simplest level — matching words exactly as you enter them. We are in the process of developing an advanced search function that will allow users to filter by categories and texts. It will also be able to order results chronologically and support Hebrew morphology. 
+
 ### Will modern commentaries be included in Sefaria?
 Yes, although they may be presented differently than traditional, canonical commentaries. We want to offer access to as many points of view as possible, but we don’t want to impose points of view on anyone. Our first focus is in making the core texts of our tradition available. When we get to including modern and contemporary texts we may only display them once a reader has expressly asked to see them. Additionally, modern and contemporary texts that are under copyright will not be included without permission of the author or copyright holder.
 
@@ -29,7 +35,9 @@ Yes. The Sefaria platform was designed with multiple languages in mind. We’d l
 Take a look at our [Roadmap](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd7da3e0822) for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app?
-Not yet, but some community members have created apps for iOS and Android using our textual library. 
+We are in the early stages of developing an Android app for Sefaria. Our goal is to complete the app by the end of 2015. By mid-2016, we hope to deliver an iOS app. 
+
+In the meantime, check out the Andorid app and iOS mobile apps created by users in our community. Thanks to Sefaria’s open source capabilities, any third-party developer can develop an app using our data. 
 
 _Android Apps_
 
@@ -45,5 +53,8 @@ _iOS Apps_
 
 ### Can I print your texts or reuse them on my website?
 Yes! Click the "About Text" button on any text, and check out its Source first. You may be required to give attribution when you reuse a text.
+
+###I reported a bug. When will it be fixed? 
+Thank for you letting us know about the bug you encountered using Sefaria. We are doing our best to fix the issue so that you don’t experience this in the future. Please let us know if you continue to have a problem or encounter something new by emailing hello@sefaria.org. 
 
 Still have questions? Post them to our forum for discussion or send us an email.
