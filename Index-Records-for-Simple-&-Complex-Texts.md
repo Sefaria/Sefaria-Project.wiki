@@ -382,7 +382,7 @@ One structure, the one with the greatest detail, is used as the storage format o
 * The `nodeType` is generally `ArrayMapNode`
 * The root node has no titles.  It uses the titles of the schema root. 
 * All nodes of the alt structure do not have `key` fields.  
-* Terminal nodes in an alt structure have mappings to underlying references two attributes:
+* Terminal nodes in an alt structure have mappings to underlying references, using two attributes:
     * `wholeRef`: A single string, which has a ref to the whole range covered by this node
     * `refs`: A jagged array of refs
 
