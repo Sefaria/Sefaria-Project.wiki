@@ -46,10 +46,12 @@ Invoke plugin in click-to-popup mode
 
 Add some custom styling to the popup box
 ```
-	sefaria.link({popupStyles: {
-		color: "#e3fc11",
-                border: '4em solid black' 
-	}});
+	sefaria.link({
+		popupStyles: {
+			color: "#e3fc11",
+			border: '4em solid black' 
+		}
+	});
 ```
 
 Do all of the above, together
@@ -63,7 +65,6 @@ Do all of the above, together
 		}
 	});
 ```
-
 
 
 
