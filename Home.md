@@ -11,6 +11,9 @@
 ### Educators
 * [[Sefaria for Educators]]
 
+### Webmasters
+* [[Sefaria Auto-Linker]]
+
 ### Contributing Textually
 * [[Guide to Contributing]]
 * Current [[Textual Projects]]
