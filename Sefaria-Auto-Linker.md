@@ -1,5 +1,3 @@
-# This project is in process - to be available publicly soon. 
-
 # Sefaria Auto-Linker
 
 ## Embed Code
