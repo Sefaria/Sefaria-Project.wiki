@@ -151,6 +151,21 @@ Returns a list of all known text titles, including title variants and abbreviati
 ## GET /api/index/:title
 Returns metadata about the requested text, including section names, title variants, categories, and orders.
 
+The data is returned in a legacy form that only supports simple texts.  See the two endpoints below. 
+
+## GET /api/v2/index/:title
+Returns an index record, whether simple or complex, in the new format.
+The index record will be padded with related information:
+* references to shared titles are expanded
+* textual previews for alternate structures are included
+
+To get the raw, unmodified record, use the method below. 
+
+## GET /api/v2/raw/index/:title
+Returns the raw index record, as it is stored in the db
+
+To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
+
 ## GET /api/links/:ref
 Returns a list of connections known for the given segment of text.
 
@@ -230,6 +245,11 @@ def post_index(index):
 
 post_index(index)
 ```
+
+## POST /api/v2/raw/index/:title
+Posts an index record in the new format.  See [Index Records for Simple & Complex Texts] for details on the structure of index records. 
+
+To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
 ##POST /api/texts/:ref
 Posts the text named by ref. ref must name a text already known to Sefaria. When posting a new text, add a new index record first, either manually on the site or programatically as described above. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
