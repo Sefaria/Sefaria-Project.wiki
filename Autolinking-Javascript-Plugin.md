@@ -1,3 +1,6 @@
+# This project is now in process
+## See [[Sefaria Auto Linker]]
+
 We would like to offer third party websites and bloggers a simple Javascript Plugin which would automatically turn any citations to Jewish texts found on a page into links which could either bring up a modal window to display the text on site, or a link out to the text on Sefaria.
 
 ## 1. Scan the current page for any citations that Sefaria understands, wrap them in a tag.
