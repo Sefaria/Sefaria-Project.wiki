@@ -247,7 +247,7 @@ post_index(index)
 ```
 
 ## POST /api/v2/raw/index/:title
-Posts an index record in the new format.  See [Index Records for Simple & Complex Texts] for details on the structure of index records. 
+Posts an index record in the new format.  See [[Index Records for Simple & Complex Texts]] for details on the structure of index records. 
 
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
