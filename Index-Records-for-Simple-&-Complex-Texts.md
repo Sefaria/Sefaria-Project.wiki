@@ -6,7 +6,7 @@ It makes index records quite a bit more complicated.
 #API for complex Index records
 The API endpoint for GETing and POSTing index records in the new format is `/api/v2/raw/index/:title`. 
  
-It is also possible to GET and index from `/api/v2/index/:title` - records returned from that endpoint will be filled out with additional data, and are not fit for POSTing.  
+It is also possible to GET an index from `/api/v2/index/:title` - records returned from that endpoint will be filled out with additional data, and are not fit for POSTing.  
 
 See [[API Documentation]] for details. 
 
