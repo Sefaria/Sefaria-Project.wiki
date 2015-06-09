@@ -266,7 +266,16 @@ An Example node with shared titles"
 ## Default Nodes
 Look at our "Example Book" Index record above.  The section called 'Contents' seems to have some useless titles.  To refer to the main body of the book, I would need references like "Example Book, Contents 3:5".  What I really want to be able to say is "Example Book 3:5".  I want anything that isn't the Introduction or Conclusion to go the main body of the book.  I can accomplish this by making that node a default node.  
 
-A default node must have `key: "default"` along with `default: True` specified.  It can not have `titles` or `sharedTitle` attributes.  There can be only one default node among siblings in a tree. Once a default node is specified, references to the parent that do not match other nodes will default to matching from the default node and below. 
+Some rules about default nodes:
+
+* must have `key: "default"` 
+* must have `default: True` specified.  
+* can not have `titles` or `sharedTitle` attributes.  
+* must not have another sibling that is a default node (There can be only one default node among siblings.)
+* must be a content node (e.g. JaggedArrayNode), 
+* can not have any children nodes. 
+
+Once a default node is specified, references to the parent that do not match other nodes will default to matching from the default node and below. 
 
 Example text using `default`:
 ```
@@ -463,6 +472,5 @@ Here is an example of one section of the alternate structure of the book of Exod
                 }, 
 ...
 ```
-
 
 
