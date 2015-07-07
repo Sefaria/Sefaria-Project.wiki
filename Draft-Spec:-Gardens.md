@@ -9,8 +9,6 @@
 - Sources on Ecology and Kabbalah (R. Dr. David Seidenberg)
 - A sourcebook from Noam Tzion
 
-
-
 ## Metadata
 The types of metadata tracked on sources is defined on the Garden level. 
 
@@ -47,12 +45,22 @@ Any of the overview presentation types can be filtered
 * by tag
 (Filters could emphasize selected nodes or hide no-selected nodes.  Relevant question when filtering out a step in relationship tree)
 
-
-## Basic requirements - 
-* Include particular segments of text (refs) perhaps of particular versions in collection
-* Include blobs of text or content in collection
-* A garden can have many different types of relationships between sources
-
+## Concepts to Model
+### Garden
+### Garden Stop 
+* Source
+* Blob
+### Metadata on a stop
+Options:
+* Each garden define the shape of the metadata for a stop.  The stops carry the data.
+* Deine an [EAV](https://en.wikipedia.org/wiki/Entity–attribute–value_model) model (this seems mismatched for a nosql data store) 
+### Relationship between stops
+* Needs to have a type
+* Is this a first class entity?
+* If gardens define the shape of stops, then there can be multiple 'relationship type' fields
+### Ordered tree / TOC
+* This could potentially be derived from relationships
+* Or - it could be a first class entity
 
 ## Process issues - Working with our contributors
 * Getting a bibliography of sources
@@ -75,4 +83,4 @@ Gabe says - Everyone should be able to write a book on Sefaria
 
 Daniel - Anything can become a collection
 
-Sara - Collections as curricula with lenses into different levels of presentation
+Sara - Collections as curricula with lenses into different levels of presentation, e.g. Middle School, High School, College
