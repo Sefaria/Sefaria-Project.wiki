@@ -10,6 +10,29 @@
 - Sources on Ecology and Kabbalah (R. Dr. David Seidenberg)
 - A sourcebook from Noam Tzion
 
+## Plan
+* Stage 1:
+* * Bag of sources
+	Tags / Time / Geo
+
+	Author Interface: 
+		Add a source / version
+		Add a translation? 
+	
+	User presentation:
+		Sort by time / era
+		Sort by tag
+		Show on map?
+		Map over time?
+
+Stage 1+:
+	Add relationships
+			
+Stage 2:
+	TOC
+	BLOBS
+
+
 &nbsp;
 ## Metadata
 The types of metadata tracked on sources is defined on the Garden level. 
@@ -86,7 +109,8 @@ Options:
 * Relationship to source sheets
 * Regarding texts that we don't have Index records for - do we have an Index record created for all of them or allow creation of loosely referenced texts?
 * Do we allow editing of texts in the garden, diverging from the core library?
-	
+* If we handle transclusion of texts, can a Garden be conceived of as a complex text? 
+
 &nbsp;
 ##Notes from the team
 Gabe says - Everyone should be able to write a book on Sefaria
