@@ -46,18 +46,23 @@ Any of the overview presentation types can be filtered
 (Filters could emphasize selected nodes or hide no-selected nodes.  Relevant question when filtering out a step in relationship tree)
 
 ## Concepts to Model
+
 ### Garden
+
 ### Garden Stop 
 * Source
 * Blob
+
 ### Metadata on a stop
 Options:
 * Each garden define the shape of the metadata for a stop.  The stops carry the data.
 * Deine an [EAV](https://en.wikipedia.org/wiki/Entity–attribute–value_model) model (this seems mismatched for a nosql data store) 
+
 ### Relationship between stops
 * Needs to have a type
 * Is this a first class entity?
 * If gardens define the shape of stops, then there can be multiple 'relationship type' fields
+
 ### Ordered tree / TOC
 * This could potentially be derived from relationships
 * Or - it could be a first class entity
