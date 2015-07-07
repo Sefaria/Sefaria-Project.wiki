@@ -28,6 +28,7 @@ The types of metadata tracked on sources is defined on the Garden level.
 - Binary relationship - typed, directional
 	e.g. "Influenced"
 
+&nbsp;
 ## Presentation types
 The types of presentation available are defined on the Garden level. 
 
@@ -47,6 +48,7 @@ Any of the overview presentation types can be filtered
 * by tag
 (Filters could emphasize selected nodes or hide no-selected nodes.  Relevant question when filtering out a step in relationship tree)
 
+&nbsp;
 ## Concepts to Model
 
 ### Garden
@@ -69,12 +71,14 @@ Options:
 * This could potentially be derived from relationships
 * Or - it could be a first class entity
 
+&nbsp;
 ## Process issues - Working with our contributors
 * Getting a bibliography of sources
 * Creating Indexes (or not)
 * Entering text
 * Protecting text
 
+&nbsp;
 ## Other Questions
 * Curation / permission
 * Relationship between TOC type view of text and Reader
@@ -83,8 +87,7 @@ Options:
 * Regarding texts that we don't have Index records for - do we have an Index record created for all of them or allow creation of loosely referenced texts?
 * Do we allow editing of texts in the garden, diverging from the core library?
 	
-
-
+&nbsp;
 ##Notes from the team
 Gabe says - Everyone should be able to write a book on Sefaria
 
