@@ -10,28 +10,29 @@
 - Sources on Ecology and Kabbalah (R. Dr. David Seidenberg)
 - A sourcebook from Noam Tzion
 
-## Plan
-* Stage 1:
-* * Bag of sources
-	Tags / Time / Geo
+## Scope
+* Stage 1 - (Support for Kabbalah and Ecology)
+  * Bag of sources
+  * Tags / Time / Geo
 
-	Author Interface: 
-		Add a source / version
-		Add a translation? 
+  * Author Interface: 
+    * Add a source / version	
+    * NTH: Add a translation
 	
-	User presentation:
-		Sort by time / era
-		Sort by tag
-		Show on map?
-		Map over time?
+  * User presentation:
+    * Sort by time / era
+    * Sort by tag
+    * NTH: Show on map
+    * NTH: Map over time
 
-Stage 1+:
-	Add relationships
-			
-Stage 2:
-	TOC
-	BLOBS
+* Stage 1+ - (Support for Ariel Mayse's research):
+  * support relationships between sources in data model
+  * visual presentation of source relationships
+  * NTH: author interface support for adding relationships 
 
+* Stage 2 - (Support for Noam Zion):
+  * TOC presentation
+  * BLOBS
 
 &nbsp;
 ## Metadata
