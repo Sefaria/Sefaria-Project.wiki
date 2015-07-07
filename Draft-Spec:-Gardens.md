@@ -3,12 +3,14 @@
 * Sources and texts in a garden can carry many elements of metadata about themselves and about their relationships to other texts/sources. 
 * The presentation of a garden is not set - it can be viewed by the user in many different ways. 
 
+&nbsp;
 ## Initial Gardens:
 - Sources on Jerusalem (R. Mike Feuer) 
 - Study of a Teaching of the Maggid (R. Dr. Ariel Mayse)
 - Sources on Ecology and Kabbalah (R. Dr. David Seidenberg)
 - A sourcebook from Noam Tzion
 
+&nbsp;
 ## Metadata
 The types of metadata tracked on sources is defined on the Garden level. 
 
