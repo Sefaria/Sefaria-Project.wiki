@@ -9,10 +9,8 @@
 - Sources on Ecology and Kabbalah (R. Dr. David Seidenberg)
 - A sourcebook from Noam Tzion
 
-## Metadata and Presentation for a Garden
-The types of metadata tracked on sources and the ways that it can be presented are defined on the Garden level. 
-
 ## Metadata
+The types of metadata tracked on sources is defined on the Garden level. 
 
 ### Types of Metadata on Sources 
 
@@ -29,6 +27,8 @@ The types of metadata tracked on sources and the ways that it can be presented a
 	e.g. "Influenced"
 
 ## Presentation types
+The types of presentation available are defined on the Garden level. 
+
 ### Overview presentation types
 * Table of contents / Tree
 * By Era (also a tree?)
