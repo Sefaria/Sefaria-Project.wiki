@@ -15,6 +15,7 @@
   * Bag of sources
   * Tags
     * Part of Generic tag feature?
+    * Collection tag is a particular kind of tag
     * Present endorsed/owned tags separately from general tags?
   * Time
   * Geo
