@@ -22,15 +22,18 @@
   * User presentation:
     * Sort by time / era
     * Sort by tag
-    * NTH: Show on map
-    * NTH: Map over time
 
-* Stage 1+ - (Support for Ariel Mayse's research):
+* Stage 2 - (Support for Ariel Mayse's research):
   * support relationships between sources in data model
+    * Based on our core Link model
+    * Support ad-hoc generation of influence / impact of a particular source 
+    * Support Ariel's work with a protected link type, if neccesary
   * visual presentation of source relationships
   * NTH: author interface support for adding relationships 
+  * NTH: Show on map
+  * NTH: Map over time
 
-* Stage 2 - (Support for Noam Zion):
+* Stage 3 - (Support for Noam Zion):
   * TOC presentation
   * BLOBS
 
