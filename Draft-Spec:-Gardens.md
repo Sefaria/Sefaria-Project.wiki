@@ -13,7 +13,11 @@
 ## Scope
 * Stage 1 - (Support for Kabbalah and Ecology)
   * Bag of sources
-  * Tags / Time / Geo
+  * Tags
+    * Part of Generic tag feature?
+    * Present endorsed/owned tags separately from general tags?
+  * Time
+  * Geo
 
   * Author Interface: 
     * Add a source / version	
@@ -27,7 +31,7 @@
   * support relationships between sources in data model
     * Based on our core Link model
     * Support ad-hoc generation of influence / impact of a particular source 
-    * Support Ariel's work with a protected link type, if neccesary
+    * Present endorsed/owned links separately from general links?
   * visual presentation of source relationships
   * NTH: author interface support for adding relationships 
   * NTH: Show on map
