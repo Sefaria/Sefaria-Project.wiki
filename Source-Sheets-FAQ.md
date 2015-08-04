@@ -14,7 +14,9 @@ Once a source is on your source sheet, you can click and drag to move it somewhe
 Yes! When you click in to a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around. 
 
 ###How can I add images to my source sheet?
-When you click on a comment or text, our text editor will open. Click on the little picture, and you will have the option to add pictures (or images of texts) to your source sheet. 
+Currently, images are only support in Source Sheets by embedding images that already have a public link on the web. If you find an image online, you'll want to copy the URL to that image first. If you have an image on your computer, you'll first need to upload it to a public website (such as [imgur](http://www.imgur.com) or Dropbox) that can give your image a publicly accessible link. 
+
+You can then add an image inside any text of comment in a sheet. Click the text to edit it, then click in the "image" icon in the editor toolbar. An options window will open that will allow you to add the image by entering its URL. Other options in this window will allow you to control its size and placement as well.
 
 ### Tell me about the formatting options on this source sheet builder!
 The buttons in the upper right-hand corner are the language controls. You can switch between Hebrew, Hebrew-English, and English with the Alef/A buttons. The paragraph buttons give you control over where the two languages go.
