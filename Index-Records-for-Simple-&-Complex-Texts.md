@@ -401,7 +401,7 @@ One structure, the one with the greatest detail, is used as the storage format o
 * Terminal nodes in an alt structure have mappings to underlying references, using one or two attributes:
     * `wholeRef`: A single string, which has a ref to the whole range covered by this node
     * `refs`: (required only when `depth` is greater than zero) A jagged array of refs the correspond to how `wholeRef` is broken into sections named by `sectionNames`.
-* Display attributes can be set which affect who an alternate structure is visualized in the Table of Contents:
+* Display attributes can be set which affect how an alternate structure is visualized in its Table of Contents:
     * `includeSections`: when True, the node will include links to each individual section within `wholeRef` underneath the alternate node name (e.g., [Zohar](http://www.sefaria.org/Zohar)).
 
 Here is an example of one section of the alternate structure of the book of Exodus
