@@ -375,6 +375,18 @@ Example Index Record using `default`:
     ]
 }
 ```
+### Another example for handling introductions
+An example of how to handle introductions that precede numbered content. 
+
+Let's say there is a chapter called "Laws" which has an Introduction with 3 paragraphs, then 10 laws, each with sub-sections. We should create three nodes for it:
+
+    SchemaNode: "Laws" with two children:
+        JaggedArrayNode: "Introduction"
+            depth: 1
+            sectionNames: ["Paragraph"]
+        default JaggedArrayNode
+            depth: 2
+            sectionNames: ["Law","Subsection"]	
 
 # Numbered sections
 Intermediate nodes, meaning nodes that have children, generally reference their children by means of titles.  Optionally, these children can be references by number as well.  This is useful for books that have chapters that are both named and numbered.  
@@ -474,5 +486,4 @@ Here is an example of one section of the alternate structure of the book of Exod
                 }, 
 ...
 ```
-
 
