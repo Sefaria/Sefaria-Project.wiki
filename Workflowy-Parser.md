@@ -1,3 +1,17 @@
 ###### A script for parsing an Index (table of contents), a Version (text), and shared terms from Workflowy.
 
+1. Preparing the Workflowy Index:
+Worklfowy stores nodes in outline form. The parser will utilize this form to create a layered table of contents.
+Each bullet/node in the Workflowy outline should store a string of English and Hebrew text representing a single title in the Sefaria Database with the following parameters:
+    - Commas [,] - separate Hebrew from English titles.
+    - Forward slashes [/] - separate multiple alternate titles. 
+    - Text inside parenthesis [()] is ignored in the final table of contents. This is a good place to store notes related to particular sections.
 
+For example:
+`Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` Has primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
+
+2. Preparing the Workflowy Version (text)
+
+3. Exporting the Workflowy
+
+4. Running the Script
