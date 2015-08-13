@@ -24,10 +24,10 @@ It is located in `Sefara-Project/scripts/workflowy`
 
 The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. 
 
-The script requires the name of the opml export file from Workflowy as its primary argument. Two flags are optional:
-- -t stores all items nodes in opml as shared terms (not including root)
-- -v saves any text stored in opml as notes to a single version also takes u two flags
+The script requires the name of the opml export file from Workflowy as its primary argument. Two flags (in either order) are optional:
+- -t stores all titles/nodes in opml as shared terms (not including root). Useful in some rare instances  including Siddur.
+- -v saves text stored in opml in the form of Workflowy notes to a single version.
 
-So, for example, running the might look like this: 
+So, for example, running script might look like this: 
 
 `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
