@@ -12,6 +12,12 @@ Each bullet/node in the Workflowy outline should store a string of English and H
 For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` has a primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
 
 ### 2. Preparing the Workflowy Version (text)
+In some cases, entering the version text into the Workflowy, rather than later through the Sefaria GUI might be preferred. If so, text can be added to outline nodes using the Workflowy "add note" feature. Simply hover the cursor over the appropriate bullet and select "add note". 
+
+A few standards are used by this script when parsing:
+- Text inside parenthesis [()] - is italicized (<em>).
+- A paragraph break [ie: the enter key] separates paragraphs.
+- Forward slashes [/] are interpreted as line breaks.
 
 ### 3. Exporting the Workflowy:
 
