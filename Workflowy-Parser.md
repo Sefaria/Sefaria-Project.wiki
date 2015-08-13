@@ -11,7 +11,7 @@ Each bullet/node in the Workflowy outline should store a string of English and H
 
 For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` has a primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
 
-### 2. Preparing the Workflowy Version (text)
+### 2. Preparing the Workflowy version/text (optional)
 In some cases, entering the version text into the Workflowy, rather than later through the Sefaria GUI might be preferred. If so, text can be added to outline nodes using the Workflowy "add note" feature. Simply hover the cursor over the appropriate bullet and select "add note". 
 
 A few standards are used by this script when parsing:
@@ -32,7 +32,7 @@ The script is set to post to the dev server by default. For now, the code must b
 
 The script requires the name of the opml export file from Workflowy as its primary argument. Two flags (in either order) are optional:
 - -t stores all titles/nodes in opml as shared terms (not including root). Useful in some rare instances  including Sefaria's Siddur.
-- -v saves text stored in opml in the form of Workflowy notes to a single version.
+- -v saves text stored in opml in the form of Workflowy notes to a version of the text. <b> see step 2 </b>
 
 So, for example, running the script might look like this: 
 
