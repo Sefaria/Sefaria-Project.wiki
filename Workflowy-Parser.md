@@ -28,6 +28,6 @@ The script requires the name of the opml export file from Workflowy as its prima
 - -t stores all titles/nodes in opml as shared terms (not including root). Useful in some rare instances  including Siddur.
 - -v saves text stored in opml in the form of Workflowy notes to a single version.
 
-So, for example, running script might look like this: 
+So, for example, running the script might look like this: 
 
 `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
