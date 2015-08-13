@@ -14,7 +14,7 @@
 
 3. Exporting the Workflowy as opml:
 
-    To export, simply hover the cursor over the bullet of a root node in the Workflowy. Select "export" and choose opml. Save the text in the window to an opml file.
+    To export, simply hover the cursor over the bullet of a root node in the Workflowy. Select "export" and choose opml. Save to opml file.
 
 4. Running the Script
 
