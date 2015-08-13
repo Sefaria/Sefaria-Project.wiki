@@ -1,6 +1,6 @@
 ###### A script for parsing an Index (table of contents), a Version (text), and shared terms from Workflowy.
 
-1. Preparing the Workflowy Index:
+1. ### Preparing the Workflowy Index:
 
     Worklfowy stores nodes in outline form. The parser will utilize this form to create a layered table of contents.
     Each bullet/node in the Workflowy outline should store a string of English and Hebrew text representing a single title in the Sefaria Database with the following parameters:
@@ -10,20 +10,20 @@
 
     For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` Has primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
 
-2. Preparing the Workflowy Version (text)
+2. ### Preparing the Workflowy Version (text)
 
-3. Exporting the Workflowy as opml:
+3. ### Exporting the Workflowy:
 
     To export, simply hover the cursor over the bullet of a root node in the Workflowy. Select "export" and choose opml. Save to opml file.
 
-4. Running the Script
+4. ### Running the Script
 
-    The script called `Parse_Index_and_Version.py` is located in `Sefara-Project/scripts/workflowy`
+    The parsing script is called `Parse_Index_and_Version.py`. It is located in `Sefara-Project/scripts/workflowy`
 
     The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. 
 
     The script requires the name of the opml export file from Workflowy as its primary argument. Two flags are optional:
-    - -t :: stores all items nodes in opml as shared terms (not including root)
-    - -v :: saves any text stored in opml as notes to a single version also takes u two flags
+    - -t stores all items nodes in opml as shared terms (not including root)
+    - -v saves any text stored in opml as notes to a single version also takes u two flags
 
     So, for example, running the might look like this: `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
