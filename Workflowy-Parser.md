@@ -15,7 +15,7 @@ For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי
 In some cases, entering the version text into the Workflowy, rather than later through the Sefaria GUI might be preferred. If so, text can be added to outline nodes using the Workflowy "add note" feature. Simply hover the cursor over the appropriate bullet and select "add note". 
 
 A few standards are used by this script when parsing:
-- Text inside parenthesis [()] - is italicized (<em>).
+- Text inside parenthesis [()] - is italicized (\<em>).
 - A paragraph break [ie: the enter key] separates paragraphs.
 - Forward slashes [/] are interpreted as line breaks.
 
