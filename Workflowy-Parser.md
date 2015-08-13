@@ -1,4 +1,4 @@
-###### A script for parsing an Index (table of contents), a Version (text), and shared terms from Workflowy. Using `Parse_Index_and_Version.py is a four step process:
+###### A script for parsing an Index (table of contents), a Version (text), and shared terms from Workflowy. Using `Parse_Index_and_Version.py` is a four step process:
 
 ### 1. Preparing the Workflowy Index:
 
