@@ -7,8 +7,7 @@ Each bullet/node in the Workflowy outline should store a string of English and H
     - Forward slashes [/] - separate multiple alternate titles. 
     - Text inside parenthesis [()] is ignored in the final table of contents. This is a good place to store notes related to particular sections.
 
-For example:
-`Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` Has primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
+    For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` Has primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
 
 2. Preparing the Workflowy Version (text)
 
