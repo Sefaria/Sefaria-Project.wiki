@@ -10,7 +10,7 @@
 
     For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` Has primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
 
-2. ### Preparing the Workflowy Version (text)
+### 2.Preparing the Workflowy Version (text)
 
 3. ### Exporting the Workflowy:
 
@@ -18,7 +18,8 @@
 
 4. ### Running the Script
 
-    The parsing script is called `Parse_Index_and_Version.py`. It is located in `Sefara-Project/scripts/workflowy`
+    The parsing script is called `Parse_Index_and_Version.py`. 
+    It is located in `Sefara-Project/scripts/workflowy`
 
     The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. 
 
@@ -26,4 +27,6 @@
     - -t stores all items nodes in opml as shared terms (not including root)
     - -v saves any text stored in opml as notes to a single version also takes u two flags
 
-    So, for example, running the might look like this: `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
+    So, for example, running the might look like this: 
+
+    `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
