@@ -11,6 +11,8 @@ Each bullet/node in the Workflowy outline should store a string of English and H
 
 2. Preparing the Workflowy Version (text)
 
-3. Exporting the Workflowy
+3. Exporting the Workflowy as opml.
+To export, simply hover the cursor over the bullet of a root node in the Workflowy. Select "export" and choose opml. Save the text in the window to an opml file.
 
 4. Running the Script
+
