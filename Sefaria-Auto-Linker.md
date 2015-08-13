@@ -16,7 +16,7 @@ Place this code on your web page, just before the `</body>` tag.
 ```
 
 ## Options for embed code
-Options can be passed to the call to `safaria.link()` that will change the behavior of the plugin
+Options can be passed to the call to `sefaria.link()` that will change the behavior of the plugin
 ### `selector`
 The `selector` option is used to specify which elements should be checked for references.  The value of selector is a string - a CSS selector.  You can specify an `#id` a `.class` or any other CSS selector.  
 
