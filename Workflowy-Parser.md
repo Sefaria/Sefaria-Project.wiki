@@ -1,4 +1,4 @@
-###### A script for parsing an Index (table of contents), a Version (text), and shared terms from Workflowy.
+###### A script for parsing an Index (table of contents), a Version (text), and shared terms from Workflowy. Using `Parse_Index_and_Version.py is a four step process:
 
 ### 1. Preparing the Workflowy Index:
 
@@ -31,7 +31,7 @@ It is located in `Sefara-Project/scripts/workflowy`
 The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. 
 
 The script requires the name of the opml export file from Workflowy as its primary argument. Two flags (in either order) are optional:
-- -t stores all titles/nodes in opml as shared terms (not including root). Useful in some rare instances  including Siddur.
+- -t stores all titles/nodes in opml as shared terms (not including root). Useful in some rare instances  including Sefaria's Siddur.
 - -v saves text stored in opml in the form of Workflowy notes to a single version.
 
 So, for example, running the script might look like this: 
