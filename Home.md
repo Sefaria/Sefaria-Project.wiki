@@ -17,6 +17,7 @@
 ### Contributing Textually
 * [[Guide to Contributing]]
 * Current [[Textual Projects]]
+* [[Workflowy Parser]]
 
 ### Development Plans
 * [Engineering Team ToDo list in WorkFlowy](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd7da3e0822) 
