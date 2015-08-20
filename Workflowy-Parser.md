@@ -39,6 +39,8 @@ So, for example, running the script might look like this:
 `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
 
 
-### 5. Example
+### 5. Exampleg
+The final workflowy, with index and version should look like this:
 ![Workflowy Example](http://i.imgur.com/5dIBpT5.png)
+The same index and version, exported as an OPML should look like this
 ![OPML Example] (http://i.imgur.com/oy5EPvC.png)
