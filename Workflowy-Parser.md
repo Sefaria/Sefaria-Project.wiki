@@ -37,3 +37,6 @@ The script requires the name of the opml export file from Workflowy as its prima
 So, for example, running the script might look like this: 
 
 `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
+
+
+### 5. Example
