@@ -32,6 +32,7 @@
 * A bit about [[testing]]
 * [[Index Records for Simple & Complex Texts]] 
 * [[Regular Expression Engines]]
+* [[Workflowy Parser]]
 
 ### Projects for Volunteer Developers
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - small projects and bugs in need of work, those marked "Starter Project" may be easiest to get going.
