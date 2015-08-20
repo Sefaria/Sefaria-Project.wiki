@@ -40,3 +40,4 @@ So, for example, running the script might look like this:
 
 
 ### 5. Example
+![Workflowy Example](http://i.imgur.com/5dIBpT5.png)
