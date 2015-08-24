@@ -1,6 +1,13 @@
 ### How do I get sources on to my source sheet?
 Click on the blue "Add" button at the top left side of the screen. Select "source," and Sefaria will give you the option to type in the citation, and then click "add this source" once you have the correct citation. Alternatively, after selecting "source," you can click on "Browse" within the box that pops up, and that menu will allow you to see and select the text that you want to add to your source sheet. Again, once you click "add this source," it will appear on your source sheet.
 
+### How can I include ranges of texts, or paragraphs instead of just lines?
+**From main texts page**, when you click a line of text it will stay black while all the other lines turn grey and the (+) button will appear with the option to copy that line to Source Sheet. 
+
+To copy more than one line at a time, you can then click a second line. Every line before the first you clicked and the second should then be black, indicating it's selected. When you choose "Add to Source Sheet" now, it will copy the whole selected paragraph.
+
+**From inside a source sheet**, when typing a citation you can type a range like "Genesis 4:6-12". When using the Browse Texts button, you can drag your mouse to select multiple lines at a time to copy.
+
 ### How do I include texts from outside Sefaria in my source sheet?
 To include an outside text in a Sefaria source sheet, move your cursor to “Add” at the top left of the screen. Then select “Outside Text” if you wish to include a text in only one language. If you wish to include a text in the original and in translation, select the “Outside Text (Bilingual)” option. When you select “Outside Text,” a text box will appear in your source sheet into which you can copy and paste the text you wish to include. When you select “Outside Text (Bilingual),” two text boxes will appear.
 
