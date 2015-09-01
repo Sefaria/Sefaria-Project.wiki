@@ -25,8 +25,8 @@ To export, simply hover the cursor over the bullet of a root node in the Workflo
 
 ### 4. Running the Script
 
-The parsing script is called `Parse_Index_and_Version.py`. 
-It is located in `Sefara-Project/scripts/workflowy`
+The parsing script is called [Parse_Index_and_Version.py](https://github.com/blockspeiser/Sefaria-Project/blob/master/scripts/Workflowy/Parse_Index_and_Version.py). 
+It is located in [Sefaria-Project/scripts/Workflowy](https://github.com/blockspeiser/Sefaria-Project/tree/master/scripts/Workflowy)
 
 The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. 
 
