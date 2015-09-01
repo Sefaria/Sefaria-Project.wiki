@@ -39,7 +39,7 @@ So, for example, running the script might look like this:
 `python Parse_Index_and_Version.py ashkenaz.opml -v -t`
 
 
-### 5. Exampleg
+### 5. Example
 The final workflowy, with index and version should look like this:
 ![Workflowy Example](http://i.imgur.com/5dIBpT5.png)
 
