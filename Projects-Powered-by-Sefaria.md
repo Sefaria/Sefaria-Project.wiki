@@ -7,5 +7,7 @@ with daily notifications and daily learning
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
 * [TorahSummary](http://www.torahsummary.com/)
 * [Liz Shayne's Visuaizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
+* [Virtual Beit Midrash](http://etzion.org.il/) -  links citations on their cite using the [Sefaria Linker](http://www.sefaria.org/linker)
+* [Halachipedia](http://halachipedia.com/) -  links citations on their cite using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Jewish Interactive](http://jewishinteractive.net/)
 * [Sefaria .NET Framework](https://github.com/orenfromberg/sefariadotnet)
