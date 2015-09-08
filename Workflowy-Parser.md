@@ -28,15 +28,17 @@ To export, simply hover the cursor over the bullet of a root node in the Workflo
 The parsing script is called [Parse_Index_and_Version.py](https://github.com/blockspeiser/Sefaria-Project/blob/master/scripts/Workflowy/Parse_Index_and_Version.py). 
 It is located in [Sefaria-Project/scripts/Workflowy](https://github.com/blockspeiser/Sefaria-Project/tree/master/scripts/Workflowy)
 
-The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. 
 
-The script requires the name of the opml export file from Workflowy as its primary argument. Two flags (in either order) are optional:
+The script requires the name of the opml export file from Workflowy as its primary argument.
+These flags (in any order) are optional:
 - -t stores all titles/nodes in opml as shared terms (not including root). Useful in some rare instances  including Sefaria's Siddur.
-- -v saves text stored in opml in the form of Workflowy notes to a version of the text. <b> see step 2 </b>
+- -i posts an Index record for this schema. The script is set to post to the dev server by default. For now, the code must be changed to alter this behavior. If the -i option is not given the serialized schema will be returned on standard out. 
+- -v saves text stored in opml in the form of Workflowy notes to a version of the text. <b> see step 2 </b> If there is not Index record, either by using `-i` or prexisting, then the Version post will fail.
+
 
 So, for example, running the script might look like this: 
 
-`python Parse_Index_and_Version.py ashkenaz.opml -v -t`
+`python Parse_Index_and_Version.py ashkenaz.opml -i -v -t`
 
 
 ### 5. Example
