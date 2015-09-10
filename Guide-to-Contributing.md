@@ -2,7 +2,7 @@ If you can spare 10 minutes, you can bring one piece of Jewish learning into the
 
 
 ### About the Public Domain
-Everything that you contribute to Sefaria (texts and data like connections) is published with a Public License (either CC0 or CC BY-SA) so that anyone in the future will be free to copy and build upon it. By contributing to Sefaria you are actually contributing to the Public Domain. Even if Sefaria can't finish its ambitious project, the next person or group to try will be able to pick up right where we left off.
+Everything that you contribute to Sefaria (texts and data like connections) is published with a Public License (Public Domain, CC0, CC-BY, or CC BY-SA) so that anyone in the future will be free to copy and build upon it. By contributing to Sefaria you are actually contributing to the Public Domain. Even if Sefaria can't finish its ambitious project, the next person or group to try will be able to pick up right where we left off.
 
 ## Ways You Can Contribute
 1. Add Connections
@@ -98,20 +98,3 @@ For texts that we have in their original, Sefaria offers a simple side by side t
 1. Enter your translation in the large box.
 1. Keep your translation aligned with the original by using the enter and delete keys to seperate segments of text.
 1. If you're copying an existing translation, be sure to include the Version Title and Source as described above.
-
-
-## 5. Describe Texts
-[Watch a Video]
-Before Sefaria can store new texts and translatons, it needs to know some basic information about the text. Aside from the text's title, the most important thing Sefaria needs to know is what the structure of the text is. This means knowing, for example, that the book of Bereshit is divided into chapters, and those chapters are divided into verses. A more complex work like the Mishneh Torah is composed of books, which are composed of topics, which are composed of chapters, which are composed of laws.
-
-Having clear a list of texts and knowing a lot about them will make it easier for Sefaria to move forward, measure its progress and account for what's left to do.
-
-You can see a complete list of the texts that Sefaria currently knows about one the Texts Page.
-
-### How to describe new texts:
-1. Browse through the Table of Contents see a complete list of texts that Sefaria currently knows about. 1. If you don't find a particular text here, click Add new text + to add it.
-1. Enter the name of new text then click Add Text.
-1. Enter the required fields: Text Title, Category and Text Structure.
-1. Describe the Text Structure by entering the names of the different divisions of the text. E.g, for 1. Genesis you would enter "Chapter" > "Verse". For consistency, please use English words (Hebrew translations will be coming soon).
-1. You can additional levels of structure by clicking add level of structure. You can remove a level by clicking the X inside each box.
-1. Click Save when you're finished.
