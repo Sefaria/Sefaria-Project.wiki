@@ -52,7 +52,7 @@ It's important that Sefaria understand the correct structure of a text; that is,
 ### How to add texts:
 1. Click "Add a Text" in the [table of contents](http://www.sefaria.org/texts).
 1. Type the name of the text you want to add. If Sefaria knows about the text already, it may replace what you write with a name variant that Sefaria considers to be the default.
-1. If Sefaria doesn't know anyting about the text yet, you'll have to describe the text first (see below).
+1. If Sefaria doesn't know anything about the text yet, you'll have to describe the text first (see below).
 1. Follow the prompts that Sefaria gives to specify which part (chapter, page, section) of that text you want to add, then click OK.
 1. Assuming you are copying a text from a book or website, select Copied Text.
 1. Add a Version Title. This may be the website where the text came from (like "Wikisource Talmud") or the name of a historical translation (like "JPS 1917 Tanach").
@@ -88,7 +88,7 @@ If you recognize a problem but don't know how to fix it, please report it to the
 [Watch a Video]
 If you're comfortable translating Hebrew, creating new translations of classic texts and offering them to the world is an incredibly impactful way to share talents. There's a huge opportunity here, because so much of the basics have yet to be started. Search online and you'll find dozens of translations of Rashi on Tanach; but what about Rambam, Ibn Ezra or Sforno?
 
-Following the success of sites like Wikipedia and Wikisorce, Sefaria is adopting a collobarative approach. Anyone may start a new translation, and anyone else may step in to suggest improvements. As we grow we'll design systems for contributors to more thoroughly vett and approve new translations.
+Following the success of sites like Wikipedia and Wikisorce, Sefaria is adopting a collaborative approach. Anyone may start a new translation, and anyone else may step in to suggest improvements. As we grow we'll design systems for contributors to more thoroughly vet and approve new translations.
 
 For texts that we have in their original, Sefaria offers a simple side by side tool for making new translations.
 
@@ -96,5 +96,5 @@ For texts that we have in their original, Sefaria offers a simple side by side t
 1. Open the Hebrew or Aramaic of a text you want translate.
 1. Open the About Text panel then select Add Translation +.
 1. Enter your translation in the large box.
-1. Keep your translation aligned with the original by using the enter and delete keys to seperate segments of text.
+1. Keep your translation aligned with the original by using the enter and delete keys to separate segments of text.
 1. If you're copying an existing translation, be sure to include the Version Title and Source as described above.
