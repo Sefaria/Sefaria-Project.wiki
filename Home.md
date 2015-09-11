@@ -15,6 +15,7 @@
 * [[Sefaria Auto-Linker]]
 
 ### Contributing Textually
+* [[Understanding Sefaria's Structure]]
 * [[Guide to Contributing]]
 * Current [[Textual Projects]]
 * [[Workflowy Parser]]
