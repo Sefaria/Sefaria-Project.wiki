@@ -14,13 +14,12 @@ Everything that you contribute to Sefaria (texts and data like connections) is p
 
 ## Get in Touch
 We want to hear your questions, ideas, feedback and concerns.
-* Post to our Forum
+* Post to the [Sefaria Forum](https://groups.google.com/forum/#!forum/sefaria)
 * Email hello@sefaria.org
-* Connect on Facebook
-* Ask @SefariaProject
+* Connect on [Facebook](https://www.facebook.com/sefaria.org)
+* Ask [@SefariaProject](https://twitter.com/sefariaproject)
 
 ## 1. Add Connections 
-[Watch a Video]
 Our tradition is full of connections between texts. We want to make a complete list of these connections in a form that a computer can understand. Any time Sefaria knows about connected texts, it shows a portion of the connected text on the right hand side of the screen.
 
 You may be able to look up connections in resources like the Torah Temimah, or you may find a citation in a place like Wikisource and simply need to enter it.
@@ -66,10 +65,10 @@ It's important that Sefaria understand the correct structure of a text; that is,
 Wikisource is the best collection on the web of primary texts available with a public licence. Most of the texts in Sefaria today come from Wikisource. You are free to copy and paste any texts from Wikisource into Sefaria so long as you indicate "Wikisource" as the version title and leave a link to the page you copied from. Look at Hebrew Wikisource for original texts and the Judaism Portal on English Wikisource for texts in translation.
 
 ### Copy from Public Sources
-There are plenty of other sources on the Net that publish their work with a public license or are already in the public domain (such as the Internet Sacred Text Archive). If you find a text you'd like to copy, look for a Creative Commons license such as CC0, CC-BY, or CC-BY-SA, or check this summary of Copyright Terms to see if this text may already be in the public domain.
+There are plenty of other sources on the Net that publish their work with a public license or are already in the public domain (such as the Internet Sacred Text Archive). If you find a text you'd like to copy, look for a Creative Commons license such as CC0, CC-BY, or CC-BY-SA, or check this summary of Copyright Terms to see if this text may already be in the public domain. For more information on this, see the [[Copyright FAQ]].
 
 ### Transcribe from a Book
-Until we have a perfect OCR system in place, picking up a book and transcribing what you see may still be the fastest way to bring some texts online. It may seem daunting, but every word you transcribe is a word that no one will ever have to transcribe again. If the text or translation in a book you have was written after 1923, please check this summary of Copyright Terms before transcribing anything more than a quotation.
+Until we have a perfect OCR system in place, picking up a book and transcribing what you see may still be the fastest way to bring some texts online. It may seem daunting, but every word you transcribe is a word that no one will ever have to transcribe again. If the text or translation in a book you have was written after 1923, please check the [[Copyright FAQ]] before transcribing.
 
 ### A Note about Translations
 Please note: even though the vast majority of classical Jewish texts are already in the public domain, a translation of a public domain work is legally a new work, and subject to copyright. Translations created after 1923 are most likely under copyright (though see this summary of Copyright Terms for various exceptions) and copyrighted works cannot be included in Sefaria without a license.
