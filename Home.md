@@ -31,7 +31,8 @@
 * The [[Command Line Interface]]
 * [Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * A bit about [[testing]]
-* [[Index Records for Simple & Complex Texts]] 
+* [[Index Records for Simple & Complex Texts]]
+* [[Handling Commentaries]]
 * [[Regular Expression Engines]]
 * [[Workflowy Parser]]
 
