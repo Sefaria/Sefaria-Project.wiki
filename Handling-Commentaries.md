@@ -18,7 +18,7 @@ Because they impose restrictions on the structure of a commentary text, some com
 
 Constraints:
 
-* The `categories` field should include 3 items (1) "Commentary2", (2) the top level category of the base text and (3) the name of the commentator. E.g., `["Commentary2", "Mishnah", "Rambam"].
+* The `categories` field should include 3 items (1) "Commentary2", (2) the top level category of the base text and (3) the name of the commentator. E.g., `["Commentary2", "Mishnah", "Rambam"]`.
 * Because the categories field is stored only in the English, the commentaor name must have a translation available in the `hebrew_terms` function of [hebrew.py](https://github.com/blockspeiser/Sefaria-Project/blob/master/sefaria/utils/hebrew.py).
 * Commentary2 texts with titles that follow the form "Commentator on Book", will be ordered in the table of contents according to the order of the base book.
 * Commentary2 texts with titles are different forms are allowed (e.g., "Rambam's Introduction to the Mishnah"). In order to order these texts among others in the table of contents, they require an explicit `order` field on the index record. This fields needs to be a an array containing a single number (integer or float) which will position it between other records are desired. Examining the [table of contents api](www.sefaria.org/api/index) will show other existing order numbers to be slotted between. Although some books have multiple number in their order field, on the first is examined in order the TOC, hence only on number is needed here.
