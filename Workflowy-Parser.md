@@ -5,9 +5,10 @@
 Worklfowy stores nodes in outline form. The parser will utilize this form to create a layered table of contents.
 
 Each bullet/node in the Workflowy outline should store a string of English and Hebrew text representing a single title in the Sefaria Database with the following parameters:
-- Commas [,] - separate Hebrew from English titles.
-- Forward slashes [/] - separate multiple alternate titles. 
+- Dollar Signs [$] - separate Hebrew from English titles.
+- The Pipe Character [|] - separate multiple alternate titles. 
 - Text inside parenthesis [()] is ignored in the final table of contents. This is a good place to store notes related to particular sections.
+- If you want to list the categories for the new index, surround them with [%] and use commas to separate the categories.
 
 For example: `Chatzi Kadish/Half Kaddish/Kaddish Le'ela/Reader's Kaddish, חצי קדיש/קדיש לעלא (remember to include transliterated text)` has a primary English title - Chatzi Kadish, primary Hebrew title - חצי קדיש, three alternate English titles and one alternate Hebrew title. It also has a note that will not appear in the table of contents.
 
@@ -18,6 +19,7 @@ A few standards are used by this script when parsing:
 - Text inside parenthesis [()] - is italicized (\<em>).
 - A paragraph break [ie: the enter key] separates paragraphs.
 - Forward slashes [/] are interpreted as line breaks.
+- if you need to list version attributes (i.e. versionTitle, versionSource, etc) use the notes on the primary text title (the topmost title- for the whole book) as that will usually not have other text under it. 
 
 ### 3. Exporting the Workflowy:
 
