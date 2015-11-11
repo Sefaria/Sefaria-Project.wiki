@@ -10,10 +10,10 @@ To install the python re2 engine, you will need to install the Python developmen
 **Windows**: ???
 
 ## Google's re2
-Compile and install Google's re2 code (https://code.google.com/p/re2/wiki/Install?tm=4) with the following:
+Compile and install Google's re2 code (https://github.com/google/re2/wiki/Install) with the following:
 
 ```
-hg clone https://re2.googlecode.com/hg re2
+git clone https://code.googlesource.com/re2
 cd re2
 make test
 make install
