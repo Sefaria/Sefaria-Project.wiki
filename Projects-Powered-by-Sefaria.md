@@ -1,6 +1,6 @@
 * [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App
 including offline access to the full Sefaria Library and to all connections.
-* [OnYourWay (with Sefaria)](https://itunes.apple.com/us/app/onyourway-sefaria-wblktk-bdrk/id1031080793?mt=8) - the creator of the popular OnYourWay apps released thisfree iOS app including the full Sefaria library. He's also created apps using Sefaria translation's specifically for [Tanach](https://itunes.apple.com/us/app/bible-to-go-tn-k-ldrk/id997079965?mt=8), [Mishnah](https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8), and [Daf Yomi](https://itunes.apple.com/us/app/daf-yomi-hdp-hywmy/id981030098?mt=8].
+* [OnYourWay (with Sefaria)](https://itunes.apple.com/us/app/onyourway-sefaria-wblktk-bdrk/id1031080793?mt=8) - the creator of the popular OnYourWay apps released thisfree iOS app including the full Sefaria library. He's also created apps using Sefaria translation's specifically for [Tanach](https://itunes.apple.com/us/app/bible-to-go-tn-k-ldrk/id997079965?mt=8), [Mishnah](https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8), and [Daf Yomi](https://itunes.apple.com/us/app/daf-yomi-hdp-hywmy/id981030098?mt=8).
 * [Yolaroo Library of Jewish Texts, iOS app](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) ([code on GitHub](https://github.com/yolaroo/SefariaiOSv0.1))
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
 * [TorahSummary](http://www.torahsummary.com/)
