@@ -7,6 +7,7 @@
 * [[Source Sheets FAQ]]
 * [[Content FAQ]]
 * [[Copyright FAQ]]
+* [[How to Report a Mistake]]
 
 ### Educators
 * [[Sefaria for Educators]]
