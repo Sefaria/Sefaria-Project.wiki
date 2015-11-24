@@ -10,4 +10,4 @@ To properly report a typo or textual error to Sefaria, make sure to include the 
 
 1. What you are using to make your determination. If you are looking at a printed book, please provide enough information to uniquely identify the book you're using. If the edition you're using is not the same as the edition we are using, we will be unlikely to change the text based simply on differing textual traditions. We will only change it if we believe that either the printer made a mistake, or we made a mistake when we digitized a text. Textual differences can be handled by adding the second textual tradition as another text version.
 
-Include the four pieces of information above and email it to hello@sefaria.org
+Include the four pieces of information above and email it to corrections@sefaria.org
