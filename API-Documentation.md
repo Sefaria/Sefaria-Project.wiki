@@ -266,8 +266,8 @@ The two character language code of the posted text.
 **text**
 The text itself, as either a string (if ref names a lowest level segment, e.g., "Iyyov 3:2") or an array of strings (if ref names a higher level segment, e.g., "Shemot Rabbah 4").
 
-**count after, index after**
-Two parameters, count_after and index_after, can help to improve effeciency when posting large texts or doing multiple posts one after another. By default, after saving a new segment of text Sefaria performs a count of the total number of sections and segments in the text. Additionally, new segments are sent to ElasticSearch for indexing. By setting count_after=0&index_after=0, you can bypass these steps which be performed in more efficiently in bulk afterwards.
+**count after**
+When using an API key this parameter defaults to "0". Set it to "1" in order to rebuild the counts document after posting new content. Sefaria keeps a count document to summarize the number of available text versions for every segment of a text. When the counts document is out of date, the text table of contents page will not list all available content. Generally, if you are posting a text with multiple HTTP request, you want to include the `count_after=1` on the last request or on an additional request after you've finished in order to count up all the text you've added. 
 
 For an example POST, let's assume we've added a text index record for Sefer Ploni as described above. To post the 5th chapter of this text in Python we could do the following:
 
@@ -290,7 +290,7 @@ text = {
 def post_text(ref, text):
 	textJSON = json.dumps(text)
 	ref = ref.replace(" ", "_")
-	url = 'http://localhost:8000/api/texts/%s?count_after=0&index_after=0' % ref
+	url = 'http://localhost:8000/api/texts/%s' % ref
 	values = {'json': textJSON, 'apikey': 'yourapikey'}
 	data = urllib.urlencode(values)
 	req = urllib2.Request(url, data)
