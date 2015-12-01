@@ -19,6 +19,16 @@ See [[API Documentation]] for details.
 ## Optional Attributes
 * `alt_structs` (dict) - one or more alternate addressing scheme for this text [Alternate Structures](#alternate-structures).
 * `order` (array of integers) - Order that this text appears in, within its category
+* `authors` (array of strings) - Keys to the `Persons` collection
+* `enDesc` (string) - English language description of the text  
+* `heDesc` (string) - Hebrew language description of the text
+* `pubDate` (int) - Publication date (Gregorian)
+The compilation date has an optional error margin, to make it a range.  For example, a compDate of 300, with an errorMargin of 50 is understood to mean 250-350. 
+* `compDate` (int) - Composition/Compilation date (Gregorian)
+* `errorMargin` (int) - Margin of error, +/- this many years, for the compilation date.  
+* `compPlace` (string) - Place of composition - key to the `Place` collection
+* `pubPlace` (string) - Place of publication - Key to the `Place` collection
+* `era` (string) - Key to the `TimePeriod` collection - usually one of `Gaonim`, `Rishonim`, `Achronim`, or `Contemporary`
 
 # Index Schemas
 Index schemas define the structure of texts within the database.  These schemas are trees made up of nodes.
@@ -486,4 +496,3 @@ Here is an example of one section of the alternate structure of the book of Exod
                 }, 
 ...
 ```
-
