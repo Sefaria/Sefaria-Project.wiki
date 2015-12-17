@@ -8,6 +8,6 @@ We're now open to receiving translations in any language, but for the time being
 
 * Always list non-English translations as **Copied Text**. Please do not enter non-English translations under **Original Translation**.
 * The **Version Title** of your translation should clearly indicate its language in a way a normal user would understand.
-* The **Version Title** should end with the (two character language code)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes] in brackets, (e.g., [fr]). This will help us automatically find and categorize translations when we deal with them better in the future.
+* The **Version Title** should end with the [two character language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) in brackets, (e.g., [fr]). This will help us automatically find and categorize translations when we deal with them better in the future.
 
 Translations will be accessible to others by selecting a text version in the **About Text** menu.
