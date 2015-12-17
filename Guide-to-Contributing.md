@@ -20,7 +20,7 @@ We want to hear your questions, ideas, feedback and concerns.
 * Ask [@SefariaProject](https://twitter.com/sefariaproject)
 
 ## 1. Add Connections
-[[Video Tutorial]](https://www.youtube.com/watch?v=Epx-Ou2O_2M) Our tradition is full of connections between texts. We want to make a complete list of these connections in a form that a computer can understand. Any time Sefaria knows about connected texts, it shows a portion of the connected text on the right hand side of the screen.
+[ [Video Tutorial] ](https://www.youtube.com/watch?v=Epx-Ou2O_2M) Our tradition is full of connections between texts. We want to make a complete list of these connections in a form that a computer can understand. Any time Sefaria knows about connected texts, it shows a portion of the connected text on the right hand side of the screen.
 
 You may be able to look up connections in resources like the Torah Temimah, or you may find a citation in a place like Wikisource and simply need to enter it.
 
