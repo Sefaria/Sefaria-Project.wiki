@@ -92,3 +92,5 @@ For texts that we have in their original, Sefaria offers a simple side by side t
 1. Enter your translation in the large box.
 1. Keep your translation aligned with the original by using the enter and delete keys to separate segments of text.
 1. If you're copying an existing translation, be sure to include the Version Title and Source as described above.
+
+If you'd like to add translations in languages other than English, please see [[Adding Non-English Translations]].
