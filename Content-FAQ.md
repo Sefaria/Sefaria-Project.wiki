@@ -26,4 +26,7 @@ We agree — the more translations, the better! As part of our commitment to mak
 Getting the vowels for every text we have is no small task if they need to be inserted manually. We’re currently researching methods for automated vocalization, which we hope can give us a head start. If there are particular texts for which you think vowels are especially important, let us know so we can prioritize them. 
 
 ### Why are the commentaries difficult to navigate? 
-Our current interface was designed at a time when we were lucky to have 20 sources for each chapter of Tanakh. Now, most chapters have more than 1,000 sources! We’re aware that what worked in the beginning won’t work going forward. We’re in the midst of a large redesign project to address this and any related issues. 
+Our current interface was designed at a time when we were lucky to have 20 sources for each chapter of Tanakh. Now, most chapters have more than 1,000 sources! We’re aware that what worked in the beginning won’t work going forward. We’re in the midst of a large redesign project to address this and any related issues.
+
+### How can I report a mistake in the text?
+Click to learn what information is most helpful in reporting corrections: [[How to Report a Mistake]].
