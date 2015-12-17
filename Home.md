@@ -7,7 +7,6 @@
 * [[Source Sheets FAQ]]
 * [[Content FAQ]]
 * [[Copyright FAQ]]
-* [[How to Report a Mistake]]
 
 ### Educators
 * [[Sefaria for Educators]]
@@ -18,6 +17,7 @@
 ### Contributing Textually
 * [[Understanding Sefaria's Structure]]
 * [[Guide to Contributing]]
+* [[How to Report a Mistake]]
 * Current [[Textual Projects]]
 * [[Workflowy Parser]]
 
