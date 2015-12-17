@@ -29,4 +29,4 @@ Getting the vowels for every text we have is no small task if they need to be in
 Our current interface was designed at a time when we were lucky to have 20 sources for each chapter of Tanakh. Now, most chapters have more than 1,000 sources! We’re aware that what worked in the beginning won’t work going forward. We’re in the midst of a large redesign project to address this and any related issues.
 
 ### How can I report a mistake in the text?
-Click to learn what information is most helpful in reporting corrections: [[How to Report a Mistake]].
+Click here to learn what information is most helpful in reporting corrections: [[How to Report a Mistake]].
