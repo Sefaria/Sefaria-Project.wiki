@@ -18,6 +18,7 @@
 * [[Understanding Sefaria's Structure]]
 * [[Guide to Contributing]]
 * [[How to Report a Mistake]]
+* [[Adding Non-English Translations]]
 * Current [[Textual Projects]]
 * [[Workflowy Parser]]
 
