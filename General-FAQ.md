@@ -35,7 +35,7 @@ Yes. The Sefaria platform was designed with multiple languages in mind. We’d l
 Take a look at our [Roadmap](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd7da3e0822) for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app?
-We are in the early stages of developing an Android app for Sefaria. Our goal is to complete the app by the end of 2015. By mid-2016, we hope to deliver an iOS app. 
+We are currently develop Sefaria Apps for both Android and iOS which we look forward to releasing soon.
 
 In the meantime, check out the Andorid app and iOS mobile apps created by users in our community. Thanks to Sefaria’s open source capabilities, any third-party developer can develop an app using our data. 
 
