@@ -9,8 +9,6 @@ Everything that you contribute to Sefaria (texts and data like connections) is p
 2. Add Texts
 3. Correct Errors
 4. Add Translations
-5. Describe Texts
-
 
 ## Get in Touch
 We want to hear your questions, ideas, feedback and concerns.
@@ -41,8 +39,7 @@ There are many types of connections we're looking for:
 
 
 ## 2. Add Texts
-[Watch a Video]
-Our goal is to include in Sefaria all of the primary texts of the Jewish tradition. This means Tanach, Midrash, Mishnah, Gemara, Meforshim, Halacha, Kabalah, Chasidut, Machsheva, Musar and more.
+[ [Video Tutorial] ](https://www.youtube.com/watch?v=R4h439Iyk-o)Our goal is to include in Sefaria all of the primary texts of the Jewish tradition. This means Tanach, Midrash, Mishnah, Gemara, Meforshim, Halacha, Kabalah, Chasidut, Machsheva, Musar and more.
 
 Some texts can be just be copy-and-pasted from other websites. Other texts will need to be transcribed from a book. Sefaria is built to support fragments, so you don't have do everything at once or start at the beginning. Each small piece by itself is a step closer.
 
@@ -74,8 +71,7 @@ Until we have a perfect OCR system in place, picking up a book and transcribing 
 Please note: even though the vast majority of classical Jewish texts are already in the public domain, a translation of a public domain work is legally a new work, and subject to copyright. Translations created after 1923 are most likely under copyright (though see this summary of Copyright Terms for various exceptions) and copyrighted works cannot be included in Sefaria without a license.
 
 ## 3. Correct Errors
-[Watch a Video]
-If you see an error in Sefaria, please don't stand idly by! The more people who feel a responsibility to improve Sefaria's quality, the better it will get. Click Edit Text in the About Text menu to fix any problems you see and know how to correct. If you see strangely missing or badly segmented or aligned text, please check the text against its source link. Sometimes texts that are imported automatically to Sefaria get confused by unusual formatting and need to be hand corrected. You can adjust the way a text is broken up into segments by pressing enter or delete in the text editing box.
+[ [Video Tutorial] ](https://www.youtube.com/watch?v=Go8uJJ9_6ug) If you see an error in Sefaria, please don't stand idly by! The more people who feel a responsibility to improve Sefaria's quality, the better it will get. Click Edit Text in the About Text menu to fix any problems you see and know how to correct. If you see strangely missing or badly segmented or aligned text, please check the text against its source link. Sometimes texts that are imported automatically to Sefaria get confused by unusual formatting and need to be hand corrected. You can adjust the way a text is broken up into segments by pressing enter or delete in the text editing box.
 
 If you see a connection that is not connected to the correct text, click it to expand it then click the edit connection link at the bottom. You can update the citation so that it points to the correct place.
 
@@ -84,8 +80,7 @@ If you see a citation in a text that is not being recognized by Sefaria, it help
 If you recognize a problem but don't know how to fix it, please report it to the Sefaria Forum.
 
 ## 4. Translate Texts
-[Watch a Video]
-If you're comfortable translating Hebrew, creating new translations of classic texts and offering them to the world is an incredibly impactful way to share talents. There's a huge opportunity here, because so much of the basics have yet to be started. Search online and you'll find dozens of translations of Rashi on Tanach; but what about Rambam, Ibn Ezra or Sforno?
+[ [Video Tutorial] ](https://www.youtube.com/watch?v=Epx-Ou2O_2M) If you're comfortable translating Hebrew, creating new translations of classic texts and offering them to the world is an incredibly impactful way to share talents. There's a huge opportunity here, because so much of the basics have yet to be started. Search online and you'll find dozens of translations of Rashi on Tanach; but what about Rambam, Ibn Ezra or Sforno?
 
 Following the success of sites like Wikipedia and Wikisorce, Sefaria is adopting a collaborative approach. Anyone may start a new translation, and anyone else may step in to suggest improvements. As we grow we'll design systems for contributors to more thoroughly vet and approve new translations.
 
