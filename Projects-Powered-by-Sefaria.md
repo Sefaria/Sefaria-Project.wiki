@@ -4,6 +4,7 @@ including offline access to the full Sefaria Library and to all connections.
 * [Yolaroo Library of Jewish Texts, iOS app](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) ([code on GitHub](https://github.com/yolaroo/SefariaiOSv0.1))
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
 * [TorahSummary](http://www.torahsummary.com/)
+* [Quantified Cantillation](https://quantifiedcantillation.nl/)
 * [Liz Shayne's Visuaizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
 * [Russel Neiss' Mircography](https://github.com/rneiss/micrography) - convert an image and Judaic text source into a computer generated micrograph.
 * [Virtual Beit Midrash](http://etzion.org.il/) -  links citations on their cite using the [Sefaria Linker](http://www.sefaria.org/linker)
