@@ -243,10 +243,12 @@ Let's look at the way nodes get titles.
 
 ## Explicit titles on nodes
 A node can have explicit titles defined on it.  That's what we see above, using the `titles` attribute of the node.  As we said above, this attribute is a list of dictionaries, and each title dictionary has two required keys:
+
     * `text`: the title string
     * `lang`: either "en" or "he"
 
 It optionally has two other keys:
+
     * `primary`: this field needs to be present and true for exactly one Hebrew and one English title.  It specifies the default title used for presentation and normalization. 
    * `presentation`: This field, if present, can have one of three values:
         * `combined`: in referencing this node, earlier titles nodes are prepended to this one.  This is the default assumed, if no value is specified. 
