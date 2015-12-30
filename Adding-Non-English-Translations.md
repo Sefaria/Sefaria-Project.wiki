@@ -1,4 +1,4 @@
-# Adding Translation in Languages Other than English
+# Adding Translations in Languages Other than English
 
 For simplicity of design, Sefaria began with only supporting translations in English. Some features of the platform still need to be developed to properly handle a multiplicity of languages.
 
