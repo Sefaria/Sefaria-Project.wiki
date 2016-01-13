@@ -62,6 +62,9 @@ Unfortunately, creating a web application that prints consistently across all br
 
 3.  If you want to add black space between sources to ensure the pages break as you like, you can add a comment between sources and then hit “enter” as needed in the comment to add space. 
 
+### When I print my sheet in includes headers or footers that I don't want, or the margins are wrong. What can I do?
+A lot of control over printing comes not from Sefaria itself but from your browser's / operating system's print controls. After you click "Print" from Sefaria you can find many options like turning off the headers and footer, adjusting margins or scaling the entire sheet. Each browser and OS has a slightly different set of options, so you may want to search the internet for instructions specific to your setup. A general guide to print options in Chrome from be found [here](https://support.google.com/chrome/answer/1379552?hl=en), and a general guide to options in Windows [here](http://windows.microsoft.com/en-us/windows/choosing-print-options#1TC=windows-7).
+
 ### What if I want to put a Sefaria source sheet on my own blog or website?
 No problem! You can put a Sefaria source sheet anywhere you like. Within the options menu, click on "embed sheet," and Sefaria will give you embed code to use on your site.
 
