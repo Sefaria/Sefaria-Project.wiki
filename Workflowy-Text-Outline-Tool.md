@@ -18,7 +18,7 @@ Worklfowy stores nodes in outline form. The parsing script mentioned above will 
     1. Please do NOT use a hyphen __-__ or a forward slash __/__ as part of any title. The titles are used to craft URLs to Sefaria and these are illegal characters inside a URL. 
     2. Please do NOT use any character used as a delimiter between titles (the pipe character or the forward slash again) inside titles as well. This will break the parsing script.
     3.  Should you need to make a comment that will not be parsed, please place the text surrounded by the pound sign # parentheses. It will then be ignored. 
-    4. If you wish to specify which categories in the Sefaria table of contents (e.g. Talmud->Bavli->Seder Zeraim) please surround this text by the asterisk __*__. The categories themselves should be separated from each other by a forward slash __/__ (e.g. Talmud/Bavli/Seder Zeraim).   
+    4. If you wish to specify which categories in the Sefaria table of contents (e.g. Talmud->Bavli->Seder Zeraim) please surround this text by the percent sign __%__. The categories themselves should be separated from each other by a forward slash __/__ (e.g. Talmud/Bavli/Seder Zeraim).   
 
 
 Example: 
