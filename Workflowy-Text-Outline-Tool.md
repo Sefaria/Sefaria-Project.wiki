@@ -1,5 +1,5 @@
 ###### This tool is designed to allow the easy creation of a complex text in Sefaria by using Workflowy.  
-This tool can be used to create a table of contents for a text (an Index record in Sefaria), and to even fill in simple text to go in the text being described by the table of contents  (a text, or Version record, in Sefaria). Parse_Index_and_Version.py`:
+This tool can be used to create a table of contents for a text (an Index record in Sefaria), and to even fill in simple text to go in the text being described by the table of contents  (a text, or Version record, in Sefaria). 
 
 Using Workflowy to design texts in Sefaria is done in two main steps:
 1. Creating a Workflowy document representing the text
