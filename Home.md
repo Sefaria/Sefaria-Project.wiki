@@ -37,11 +37,11 @@
 * [[Handling Commentaries]]
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
+* [[Datamining Mesorat HaShas]]
 
 ### Projects for Volunteer Developers
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - small projects and bugs in need of work, those marked "Starter Project" may be easiest to get going.
 * [[Parsing Projects]]
-* [[Datamining Mesorat HaShas]]
 
 ### Community
 * [[Projects Powered by Sefaria]]
