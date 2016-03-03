@@ -27,10 +27,12 @@
 * [[Draft Spec: Gardens]]
 
 ### Developers
+* [[Getting Started as a Sefaria Developer]]
 * [[API Documentation]]
 * [[Text References]]
 * The [[Command Line Interface]]
 * [Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
+* Some [[Annotated Scripts]]
 * A bit about [[testing]]
 * [[Index Records for Simple & Complex Texts]]
 * [[Handling Commentaries]]
