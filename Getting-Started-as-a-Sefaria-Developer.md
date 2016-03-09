@@ -8,7 +8,7 @@ With the API, you can requests data with GET requests, and change data with POST
 The other way to interact with Sefaria is through Python code. Using python code is always faster than using the API, but can only be done with shell access to the server that you're working on.  
 
 ### Scripts
-Python scripts generally load the Sefaria code base with `from sefaria.model import *`.  That loads the most commonly used classes and methods.  See [the sefaria.model init.py](https://github.com/Sefaria/Sefaria-Project/blob/master/sefaria/model/__init__.py) for exactly what symbols become available with that import. The most commonly used pieces of the library are [documented here](http://sefaria-project.readthedocs.org/en/latest/).
+Python scripts generally load the Sefaria code base with `from sefaria.model import *`.  That loads the most commonly used classes and methods.  See [the sefaria.model init.py](https://github.com/Sefaria/Sefaria-Project/blob/master/sefaria/model/__init__.py) for exactly what symbols become available with that import. The most commonly used classes of the code base are [documented here](http://sefaria-project.readthedocs.org/en/latest/).
 
 ### Command Line Interface
 For convenience, there is a [[Command Line Interface]] script, which sets the appropriate environment variables and imports `sefaria.model`.  The command line interface can be executed from the `Sefaria-Project` directory with `cli -i`
