@@ -13,9 +13,16 @@ Python scripts generally load the Sefaria code base with `from sefaria.model imp
 ### Command Line Interface
 For convenience, there is a [[Command Line Interface]] script, which sets the appropriate environment variables and imports `sefaria.model`.  The command line interface can be executed from the `Sefaria-Project` directory with `cli -i`
 
+# 5 Projects to get you coding on Sefaria
 
-# Common Tasks
-## Creating an Index Record
+## 1. Parse a simple text and post it to the site with the API.
 [[Index Records for Simple & Complex Texts]]
 
-## Uploading Text
+## 2. Parse a complex text and save it to the site via python. 
+[[Index Records for Simple & Complex Texts]]
+
+## 3. Extract a link set from a text and save it to our database.
+
+## 4. Ask a question that spans our whole corpus.
+
+## 5. Build an AI that can make informed halakhic rulings.
