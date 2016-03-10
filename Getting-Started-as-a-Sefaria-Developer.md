@@ -18,7 +18,7 @@ For convenience, there is a [[Command Line Interface]] script, which sets the ap
 ### 1. Parse a simple text and post it to the site with the API.
 [[Index Records for Simple & Complex Texts]]
 
-### 2. Parse a complex text and save it to the site via python. 
+### 2. Parse a complex text and save it to the site via Python. 
 [[Index Records for Simple & Complex Texts]]
 
 ### 3. Extract a link set from a text and save it to our database.
