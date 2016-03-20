@@ -189,10 +189,9 @@ Returns an array, with each element of the array looking like:
 	"ref": "Rashi on Exodus 1.12.1",
 	"he": "<b>וכאשר יענו אתו.</b> בכל מה שהם נותנין לב לענות, כן לב הקדוש ברוך הוא להרבות ולהפריץ: "
 },
-
-* The `with_text` parameter defaults to 1 (true).  If it is passed a false value, e.g. `?with_text=0`, it will return the links without text.  
-
+ 
 ```
+* The `with_text` parameter defaults to 1 (true).  If it is passed a false value, e.g. `?with_text=0`, it will return the links without text. 
 
 # POST Methods
 Building custom parsers for available digital texts is the fastest way to help Sefaria grow. POST methods allow conributors to work locally on parsing texts and post their results when ready.
