@@ -190,6 +190,8 @@ Returns an array, with each element of the array looking like:
 	"he": "<b>וכאשר יענו אתו.</b> בכל מה שהם נותנין לב לענות, כן לב הקדוש ברוך הוא להרבות ולהפריץ: "
 },
 
+* The `with_text` parameter defaults to 1 (true).  If it is passed a false value, e.g. `?with_text=0`, it will return the links without text.  
+
 ```
 
 # POST Methods
