@@ -28,6 +28,18 @@ Example:
     * Maariv|Arvit / מעריב|ערבית
         * Vehu Rachum / והוא רחום
 
+#### Note on Default titles:
+Sometimes you will find yourself with a structure like this:
+* The Tale of the Four Kings
+    * Introduction
+    * The Tale of the Four Kings
+
+In such a case, we use a notion called a default node in order to eliminate the title repetition. To accomplish this, simply replace the redundant title with the special string \*\*default\*\*:
+* The Tale of the Four Kings
+    * Introduction
+    * \*\*default\*\*
+
+
 #### Optional Step: Adding optional text to the Workflowy ouline
 In some cases, entering the version text into the Workflowy, rather than later through the Sefaria GUI might be preferred. If so, text can be added to outline nodes using the Workflowy "add note" feature. Simply hover the cursor over the appropriate bullet and select "add note". Please note that only text that is not broken into more than one level of depth can be added (.e.g. a list of verses can be added, but a list of chapters with verses inside them cannot) 
 
