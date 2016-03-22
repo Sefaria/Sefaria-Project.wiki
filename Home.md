@@ -2,7 +2,7 @@
 
 ![Sefaria Samech](http://www.sefaria.org/static/img/fb-og-image.png)
 
-![Sefaria](http://www.sefaria.org/static/img/sefaria-on-white.png)
+You have left the Sefaria Website and are now viewing the Sefaria Wiki which is hosted on GitHub.
 
 ### Frequently Asked Questions
 * [[General FAQ]]
