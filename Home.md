@@ -1,6 +1,6 @@
 [« Back to Sefaria](http://www.sefaria.org)
 
-![The Sefaria Project](http://www.sefaria.org/static/img/sefaria-project.png)
+![Sefaria](http://www.sefaria.org/static/img/sefaria-on-white.png)
 
 ### Frequently Asked Questions
 * [[General FAQ]]
