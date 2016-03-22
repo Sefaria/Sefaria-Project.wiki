@@ -1,6 +1,7 @@
 [« Back to Sefaria](http://www.sefaria.org)
 
 ![Sefaria Samech](http://www.sefaria.org/static/img/fb-og-image.png)
+
 ![Sefaria](http://www.sefaria.org/static/img/sefaria-on-white.png)
 
 ### Frequently Asked Questions
