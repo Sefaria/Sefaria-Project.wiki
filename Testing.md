@@ -1,4 +1,67 @@
-There are two testing suites at work in the Sefaria code, [pytest](http://pytest.org) for unit tests, and standard UnitTest, with some Django tools, for request/response level API tests.  The wheel script `test.sh` runs both suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and take closer to 15 minutes to finish.
+There are two testing suites at work in the Sefaria code, [pytest](http://pytest.org) for unit tests, and standard UnitTest, with some Django tools, for request/response level API tests.  The wheel script `test.sh` runs both suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and takes closer to 15 minutes to finish.
+
+# Testing Standards
+
+## Pure Functions
+(and functions that behave like pure functions, given the stability of our data set)
+
+Unit tests (py.test)
+
+Tests should cover all categories of potential input
+
+## Object Models
+
+Model consistency tests (py.test)
+
+For each model, on these actions, test for these results:
+
+* Create
+  * no error
+  * normalization
+  * validation
+  * consistency
+  * cascade
+* Load/Read
+  * no error
+  * consistency
+* Update
+  * normalization
+  * validation
+  * cascade
+* Destroy
+  * complete removal
+  * cascade 
+
+## API GET endpoints
+(UnitTest)
+
+Similar to pure functions, test should cover all categories of potential request/response
+
+## API POST endpoints
+Model consistency tests (UnitTest)
+
+Similar to model tests, API POST tests need to validate all intended consequences.  Additionally, APIs need to be tested against purposefully bad data. 
+
+According to the API - test:
+
+* Create
+  * **rejection of bad data**
+  * no error
+  * normalization
+  * validation
+  * consistency
+  * cascade
+* Update
+  * **rejection of bad data**
+  * normalization
+  * validation
+  * cascade
+* Destroy
+  * **rejection of bad data**
+  * complete removal
+  * cascade 
+
+## Frontend	
 
 # Test Database 
 Tests run against a separate Mongo database - named following the current database name followed by the string '_test'.  If that database isn't present, it will be created.  Currently the database doesn't update itself at all following initial creation.  To update the test database from your development database:
