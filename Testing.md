@@ -6,6 +6,46 @@ There are three testing suites at work in the Sefaria code:
 
 The wheel script `test.sh` runs both of the first two suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and takes closer to 15 minutes to finish.
 
+# Test Database 
+Tests run against a separate Mongo database - named following the current database name followed by the string '_test'.  If that database isn't present, it will be created.  Currently the database doesn't update itself at all following initial creation.  To update the test database from your development database:
+```
+>>> import sefaria.system.database as d
+>>> d.refresh_test()
+```
+
+# Pytest
+We're using [pytest](http://pytest.org) for [unit testing](http://en.wikipedia.org/wiki/Unit_testing).
+
+## Running Tests
+To run tests: from the `Sefaria-Project` directory, run `py.test -m 'not deep'`.  Pytest will discover tests in any subdirectory of the application.  It will run the tests, and give detailed information about any test failure.  There are a handful of tests that are particularly long running.  These are marked as 'deep' tests, and are only run if py.test is invoked with a `-m 'deep'` option or without the `-m 'not deep'` option.
+
+## Where to put tests
+Tests should be put in a directory called 'tests', a subdirectory of the area being tested.  The `Sefaria-Project/sefaria` directory has tests in `Sefaria-Project/sefaria/tests`.
+
+## Writing Tests
+Ideally, every unit of code should have tests written against it.  Some say that you should write the tests first, as a sort of documentation, and then write code to satisfy them.  We're in a gradual process of writing tests - as we change areas of code, we should write tests to make sure that our changes don't break current behavior.  If a test takes a long time to run, and much of the functionality is tested in other tests, the test function or class should be decorated with a 'deep' marker.  `@pytest.mark.deep`
+
+Basic pytest tests use `assert` to check expected values against returned values.  
+
+See the tests in `Sefaria-Project/sefaria/tests`, and use them as examples. 
+
+# UnitTest
+We use [UnitTest](https://docs.python.org/2/library/unittest.html) with some [Django classes](https://docs.djangoproject.com/en/1.4/topics/testing/), particularly `TestCase` and `Client` for API level testing.
+
+## Running Tests
+API tests currently are all located in the Reader app, in `sefaria/reader/tests.py`.  Tests are invoked from the command line using `python manage.py test reader`
+
+# Frontend Tests
+Located in `/reader/browsertest`
+
+You can write your testing class into `/reader/browsertest/basic_tests.py` and then use the `run_one_local.py` script to test it (on chrome).  The script takes the class name as its only arg.  For instance: `python run_one_local.py ClickVersionedSearchResultDesktop`
+
+Remote tests are run with the `run_tests.py` script - soon to be automatically with the deploy flow, from test.sefaria.org.
+
+# Next Steps
+* Integrate testing into our checkin and deployment flows. 
+
+
 # Testing Standards
 
 ## Pure Functions
@@ -68,42 +108,3 @@ According to the API - test:
   * cascade 
 
 ## Frontend	
-
-# Test Database 
-Tests run against a separate Mongo database - named following the current database name followed by the string '_test'.  If that database isn't present, it will be created.  Currently the database doesn't update itself at all following initial creation.  To update the test database from your development database:
-```
->>> import sefaria.system.database as d
->>> d.refresh_test()
-```
-
-# Pytest
-We're using [pytest](http://pytest.org) for [unit testing](http://en.wikipedia.org/wiki/Unit_testing).
-
-## Running Tests
-To run tests: from the `Sefaria-Project` directory, run `py.test -m 'not deep'`.  Pytest will discover tests in any subdirectory of the application.  It will run the tests, and give detailed information about any test failure.  There are a handful of tests that are particularly long running.  These are marked as 'deep' tests, and are only run if py.test is invoked with a `-m 'deep'` option or without the `-m 'not deep'` option.
-
-## Where to put tests
-Tests should be put in a directory called 'tests', a subdirectory of the area being tested.  The `Sefaria-Project/sefaria` directory has tests in `Sefaria-Project/sefaria/tests`.
-
-## Writing Tests
-Ideally, every unit of code should have tests written against it.  Some say that you should write the tests first, as a sort of documentation, and then write code to satisfy them.  We're in a gradual process of writing tests - as we change areas of code, we should write tests to make sure that our changes don't break current behavior.  If a test takes a long time to run, and much of the functionality is tested in other tests, the test function or class should be decorated with a 'deep' marker.  `@pytest.mark.deep`
-
-Basic pytest tests use `assert` to check expected values against returned values.  
-
-See the tests in `Sefaria-Project/sefaria/tests`, and use them as examples. 
-
-# UnitTest
-We use [UnitTest](https://docs.python.org/2/library/unittest.html) with some [Django classes](https://docs.djangoproject.com/en/1.4/topics/testing/), particularly `TestCase` and `Client` for API level testing.
-
-## Running Tests
-API tests currently are all located in the Reader app, in `sefaria/reader/tests.py`.  Tests are invoked from the command line using `python manage.py test reader`
-
-# Frontend Tests
-Located in `/reader/browsertest`
-
-You can write your testing class into `/reader/browsertest/basic_tests.py` and then use the `run_one_local.py` script to test it (on chrome).  The script takes the class name as its only arg.  For instance: `python run_one_local.py ClickVersionedSearchResultDesktop`
-
-Remote tests are run with the `run_tests.py` script - soon to be automatically with the deploy flow, from test.sefaria.org.
-
-# Next Steps
-* Integrate testing into our checkin and deployment flows. 
