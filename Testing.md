@@ -1,4 +1,10 @@
-There are two testing suites at work in the Sefaria code, [pytest](http://pytest.org) for unit tests, and standard UnitTest, with some Django tools, for request/response level API tests.  The wheel script `test.sh` runs both suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and takes closer to 15 minutes to finish.
+There are three testing suites at work in the Sefaria code:
+
+* [pytest](http://pytest.org) for unit tests
+* standard UnitTest, with some Django tools, for request/response level API tests.  
+* front end tests, in a bespoke framework that uses Selenium and Sauce Labs / Browserstack
+
+The wheel script `test.sh` runs both of the first two suites of tests, and currently takes about 5 minutes or so to do its work.  A deeper tests can also be run from the command line, and takes closer to 15 minutes to finish.
 
 # Testing Standards
 
@@ -91,7 +97,13 @@ We use [UnitTest](https://docs.python.org/2/library/unittest.html) with some [Dj
 
 ## Running Tests
 API tests currently are all located in the Reader app, in `sefaria/reader/tests.py`.  Tests are invoked from the command line using `python manage.py test reader`
-  
+
+# Frontend Tests
+Located in `/reader/browsertest`
+
+You can write your testing class into `/reader/browsertest/basic_tests.py` and then use the `run_one_local.py` script to test it (on chrome).  The script takes the class name as its only arg.  For instance: `python run_one_local.py ClickVersionedSearchResultDesktop`
+
+Remote tests are run with the `run_tests.py` script - soon to be automatically with the deploy flow, from test.sefaria.org.
+
 # Next Steps
-* Front-end testing (likely with [Selenium](http://selenium-python.readthedocs.org/en/latest/getting-started.html))
 * Integrate testing into our checkin and deployment flows. 
