@@ -275,6 +275,20 @@ An Example node with shared titles"
 	]
 }
 ```
+
+If you are creating a new index with no titles or changing the titles within an object, the field "sharedTitle" cannot be set,and instead the method "add_shared_term()" must be called, as follows:
+
+
+node = JaggedArrayNode()
+    node.key = "Genesis"
+    node.add_shared_term("Genesis")
+    node.depth = 1
+    node.addressTypes = ['Integer']
+    node.sectionNames = ['Verse']
+    record.append(node)
+record.validate()
+
+
 ## Default Nodes
 Look at our "Example Book" Index record above.  The section called 'Contents' seems to have some useless titles.  To refer to the main body of the book, I would need references like "Example Book, Contents 3:5".  What I really want to be able to say is "Example Book 3:5".  I want anything that isn't the Introduction or Conclusion to go the main body of the book.  I can accomplish this by making that node a default node.  
 
