@@ -42,6 +42,8 @@ You can write your testing class into `/reader/browsertest/basic_tests.py` and t
 
 Remote tests are run with the `run_tests.py` script - soon to be automatically with the deploy flow, from test.sefaria.org.
 
+Some notes on [Debugging Selenium Tests]
+
 # Next Steps
 * Integrate testing into our checkin and deployment flows. 
 
