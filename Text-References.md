@@ -20,7 +20,7 @@ The following are all valid refs:
 * Masekhet Shabbat 7b:12-20
 * Pirkei_Avot_2.1
 
-A valid ref consists of a title string followed optionally by a sections string. A title string is any one of the known text titles, title variants, maps or a known commentator name plus  on  and another title string. A section string lists sections separated by either ., : or  . A range can optionally be specified with -.
+A valid ref consists of a title string followed optionally by a sections string. A title string is any one of the known text titles or title variants.  It could also be a commentator name followed by the word "on" followed by another title string. A section string lists sections separated by either ., : or  . A range can optionally be specified with -.
 
 ## Notes
 * Talmud references use a special daf syntax, which allows a number plus either 'a' or 'b'.
@@ -28,3 +28,14 @@ A valid ref consists of a title string followed optionally by a sections string.
 * Within a sections string, ., : and   are all interchangeable.
 * The range separator - should appear 0 or 1 times and should never appear in the title string.
 * Spaces may be replaced with _ for better display in URLs, but not by - for the reason above.
+
+## Classes of references we don't yet support
+
+* Appearance location of reference informs target of the reference
+  * "שם", "ibid", etc.  (Note that partial references can include שם - like "שמות שם"
+  * להלן, לקמן
+  * בסיםן ...
+  
+* References by Dibbur Hamatchil
+* References by Perek Name
+* References in the discursive flow of the text
