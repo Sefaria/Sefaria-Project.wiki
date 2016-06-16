@@ -34,7 +34,7 @@ A valid ref consists of a title string followed optionally by a sections string.
 * Appearance location of reference informs target of the reference
   * "שם", "ibid", etc.  (Note that partial references can include שם - like "שמות שם"
   * להלן, לקמן
-  * בסיםן ...
+  * בסימן ...
   
 * References by Dibbur Hamatchil
 * References by Perek Name
