@@ -25,6 +25,8 @@ may be used to suppress the default behavior of returning surrounding texts when
 **commentary=0**
 will prevent searching for and returning connections to other texts along with the requested text.
 
+**pad=0**
+will prevent default behavior of padding a ref down to a section level. Without `pad=0` requests for `Genesis` will be resolved to `Genesis 1`. With, it a request for `Genesis` returns the entire book. 
 
 ## Result fields of GET /api/texts/
 **book**
