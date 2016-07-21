@@ -512,4 +512,3 @@ Here is an example of one section of the alternate structure of the book of Exod
                 }, 
 ...
 ```
-Some stuff
