@@ -109,6 +109,7 @@ JaggedArray nodes have these attributes as well:
 * `addressTypes`: Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
 * `sectionNames`: Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
 * and optionally, `lengths`: Array with up to `depth` number of values, each one an integer specifying how many element exist at that level of the jagged array.
+* `toc_zoom`: Integer: Sets the terminal depth for display in the table of contents. 0 will display segments (each string in the Jagged Array), 1 for sections, 2 for super-sections. If not set, toc will display the section level (or segment level for depth 1 texts). 
 
 ### Complex Schemas (Multi-Node Trees)
 
