@@ -4,6 +4,8 @@ There are two primary ways to interact with Sefaria, through the API and through
 ## API
 With the API, you can requests data with GET requests, and change data with POST requests. The API is reasonably well (but not completely) documented in the [[API Documentation]].  In the codebase, URL mapping for API methods are defined at the top of [/sefaria/urls.py](https://github.com/Sefaria/Sefaria-Project/blob/master/sefaria/urls.py) and are generally implemented in [/reader/views.py](https://github.com/Sefaria/Sefaria-Project/blob/master/reader/views.py) and have names that end in `_api`. 
 
+A common use of the write API for a developer is to post a new text.  This involves posting a new [Index record](https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Complex-Texts) using the `/api/v2/raw/index` endpoint, and then a new text record using the `api/texts` endpoint.  
+
 ## Python Code
 The other way to interact with Sefaria is through Python code. Using python code is always faster than using the API, but can only be done with shell access to the server that you're working on.  
 
