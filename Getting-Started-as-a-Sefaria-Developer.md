@@ -55,7 +55,7 @@ https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
         'language': <language of text, must be 'en', or 'he'>,
         'text': upload_text
     }
-    functions.post_text(data['en'], text_version)
+    functions.post_text(<name of text as defined in the index recored>, text_version)
 
 # 5 Projects to get you coding on Sefaria
 
