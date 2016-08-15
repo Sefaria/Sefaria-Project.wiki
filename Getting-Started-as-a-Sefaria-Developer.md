@@ -57,6 +57,37 @@ https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
     }
     functions.post_text(<name of text as defined in the index record>, text_version)
 
+# Complex index upload
+Books that have named sections need to be a complex text. For example, a commentary on Torah cannot be structured just by chapter and verse, but must also have named sections for books (i.e. <Commentator name>, Genesis). In the case of the simple text, we created a JaggedArrayNode to outline the structure. In the case of the complex text, we will create a SchemaNode, which is basically a dictionary of JaggedArrayNodes as shown in the following example:
+
+    books = library.get_indexes_in_category('Torah')
+
+    # create index record
+    record = SchemaNode()
+    record.add_title('Baal HaTurim', 'en', primary=True, )
+    record.add_title(u'בעל הטורים', 'he', primary=True, )
+    record.key = 'Baal HaTurim'
+
+    # add nodes
+    for book in books:
+        node = JaggedArrayNode()
+        node.add_title(book, 'en', primary=True)
+        node.add_title(hebrew_term(book), 'he', primary=True)
+        node.key = book
+        node.depth = 3
+        node.addressTypes = ['Integer', 'Integer', 'Integer']
+        node.sectionNames = ['Chapter', 'Verse', 'Comment']
+        node.toc_zoom = 2
+        record.append(node)
+    record.validate()
+
+    index = {
+        "title": "Baal HaTurim",
+        "categories": ["Commentary2", "Torah", "Baal HaTurim"],
+        "schema": record.serialize()
+    }
+    functions.post_index(index)
+
 # 5 Projects to get you coding on Sefaria
 
 ### 1. Parse a simple text and post it to the site with the API.
