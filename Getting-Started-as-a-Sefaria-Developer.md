@@ -87,6 +87,20 @@ Books that have named sections need to be a complex text. For example, a comment
     }
     functions.post_index(index)
 
+# Complex text upload
+
+Currently only simple texts can be uploaded by API. As a complex text is basically a list of simple texts, it is therefore necessary to upload each simple text making up the complex text individually. In the following example, a dictionary was created with keys being the names of each section and values set to the parsed text in a jagged-array like structure. Notice how the post_text() function lies inside the for loop.
+
+    for book in library.get_indexes_in_category('Torah'):
+        version = {
+            'versionTitle': 'Baal HaTurim',
+            'versionSource': 'http://www.toratemetfreeware.com/',
+            'language': 'he',
+            'text': parsed_data[book]
+        }
+        functions.post_text('Baal HaTurim, {}'.format(book), version)
+It is important to note that a comma must appear after the title of the SchemaNode (in this example, Baal HaTurim is the name of the SchemaNode).
+
 # 5 Projects to get you coding on Sefaria
 
 ### 1. Parse a simple text and post it to the site with the API.
