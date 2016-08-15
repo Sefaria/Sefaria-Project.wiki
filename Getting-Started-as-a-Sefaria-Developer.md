@@ -47,6 +47,16 @@ https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
     }
     functions.post_index(index)
 
+# Simple text upload script
+    upload_text = <parsed text goes here>
+    text_version = {
+        'versionTitle': <version Title>,
+        'versionSource': <version Source>,
+        'language': <language of text, must be 'en', or 'he'>,
+        'text': upload_text
+    }
+    functions.post_text(data['en'], text_version)
+
 # 5 Projects to get you coding on Sefaria
 
 ### 1. Parse a simple text and post it to the site with the API.
