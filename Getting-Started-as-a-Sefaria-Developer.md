@@ -28,7 +28,7 @@ We are currently building a package of reusable functions and classes to help si
 https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
 
 # Simple index upload script example:
-    def upload(data, post_index=True):
+    def upload(jagged_array_like_object):
 
     # create index
     schema = JaggedArrayNode()
@@ -37,16 +37,15 @@ https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
     schema.key = data['en']
     schema.depth = 3
     schema.addressTypes = ['Integer', 'Integer', 'Integer']
-    schema.sectionNames = ['Chapter', 'Seif', 'Comment']
+    schema.sectionNames = ['Chapter', 'Verse', 'Comment']
     schema.validate()
 
     index = {
-        'title': data['en'],
-        'categories': ['Commentary2', 'Mishnah', 'Yachin'],
-        'schema': schema.serialize()
+        'title': <title of book goes here>,
+        'categories': [<place categories here>],
+        'schema': schema.serialize() # This line converts the schema into json
     }
-    if post_index:
-        functions.post_index(index)
+    functions.post_index(index)
 
 # 5 Projects to get you coding on Sefaria
 
