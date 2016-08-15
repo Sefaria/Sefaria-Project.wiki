@@ -7,7 +7,7 @@ With the API, you can requests data with GET requests, and change data with POST
 A common use of the write API for a developer is to post a new text.  This involves posting a new [Index record](https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Complex-Texts) using the `/api/v2/raw/index` endpoint, and then a new text record using the `api/texts` endpoint.  
 
 ## Python Code
-The other way to interact with Sefaria is through Python code. Using python code is always faster than using the API, but can only be done with shell access to the server that you're working on.  
+The other way to interact with Sefaria is through Python code. Using python code is always faster than using the API, but can only be done with shell access to the server that you're working on.  It recommended to utilize a hybrid approach, where data is read from a local installation of Sefaria, while changes to the site are uploaded via API.
 
 ### Scripts
 Python scripts generally load the Sefaria code base with `from sefaria.model import *`.  That loads the most commonly used classes and methods.  See [the sefaria.model init.py](https://github.com/Sefaria/Sefaria-Project/blob/master/sefaria/model/__init__.py) for exactly what symbols become available with that import. The most commonly used classes of the code base are [documented here](http://sefaria-project.readthedocs.org/en/latest/).
@@ -15,7 +15,7 @@ Python scripts generally load the Sefaria code base with `from sefaria.model imp
 ### Command Line Interface
 For convenience, there is a [[Command Line Interface]] script, which sets the appropriate environment variables and imports `sefaria.model`.  The command line interface can be executed from the `Sefaria-Project` directory with `cli -i`
 
-### Using utilities from Sefaria-Data
+# Using utilities from Sefaria-Data
 Sefaria-Data is the repository in which we store parsing scripts and source files. For a new parsing project, open up a new folder within Sefaria-Data/sources. Within Sefaria-Data are several utilities which can be very helpful for parsing projects.
 
 One of the most useful modules is Sefaria-Data/sources/functions. This module is currently being refactored, but it still has several useful functions - particularly post_index post_text and post_link. It is important to note that using these functions requires a current API key as well as the destination server outlined in the local_settings file within Sefaria-Data. This file can be viewed on github here:
