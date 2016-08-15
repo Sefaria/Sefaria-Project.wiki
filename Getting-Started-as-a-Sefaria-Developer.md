@@ -27,6 +27,27 @@ We are currently building a package of reusable functions and classes to help si
 * file_to_ja(...) This function is designed to format a text file into a jagged array structure. Documentation for this function can be found here:
 https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
 
+# Simple index upload script example:
+    def upload(data, post_index=True):
+
+    # create index
+    schema = JaggedArrayNode()
+    schema.add_title(data['en'], 'en', True)
+    schema.add_title(data['he'], 'he', True)
+    schema.key = data['en']
+    schema.depth = 3
+    schema.addressTypes = ['Integer', 'Integer', 'Integer']
+    schema.sectionNames = ['Chapter', 'Seif', 'Comment']
+    schema.validate()
+
+    index = {
+        'title': data['en'],
+        'categories': ['Commentary2', 'Mishnah', 'Yachin'],
+        'schema': schema.serialize()
+    }
+    if post_index:
+        functions.post_index(index)
+
 # 5 Projects to get you coding on Sefaria
 
 ### 1. Parse a simple text and post it to the site with the API.
