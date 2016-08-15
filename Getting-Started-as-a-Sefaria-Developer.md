@@ -16,7 +16,7 @@ Python scripts generally load the Sefaria code base with `from sefaria.model imp
 For convenience, there is a [[Command Line Interface]] script, which sets the appropriate environment variables and imports `sefaria.model`.  The command line interface can be executed from the `Sefaria-Project` directory with `cli -i`
 
 ### Using utilities from Sefaria-Data
-Sefaria-Data is the repository in which we store parsing scripts and source files. Within Sefaria-Data are several utilities which can be very helpful for parsing projects.
+Sefaria-Data is the repository in which we store parsing scripts and source files. For a new parsing project, open up a new folder within Sefaria-Data/sources. Within Sefaria-Data are several utilities which can be very helpful for parsing projects.
 
 One of the most useful modules is Sefaria-Data/sources/functions. This module is currently being refactored, but it still has several useful functions - particularly post_index post_text and post_link. It is important to note that using these functions requires a current API key as well as the destination server outlined in the local_settings file within Sefaria-Data. This file can be viewed on github here:
 https://github.com/Sefaria/Sefaria-Data/blob/master/sources/functions.py.
