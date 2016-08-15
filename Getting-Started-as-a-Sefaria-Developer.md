@@ -15,6 +15,18 @@ Python scripts generally load the Sefaria code base with `from sefaria.model imp
 ### Command Line Interface
 For convenience, there is a [[Command Line Interface]] script, which sets the appropriate environment variables and imports `sefaria.model`.  The command line interface can be executed from the `Sefaria-Project` directory with `cli -i`
 
+### Using utilities from Sefaria-Data
+Sefaria-Data is the repository in which we store parsing scripts and source files. Within Sefaria-Data are several utilities which can be very helpful for parsing projects.
+
+One of the most useful modules is Sefaria-Data/sources/functions. This module is currently being refactored, but it still has several useful functions - particularly post_index post_text and post_link. It is important to note that using these functions requires a current API key as well as the destination server outlined in the local_settings file within Sefaria-Data. This file can be viewed on github here:
+https://github.com/Sefaria/Sefaria-Data/blob/master/sources/functions.py.
+
+We are currently building a package of reusable functions and classes to help simplify parsing projects. This is located in Sefaria-Data/data-utilities. Several notable functions:
+* getGematria(txt) which will calculate the Gematria of a hebrew text
+* ja_to_xml(ja, section_names, filename='output.xml') will create a representation of a jagged array (nested list of any depth with text at the lowest level) as an xml file. This function takes a jagged array as the first parameter, and a list of strings as the second. These stings should represent the names of each section (i.e. 'chapter', 'verse').
+* file_to_ja(...) This function is designed to format a text file into a jagged array structure. Documentation for this function can be found here:
+https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
+
 # 5 Projects to get you coding on Sefaria
 
 ### 1. Parse a simple text and post it to the site with the API.
