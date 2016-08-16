@@ -36,9 +36,9 @@ Importing Sefaria-Data packages and modules is quite simple for scripts located 
 
 ### Sefaria-Data Imports example:
     from sources import functions
-    import re  _# Regular Expression engine_
-    import data_utilities _# Sefaria-Data reusable utilities package_
-    import codecs _# Highly recommended for handling non ascii characters._
+    import re                # Regular Expression engine
+    import data_utilities    # Sefaria-Data reusable utilities package
+    import codecs            # Highly recommended for handling non ascii characters.
 
 Importing local_settings.py is usually not necessary, as the modules that require this data already import the data. 
 
