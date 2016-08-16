@@ -27,6 +27,21 @@ We are currently building a package of reusable functions and classes to help si
 * file_to_ja(...) This function is designed to format a text file into a jagged array structure. Documentation for this function can be found here:
 https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
 
+## Setting up Sefaria-Data
+To use Sefaria-Data, fork the repository to your personal Github account then clone the forked repository  to your local system. **Warning** - Sefaria-Data requires over 5.3GB, so make sure your system has enough memory and a stable internet connection, as an interruption in the connection will require restarting the download.
+
+Once downloaded, head over to the sources folder and make a copy of the file `local_settings_example.py` located within the sources folder, and name it `local_settings.py`. Fill in the placeholders and you're ready to go! 
+
+Importing Sefaria-Data packages and modules is quite simple for scripts located within the sources file. Here is an example of some helpful imports:
+
+### Sefaria-Data Imports example:
+    from sources import functions
+    import re  # Regular Expression engine
+    import data_utilities # Sefaria-Data reusable utilities package
+    import codecs # Highly recommended for handling non ascii characters.
+
+Importing local_settings.py is usually not necessary, as the modules that require this data already import the data. 
+
 # Simple index upload script example:
     def upload(jagged_array_like_object):
 
