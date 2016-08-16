@@ -42,7 +42,9 @@ Importing Sefaria-Data packages and modules is quite simple for scripts located 
 
 Importing local_settings.py is usually not necessary, as the modules that require this data already import the data. 
 
-# Simple index upload script example:
+# Upload Script Examples:
+
+## Simple index upload script example:
     def upload(jagged_array_like_object):
 
     # create index
@@ -62,7 +64,7 @@ Importing local_settings.py is usually not necessary, as the modules that requir
     }
     functions.post_index(index)
 
-# Simple text upload script
+## Simple text upload script
     upload_text = <parsed text goes here>
     text_version = {
         'versionTitle': <version Title>,
@@ -72,7 +74,7 @@ Importing local_settings.py is usually not necessary, as the modules that requir
     }
     functions.post_text(<name of text as defined in the index record>, text_version)
 
-# Complex index upload
+## Complex index upload
 Books that have named sections need to be a complex text. For example, a commentary on Torah cannot be structured just by chapter and verse, but must also have named sections for books (i.e. <Commentator name>, Genesis). In the case of the simple text, we created a JaggedArrayNode to outline the structure. In the case of the complex text, we will create a SchemaNode, which is basically a list of JaggedArrayNodes as shown in the following example:
 
     books = library.get_indexes_in_category('Torah')
@@ -102,7 +104,7 @@ Books that have named sections need to be a complex text. For example, a comment
     }
     functions.post_index(index)
 
-# Complex text upload
+## Complex text upload
 
 Currently only simple texts can be uploaded by API. As a complex text is basically a list of simple texts, it is therefore necessary to upload each simple text making up the complex text individually. In the following example, a dictionary was created with keys being the names of each section and values set to the parsed text in a jagged-array like structure. Notice how the post_text() function lies inside the for loop.
 
