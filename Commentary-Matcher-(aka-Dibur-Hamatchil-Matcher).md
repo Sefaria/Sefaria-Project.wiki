@@ -15,5 +15,18 @@ which is commenting on (Shulchan Arukh, Orach Chaim 1:1)
 
 Note that the text matchup has been highlighted above. When considering this example from a programmatic point of view, one notices a few issues:
 * The quoted portion from Shulchan Arukh which the Mishnah Berurah is quoting (which will be referred to as the 'dibur hamatchil') needs to be parsed out of the comment.
-* The base text, Shulchan Arukh, has nikud as well as other features such as html tags and punctuation, which make it more difficult to match the strings directly
+* The base text, Shulchan Arukh, has nikud as well as other features such as html tags (not shown here) and punctuation, which make it more difficult to match the strings directly
 * The matches themselves in this case aren't an exact match (even after removing nikud). (שהציבור מתפללין != שהצבור מתפללין) The yud is missing in Shulchan Arukh, since the text already has nikud
+
+These issues are addressed by the matcher script. 
+The main function in the script is `match_text` whose signature is shown below.
+
+`def match_text(base_text, comments, dh_extract_method=lambda x: x,verbose=False,word_threshold=0.27,char_threshold=0.2,prev_matched_results=None,with_abbrev_ranges=False):
+    """
+    base_text: list - list of words
+    comments: list - list of comment strings
+    dh_extract_method: f(string)->string
+    prev_matched_results: [(start,end)] list of start/end indexes found in a previous iteration of match_text
+    with_abbrev_ranges: True if you want a second return value which is a list of tuples. each tuple contains the range of text in the comment text which matched as an abbreviation in the base text, if any was found
+    returns: [(start,end)] - start and end index of each comment. optionally also returns abbrev_ranges (see with_abbrev_ranges parameter)
+    """`
