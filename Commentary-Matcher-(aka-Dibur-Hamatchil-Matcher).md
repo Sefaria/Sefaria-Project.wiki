@@ -7,7 +7,7 @@ The commentary matcher can be found in [dibur_hamatchil_matcher.py](https://gith
 ## Overview of useful functions
 The script has two main functions, `match_ref()` and `match_text()`.  
 ### match_text()
-This function is contains the main string matching functionality. It has generalized so it doesn't need to be used with Sefaria's database.
+This function contains the main string matching functionality. It is generalized so it doesn't need to be used with Sefaria's database.
 
 The signature for this function is
 ```python
