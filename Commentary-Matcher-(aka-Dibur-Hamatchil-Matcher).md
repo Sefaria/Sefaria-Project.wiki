@@ -76,13 +76,70 @@ which is commenting on (Shulchan Arukh, Orach Chaim 1:1)
 > יִתְגַּבֵּר כַּאֲרִי לַעֲמֹד בַּבֹּקֶר לַעֲבוֹדַת בּוֹרְאוֹ שֶׁיְּהֵא הוּא מְעוֹרֵר הַשַּׁחַר: הַגָּה: וְעַל כָּל פָּנִים לֹא יְאַחֵר זְמַן הַתְּפִלָּה **שֶׁהַצִּבּוּר מִתְפַּלְּלִין**. (טוּר) הַגָּה: שִׁוִּיתִי ה' לְנֶגְדִּי תָמִיד הוּא כְּלָל גָּדוֹל בַּתּוֹרָה וּבְמַעֲלוֹת הַצַּדִּיקִים אֲשֶׁר הוֹלְכִים לִפְנֵי הָאֱלֹהִים, כִּי אֵין יְשִׁיבַת הָאָדָם וּתְנוּעוֹתָיו וַעֲסָקָיו וְהוּא לְבַדּוֹ בְּבֵיתוֹ כִּישִׁיבָתוֹ וּתְנוּעוֹתָיו וַעֲסָקָיו וְהוּא לִפְנֵי מֶלֶךְ גָּדוֹל, וְלֹא דִּבּוּרוֹ וְהַרְחָבַת פִּיו כִּרְצוֹנוֹ וְהוּא עִם אַנְשֵׁי בֵּיתוֹ וּקְרוֹבָיו כְּדִבּוּרוֹ בְּמוֹשַׁב הַמֶּלֶךְ, כָּל שֶׁכֵּן כְּשֶׁיָּשִׂים הָאָדָם אֶל לִבּוֹ שֶׁהַמֶּלֶךְ הַגָּדוֹל הָקָּבָּ''ה אֲשֶׁר מְלֹא כָל הָאָרֶץ כְּבוֹדוֹ עוֹמֵד עָלָיו וְרוֹאֶה בְּמַעֲשָׂיו, כְּמוֹ שֶׁנֶּאֱמַר: אִם יִסָּתֵר אִישׁ בַּמִּסְתָּרִים וַאֲנִי לֹא אֶרְאֶנּוּ נְאֻם ה', מִיָּד יַגִּיעַ אֵלָיו הַיִּרְאָה וְהַהַכְנָעָה וּפַחַד ה' יִתְבָּרַךְ וּבָשְׁתּוֹ מִמֶּנּוּ תָּמִיד (מוֹרֵה נְבוֹכִים ח''ג פ' כ''ב) וְלֹא יִתְבַּיֵּשׁ מִפְּנֵי בְּנֵי אָדָם הַמַּלְעִיגִים עָלָיו בַּעֲבוֹדַת ה' יִתְבָּרַךְ גַּם בְּהֶצְנֵעַ לֶכֶת. וּבְשָׁכְבּוֹ עַל מִשְׁכָּבוֹ יֵדַע לִפְנֵי מִי הוּא שׁוֹכֵב, וּמִיָּד כְּשֶׁיֵּעוֹר מִשְּׁנָתוֹ יָקוּם בִּזְרִיזוּת לַעֲבוֹדַת בּוֹרְאוֹ יִתְעַלֶּה וְיִתְרוֹמֵם (טוּר).
 
 Note that the text matchup has been highlighted above. When considering this example from a programmatic point of view, one notices a few issues:
-* The quoted portion from Shulchan Arukh which the Mishnah Berurah is quoting (which will be referred to as the 'dibur hamatchil') needs to be parsed out of the comment.
-* The base text, Shulchan Arukh, has nikud as well as other features such as html tags (not shown here) and punctuation, which make it more difficult to match the strings directly
-* The matches themselves in this case aren't an exact match (even after removing nikud). (שהציבור מתפללין != שהצבור מתפללין) The yud is missing in Shulchan Arukh, since the text already has nikud
+1.  The quoted portion from Shulchan Arukh which the Mishnah Berurah is quoting (which will be referred to as the 'dibur hamatchil') needs to be parsed out of the comment.
+2. The base text, Shulchan Arukh, has nikud as well as other features such as html tags (not shown here) and punctuation, which make it more difficult to match the strings directly
+3. The matches themselves in this case aren't an exact match (even after removing nikud). (שהציבור מתפללין != שהצבור מתפללין) The yud is missing in Shulchan Arukh, since the text already has nikud
+4. An additional issue, not shown here, is when Shulchan Arukh uses an abbreviation and Mishnah Berurah expands the abbreviation (or vice versa).
 
 These issues are addressed by the matcher script. 
-The main function in the script is `match_text` whose signature is shown below.
+Since both Mishnah Berurah and Shulchan Arukh are already in Sefaria, the `match_ref()` function will be used. 
+
+To address issue (1), the following `dh_extract_method` was defined:
+
+```python
+def dh_extraction_method(str):
+    m = re.search(ur"(\([^\(]+\))([^–]+)–", str)
+    if m is None:
+        m = re.search(ur"(\([^\(]+\))([^-]+)-", str)
+    if m:
+        dh = m.group(2).strip()
+        return dh.replace(u"וכו'",u"")
+    else:
+        return ""
+```
+
+Essentially, it finds the text between the (א) and the -. Additionally it removes "וכו" from the text, which doesn't appear in the base text
+
+To address issue (2), the following `base_tokenizer` function was defined:
+
+```python
+def base_tokenizer(str):
+    punc_pat = re.compile(ur"(\.|,|:)$")
+
+    str = re.sub(ur"\([^\(\)]+\)", u"", str)
+    str = re.sub(r"</?[a-z]+>", "", str)  # get rid of html tags
+    str = hebrew.strip_cantillation(str, strip_vowels=True)
+    word_list = re.split(ur"\s+", str)
+    word_list = [re.sub(punc_pat,u"",w).strip() for w in word_list if len(re.sub(punc_pat,u"",w).strip()) > 0]  # remove empty strings and punctuation at the end of a word
+    return word_list
+```
+
+The function removes punctuation, nikud, html tags and citations (surrounded by parentheses).
+
+The call to `match_ref()` therefore looks like
+
+```python
+ref_map = dibur_hamatchil_matcher.match_ref(octc,mbtc,base_tokenizer=base_tokenizer,dh_extract_method=dh_extraction_method)
+```
+
+`octc` and `mbtc` are TextChunks for Shulchan Arukh and Mishnah Berurah respectively.
+
+Issues (3) and (4) are solved by `match_text()` (again, `match_ref` wraps `match_text`)
+
+For issue (3), `match_text` uses a Weighted Levenshtein algorithm to compare strings. The exact weights can be seen in 
+`Sefaria-Data/research/talmud_pos_research/language_classifier/language_tools.py`
+
+The weights are based on the relative frequencies of letters in Hebrew. Since yud tends to be the most common letter, it has the lowest weight and therefore a missing yud doesn't raise the overall Levenshtein distance between two strings. 
+
+For issue (4), `match_text` searches these one-sided abbreviations. It currently can find abbreviations where
+* Each letter represents a word
+* The first two letters are one word and each consecutive letter is another word
+* The first three letters are one word and each consecutive letter is another word
+
+## To do
+
+* `match_ref` doesn't generalize well for TextChunks with more than two levels
+* The abbreviation matcher should be looking for more complicated abbreviations 
 
 
 
-The simplest way to run this function is `match_text(base_text,comments)` which will 
