@@ -2,7 +2,7 @@
 
 This logic and first versions of this script were originally developed by [Dicta](http://dicta.org.il/) The Israel Center for Text Analysis.  They generously gave Sefaria permission to use their code as a template for our own, and to include it in our code base.
 
-The commentary matcher can be found in [dibur_hamatchil_matcher.py](https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/dibur_hamatchil_matcher.py). It is meant to be used when a commentary quotes short sections from a base text, without explicitly saying where in the text his comment is referring to. The script matches blocks of commentary to blocks of base text. There actually a few useful tools in the script, which will be explained below
+The commentary matcher can be found in [dibur_hamatchil_matcher.py](https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/dibur_hamatchil_matcher.py). It is meant to be used when a commentary quotes short sections from a base text, without explicitly saying where in the text his comment is referring to. The script matches blocks of commentary to blocks of base text. There are a few useful tools in the script, which will be explained below
 
 ## Overview of useful functions
 The script has two main functions, `match_ref()` and `match_text()`.  
