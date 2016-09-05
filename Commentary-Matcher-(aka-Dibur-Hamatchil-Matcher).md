@@ -126,7 +126,7 @@ The call to `match_ref()` therefore looks like
 ref_map = dibur_hamatchil_matcher.match_ref(octc,mbtc,base_tokenizer=base_tokenizer,dh_extract_method=dh_extraction_method)
 ```
 
-`octc` and `mbtc` are TextChunks for Shulchan Arukh and Mishnah Berurah respectively.
+`octc` and `mbtc` are TextChunks sections of Shulchan Arukh and Mishnah Berurah respectively (In this case, they're both Simanim).
 
 Issues (3) and (4) are solved by `match_text()` (again, `match_ref` wraps `match_text`)
 
