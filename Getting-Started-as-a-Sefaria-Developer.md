@@ -57,12 +57,12 @@ Importing local_settings.py is usually not necessary, as the modules that requir
     schema.sectionNames = ['Chapter', 'Verse', 'Comment']
     schema.validate()
 
-    index = {
+    index_dict = {
         'title': <title of book goes here>,
         'categories': [<place categories here>],
         'schema': schema.serialize() # This line converts the schema into json
     }
-    functions.post_index(index)
+    functions.post_index(index_dict)
 
 ## Simple text upload script
     upload_text = <parsed text goes here>
@@ -97,12 +97,12 @@ Books that have named sections need to be a complex text. For example, a comment
         record.append(node)
     record.validate()
 
-    index = {
+    index_dict = {
         "title": "Baal HaTurim",
         "categories": ["Commentary2", "Torah", "Baal HaTurim"],
         "schema": record.serialize()
     }
-    functions.post_index(index)
+    functions.post_index(index_dict)
 
 ## Complex text upload
 
@@ -117,6 +117,17 @@ Currently only simple texts can be uploaded by API. As a complex text is basical
         }
         functions.post_text('Baal HaTurim, {}'.format(book), version)
 It is important to note that a comma must appear after the title of the SchemaNode (in this example, Baal HaTurim is the name of the SchemaNode).
+
+### Adding an alternate struct
+
+Sometimes, there may be more than one way to navigate a book. For example, the Zohar is referenced by daf as well as by Parasha. To allow for this, an alternate structure can be added. The following is an example of a script that will add an alternate struct of book, parsha to your index. Constructing an alternate structure is almost identical to constructing a regular structure, with the following two exceptions:
+
+1. Nodes must not have keys
+2. The terminal node will be an ArrayMapNode (as opposed to a JaggedArrayNode). 
+An ArrayMapNode has a required attribute called `wholeRef` which describes the mapping of the node. For example, the ArrayMapNode for Parashat Bereshit is `'Genesis 1:1-6:8'`.
+
+For more information on alt-structs, please refer to the following page:
+https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Complex-Texts
 
 # 5 Projects to get you coding on Sefaria
 
