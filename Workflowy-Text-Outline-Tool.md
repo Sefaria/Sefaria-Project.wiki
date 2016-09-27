@@ -35,19 +35,19 @@ This means that if you want a certain bullet title to also use numeric continuat
 Examples:
 
 1. using only a number to denote depth
-* Midrash on Kings
-    * Introduction
-    * The Tale of the Four Kings [2]
+    * Midrash on Kings
+        * Introduction
+        * The Tale of the Four Kings [2]
 
 2. using section names (and the depth is implied from the number of section names):
-* Midrash on Kings
-    * Introduction
-    * The Tale of the Four Kings ['Chapter', 'Verse']
+    * Midrash on Kings
+        * Introduction
+        * The Tale of the Four Kings ['Chapter', 'Verse']
 
 3. using both section names and types:
-* Midrash on Kings
-    * Introduction
-    * The Tale of the Four Kings ["Chapter:Integer", "Verse:Integer"]
+    * Midrash on Kings
+        * Introduction
+        * The Tale of the Four Kings ["Chapter:Integer", "Verse:Integer"]
 
 #### Note on Default titles:
 Sometimes you will find yourself with a structure like this:
