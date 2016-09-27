@@ -28,6 +28,24 @@ Example:
     * Maariv|Arvit / מעריב|ערבית
         * Vehu Rachum / והוא רחום
 
+#### Note on amount of sub-sections in the deeper-most bullets:
+The deepest bullet at any point will be the one where text is actually stored on. By default this means that you can only create a series of paragraphs at a single level of depth at this point. 
+For example a bullet titled "The Tale of the Four Kings" will only be able, unless specified, to have "The Tale of the Four Kings.1", "The Tale of the Four Kings.2" etc. 
+This means that if you want a certain bullet title to also use numeric continuation at a depth larger than one (such as Chapter and Verse), you must specify this in square brackets [] after the titles.  
+Examples:
+1. using only a number to denote depth
+* The Tale of the Four Kings
+    * Introduction
+    * The Tale of the Four Kings [2]
+2. using section names (and the depth is implied from the number of section names):
+* The Tale of the Four Kings
+    * Introduction
+    * The Tale of the Four Kings ['Chapter', 'Verse']
+3. using both section names and types:
+* The Tale of the Four Kings
+    * Introduction
+    * The Tale of the Four Kings ["Chapter:Integer", "Verse:Integer"]
+
 #### Note on Default titles:
 Sometimes you will find yourself with a structure like this:
 * The Tale of the Four Kings
