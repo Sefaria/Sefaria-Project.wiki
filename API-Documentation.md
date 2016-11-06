@@ -272,6 +272,9 @@ The text itself, as either a string (if ref names a lowest level segment, e.g., 
 **count after**
 When using an API key this parameter defaults to "0". Set it to "1" in order to rebuild the counts document after posting new content. Sefaria keeps a count document to summarize the number of available text versions for every segment of a text. When the counts document is out of date, the text table of contents page will not list all available content. Generally, if you are posting a text with multiple HTTP request, you want to include the `count_after=1` on the last request or on an additional request after you've finished in order to count up all the text you've added. 
 
+**skip links**
+Setting this to "1" will skip the automatic linking process when uploading a new text. The auto-linking features are by far the slowest features of uploading a new text, which prompted us to create an option to skip it. It should be mentioned though, that the auto linking feature **MUST** run, and therefore it is highly recommended that anyone without administrative access not set this parameter.
+
 For an example POST, let's assume we've added a text index record for Sefer Ploni as described above. To post the 5th chapter of this text in Python we could do the following:
 
 ```
