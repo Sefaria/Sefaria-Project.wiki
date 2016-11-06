@@ -135,8 +135,8 @@ https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Com
 
 * Passing `weak_network=True` to any post function will re-try the upload in the event of a network failure. The paramater `num_tries` dictates the number of attempts to be made, defaults to 3.
 
-* The rate limiting step when uploading a new text is the Sefaria auto-linking utility. In the event that an upload is taking a very long time (i.e., the connection times out), the parameter `skip_links=1` can be passed to `functions.post_text()`. Those with admin access can then use the following URL to run the auto-linker after the upload has succeded: `admin/rebuild/commentary-links/(?P<title>)`. Alternatively, those with command line access can use `sefaria.helper.link.rebuild_links_from_text(title, user)`. This command can be run on the development server, or on a users local system, although in the latter case, the uploader MUST then upload the links independently. 
-### Skipping the auto-linking process is only recommended in extreme circumstances, and should not be attempted without first discussing alternative options with the development team.
+* The rate limiting step when uploading a new text is the Sefaria auto-linking utility. In the event that an upload is taking a very long time (i.e., the connection times out), the parameter `skip_links=1` can be passed to `functions.post_text()`. Those with admin access can then use the following URL to run the auto-linker after the upload has succeded: `admin/rebuild/commentary-links/(?P<title>)`. Alternatively, those with command line access can use `sefaria.helper.link.rebuild_links_from_text(title, user)`. It is important to note that the auto-linker MUST be run on the environment to which the text is being uploaded.
+### Skipping the auto-linking process is only recommended in extreme circumstances, and should not be attempted without first discussing alternative options with the development team. 
 
 # 5 Projects to get you coding on Sefaria
 
