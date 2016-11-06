@@ -129,6 +129,11 @@ An ArrayMapNode has a required attribute called `wholeRef` which describes the m
 For more information on alt-structs, please refer to the following page:
 https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Complex-Texts
 
+
+## Some helpful upload tips:
+* Pass the paraemter `count_after=1` on the final POST request (for simple texts, just only one POST need be made, so you can hard-code this setting into your upload script).
+* Passing `weak_network=True` to any post function will re-try the upload in the event of a network failure. The paramater `num_tries` dictates the number of attempts to be made, defaults to 3.
+
 # 5 Projects to get you coding on Sefaria
 
 ### 1. Parse a simple text and post it to the site with the API.
