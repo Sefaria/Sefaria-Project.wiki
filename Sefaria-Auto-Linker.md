@@ -30,7 +30,7 @@ The value of `mode` is one of the following strings:
 
 * "popup-click" - when the the user clicks on a reference, a popup is displayed with the textual content.  Within the popup is a link to Sefaria.  
 
-* "link" - The references are turned into links.  There is no popup with textual content. 
+* "link" - The references are turned into links, which open in a new browser tab when clicked.  There is no popup with textual content. 
 
 ### `popupStyles`
 The `popupStyles` option allows for custom styling of the popup box - colors, borders, fonts, etc. 
