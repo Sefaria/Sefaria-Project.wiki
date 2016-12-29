@@ -1,5 +1,3 @@
-# Source Sheets Document Format
-
 Sefaria Source Sheets are stored in a simple, home-grown JSON format which includes some limited uses of HTML. For any source sheet you can access on Sefaria, you can see the JSON which underlies it by adding `/api/` to it the root of its URL path, e.g. http://www.sefaria.org/api/sheets/6.
 
 ## Overview
