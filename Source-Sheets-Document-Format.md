@@ -18,6 +18,7 @@ Any textual content which a user may edit supports a subset of HTML tags which i
     - `layout` - for bilingual sheets, how languages should lay out, either `stacked` (Hebrew on top of English) or `sideBySide`. 
     - `langLayout` - for side by side bilingual sheets, which language should appear on which side, either `heLeft` (Hebrew on the left) or `heRight` (Hebrew on the right).
     - `divineNames` - what (if any) substitution scheme to use for the four letter name of G-d. Either `noSub` (no substitution), `yy` (substitute `יי`), `ykvk` (substitute `יקוק`) or `h` (substitute `ה'`).
+- `id` - a unique integer ID. To create a new sheet, post a document without an `id`. The server will assign an `id` and return it the response. To edit an existing sheet, include its `id` field.
 - `tags` - an array of strings each representing a tag which applies to the sheet. 
 - `group` - a string naming the Sefaria group to which a sheet belongs. Only members of a given group may set this field to that group name.
 - `attribution` - [optional] HTML that stands in place of the authorship line of the sheet. Without this field, sheets include the line "Source Sheet by X" where X is the name and a link to the profile of the sheet owner. 
@@ -25,13 +26,31 @@ Any textual content which a user may edit supports a subset of HTML tags which i
 
 ## Sources
 
+The top level `sources` filed is an array of options representing different kinds of items on the sheet. The type of each source is determined by its fields and the determines how the data is rendered. The options for `source` objects are:
+
+### Source
+
+Determined by the presense of `ref` field. A source that comes from inside the Sefaria Library. By virtue being a part of the Sefaria library the source automatically gets features like being able to automatically look up and add connections, links out to the text in Sefaria and the ability to reset the text of the source to what exists in the Sefaria database.
+
+- `ref` - a string reference (a.k.a citation) that defines the segment or ranges of segments in the text. See [[Text References]] for more. To determine if a `ref` is understood by Sefaria you can issue a query to the [Texts API](https://github.com/Sefaria/Sefaria-Project/wiki/API-Documentation#get-apitextsref), if the `ref` is not understood it will generate an error.
+- `heRef` - a string, the Hebrew translation of `ref`, shown above the Hebrew text.
+- `text` - an object consisting of two fields, `en` and `he` which contain the HTML of the source text itself in English and Hebrew respectively. If this field is missing, the client will fill in text from the Sefaria Library when the sheet loads. 
+- `title` - [optional] a string that is shown as a custom title above the source.
+
+### Outside Text
+
+### Comment
+
+### Media
+
+## Source Level Options
+
 ## Collaboration Options
 
 ## Fields Set only by the Server
 
 A number of fields are set only internal to Sefaria's database and cannot be set except in the process of saving a sheet within Sefaria. These include:
 
-- `id` - a unique integer ID.
 - `_id` - a unique Mongo ID.
 - `owner` - user ID of the sheet's owner.
 - `views` - integer number of times the sheet has been viewed.
