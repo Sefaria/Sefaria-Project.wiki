@@ -26,7 +26,7 @@ Any textual content which a user may edit supports a subset of HTML tags which i
 
 ## Sources
 
-The top level `sources` filed is an array of options representing different kinds of items on the sheet. The type of each source is determined by its fields and the determines how the data is rendered. The options for `source` objects are:
+The top level `sources` filed is an array of objects representing different kinds of items on the sheet. The type of each source is determined by its fields and the determines how the data is rendered. The options for `source` objects are:
 
 ### Source
 
