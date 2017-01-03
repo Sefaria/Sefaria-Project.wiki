@@ -8,6 +8,7 @@ Any textual content which a user may edit supports a subset of HTML tags which i
 
 ## Top Level Fields
 - `title` - HTML of the sheet title. HTML is allowed to format the sheet header, but in UI contexts on the site the title is shown stripped of HTML.
+- `status` - either `unlisted` or `public`, whether or not the sheet is listed among public sheets for all Sefaria users.
 - `options` - object with fields describing general options for how the sheet is viewed. While a user is viewing a sheet, they can change the value of each of their fields to (temporarily) adjust how they see the sheet. The `options` fields are:
     - `numbered` - boolean whether to show a source number before each source.
     - `boxed` - boolean whether to display a box around each source.
@@ -16,12 +17,11 @@ Any textual content which a user may edit supports a subset of HTML tags which i
     - `layout` - for bilingual sheets, how languages should lay out, either `stacked` (Hebrew on top of English) or `sideBySide`. 
     - `langLayout` - for side by side bilingual sheets, which language should appear on which side, either `heLeft` (Hebrew on the left) or `heRight` (Hebrew on the right).
     - `divineNames` - what (if any) substitution scheme to use for the four letter name of G-d. Either `noSub` (no substitution), `yy` (substitute `יי`), `ykvk` (substitute `יקוק`) or `h` (substitute `ה'`).
-    - `collaboration` - 
+    - `collaboration` - determines who is allowed to edit or add to the sheet. Adding means being able to add new sources to a sheet, but not edit existing sources. Options are: `none` (only the owner can edit), `anyone-can-add`, `anyone-can-edit`, `group-can-add`, `group-can-edit`.
 - `id` - a unique integer ID. To create a new sheet, post a document without an `id`. The server will assign an `id` and return it the response. To edit an existing sheet, include its `id` field.
 - `tags` - an array of strings each representing a tag which applies to the sheet. 
 - `group` - a string naming the Sefaria group to which a sheet belongs. Only members of a given group may set this field to that group name.
 - `attribution` - [optional] HTML that stands in place of the authorship line of the sheet. Without this field, sheets include the line "Source Sheet by X" where X is the name and a link to the profile of the sheet owner. 
-- `status` - either `unlisted` or `public`, whether or not the sheet is listed among public sheets for all Sefaria users.
 - `promptedToPublish`- an ISO timestamp representing the date when a user was prompted to publish the sheet. For sheets created external to Sefaria, setting this field to any time in the past will prevent future prompts on non-pubic sheets.  
 
 ## Sources
@@ -58,7 +58,6 @@ Determined by the presence of the field `media`. This type may be either an embe
     - Image: if the URL ends with `.jpg`, `.jpeg`, `.gif` or `.png` it is rendered in an `<img>` tag.
     - MP3: if the URL ends with `.mp3` or is hosted on `clyp.it`, it is rendered in an `<audio>` tag.
     - Video: if the URL is to a YouTube video, it is rendered as an `<iframe>` to YouTube.
-
 
 ## Source Level Options
 
