@@ -16,10 +16,12 @@ Any textual content which a user may edit supports a subset of HTML tags which i
     - `layout` - for bilingual sheets, how languages should lay out, either `stacked` (Hebrew on top of English) or `sideBySide`. 
     - `langLayout` - for side by side bilingual sheets, which language should appear on which side, either `heLeft` (Hebrew on the left) or `heRight` (Hebrew on the right).
     - `divineNames` - what (if any) substitution scheme to use for the four letter name of G-d. Either `noSub` (no substitution), `yy` (substitute `יי`), `ykvk` (substitute `יקוק`) or `h` (substitute `ה'`).
+    - `collaboration` - 
 - `id` - a unique integer ID. To create a new sheet, post a document without an `id`. The server will assign an `id` and return it the response. To edit an existing sheet, include its `id` field.
 - `tags` - an array of strings each representing a tag which applies to the sheet. 
 - `group` - a string naming the Sefaria group to which a sheet belongs. Only members of a given group may set this field to that group name.
 - `attribution` - [optional] HTML that stands in place of the authorship line of the sheet. Without this field, sheets include the line "Source Sheet by X" where X is the name and a link to the profile of the sheet owner. 
+- `status` - either `unlisted` or `public`, whether or not the sheet is listed among public sheets for all Sefaria users.
 - `promptedToPublish`- an ISO timestamp representing the date when a user was prompted to publish the sheet. For sheets created external to Sefaria, setting this field to any time in the past will prevent future prompts on non-pubic sheets.  
 
 ## Sources
@@ -44,7 +46,7 @@ Determined by the presence of either `outsideText` or `outsideBiText` field. Thi
 
 ### Comment
 
-Determined by the presence of the field `comment`. Comments are free for HTML, but are rendered in the interface with a comment icon and may in the future link to more social features. 
+Determined by the presence of the field `comment`. Comments are free HTML like single language outside texts, but are rendered in the interface with a comment icon and may in the future link to more social features. 
 
 - `comment` - HTML of the comment text.
 
