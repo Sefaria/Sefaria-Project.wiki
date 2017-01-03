@@ -44,11 +44,19 @@ Determined by the presence of either `outsideText` or `outsideBiText` field. Thi
 
 ### Comment
 
-Defined by the presence of the field `comment`. Comments are free for HTML, but are rendered in the interface with a comment icon and may in the future link to more social features. 
+Determined by the presence of the field `comment`. Comments are free for HTML, but are rendered in the interface with a comment icon and may in the future link to more social features. 
 
 - `comment` - HTML of the comment text.
 
 ### Media
+
+Determined by the presence of the field `media`. This type may be either an embedded image, MP3 or YouTube video.
+
+- `media` - the URL of the media resource. How the media is rendered is determined by the URL's extension/domain:
+    - Image: if the URL ends with `.jpg`, `.jpeg`, `.gif` or `.png` it is rendered in an `<img>` tag.
+    - MP3: if the URL ends with `.mp3` or is hosted on `clyp.it`, it is rendered in an `<audio>` tag.
+    - Video: if the URL is to a YouTube video, it is rendered as an `<iframe>` to YouTube.
+
 
 ## Source Level Options
 
