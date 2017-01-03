@@ -28,7 +28,7 @@ The top level `sources` filed is an array of objects representing different kind
 
 ### Source
 
-Determined by the presense of `ref` field. A source that comes from inside the Sefaria Library. By virtue being a part of the Sefaria library the source automatically gets features like being able to automatically look up and add connections, links out to the text in Sefaria and the ability to reset the text of the source to what exists in the Sefaria database.
+Determined by the presence of `ref` field. A source that comes from inside the Sefaria Library. By virtue being a part of the Sefaria library the source automatically gets features like being able to automatically look up and add connections, links out to the text in Sefaria and the ability to reset the text of the source to what exists in the Sefaria database.
 
 - `ref` - a string reference (a.k.a citation) that defines the segment or ranges of segments in the text. See [[Text References]] for more. To determine if a `ref` is understood by Sefaria you can issue a query to the [Texts API](https://github.com/Sefaria/Sefaria-Project/wiki/API-Documentation#get-apitextsref), if the `ref` is not understood it will generate an error.
 - `heRef` - a string, the Hebrew translation of `ref`, shown above the Hebrew text.
@@ -37,7 +37,16 @@ Determined by the presense of `ref` field. A source that comes from inside the S
 
 ### Outside Text
 
+Determined by the presence of either `outsideText` or `outsideBiText` field. This type supports including sources as free HTML which do not appear in the Sefaria library. It may be either a single language or have a bilingual content to mirrors a source. Single language outside texts can be used to insert any need free form HTML into a sheet.
+
+- `outsideText` - HTML of the text for a single language case.
+- `outsideBiText` - objecting consisting of the fields `en` and `he` which contain HTML of the English and Hebrew of the text respectively. Only one of the two fields `outsideText` and `outsideBiText` should be used, not both.
+
 ### Comment
+
+Defined by the presence of the field `comment`. Comments are free for HTML, but are rendered in the interface with a comment icon and may in the future link to more social features. 
+
+- `comment` - HTML of the comment text.
 
 ### Media
 
@@ -56,3 +65,5 @@ A number of fields are set only internal to Sefaria's database and cannot be set
 - `dateCreated` - ISO timestamp when the document was first created.
 - `dateModified` - ISO timestamp when the document last changed
 - `lastModified` - ISO timestamp of the previous modification time, used to check if a sheet has been updated since the client last received its data.
+- `nextNode` - integer used to track the next node ID to assign to a new source. Node IDs are used only for real time collaborative editing. 
+- [on a source] `node` - integer ID of the source used in real time collaborative editing.
