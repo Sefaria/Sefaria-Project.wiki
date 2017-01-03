@@ -60,7 +60,12 @@ Determined by the presence of the field `media`. This type may be either an embe
 
 ## Source Level Options
 
-## Collaboration Options
+Each source object may optionally include an `options` field with a object storing source level objects which override the default display of the source. These options are:
+
+- `sourceLanguage` - what language to display the source content, either `hebrew`, `english` or `bilingual`.
+- `sourceLayout` - for bilingual sources, whether the layout should be `stacked` or `sideBySide`.
+- `sourceLangLayout` - for side by side bilingual sources, on which side the Hebrew text should display. Either `heLeft` for Hebrew on the left, of `heRight` for Hebrew on the right.
+- `indented` - sets an indentation level for a source. Three levels of indentation are supported with the three values `indented-1`, `indented-2` and `indented-3`. 
 
 ## Fields Set only by the Server
 
