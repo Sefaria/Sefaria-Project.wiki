@@ -2,7 +2,7 @@ Sefaria Source Sheets are stored in a simple, home-grown JSON format which inclu
 
 ## Overview
 
-Source sheets include a number of top level fields setting is title, publication status and overall viewing options. The bulk of the sheet is stored in an array of sources objects which may be one of 4 types (Source, Outside Text, Media, Comment). Each source may further have option individual display options. 
+Source sheets include a number of top level fields setting the title, publication status and overall viewing options. The bulk of the sheet is stored in an array of sources objects which may be one of 4 types (Source, Outside Text, Media, Comment). Each source may further have option individual display options. 
 
 Any textual content which a user may edit supports a subset of HTML tags which include: `a`, `b`, `i`, `u`, `em`, `strong`, `small`, `p`, `br`, `div`, `span` and `img`. 
 
