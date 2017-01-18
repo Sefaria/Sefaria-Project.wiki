@@ -11,13 +11,17 @@ Many places. Click on the name of the text at the top of the screen to find out 
 3. Many times people donate their work to the commons, or place it in the commons in exchange for a fee. We work with publishers, authors, and translators to facilitate the entry of works into the commons so that we can add them to the Sefaria database.
 
 ### What books have you OCRed and imported to date?
-The current list of what Sefaria has digitized is [here](http://www.sefaria.org/digitized-by-sefaria).
+The current list of what Sefaria has digitized in-house is [here](http://www.sefaria.org/digitized-by-sefaria).
 
 ### I am an author, or the descendant of one, and I own the rights to a book I would like to contribute to Sefaria. Are you interested?
 We would love to talk to you - we've had several people donate books and translations and we would love to have more. When you contribute to Sefaria, you're not really contributing to Sefaria, you're donating the work to the public domain for everyone to use. Sefaria will simply digitize the work (if necessary), host it, and make it accessible for the world to see. For more details, please email hello@sefaria.org.
 
 ### Can you add _____ text to the library? 
-We appreciate all of your suggestions — they help us prioritize which texts to work on acquiring next. Our goal is to make all Jewish texts available in Sefaria’s library, however it does take time. We have more than doubled our library in the last 12 months and we will continue to grow. If you have ideas, please email us at hello@sefaria.org.
+We appreciate all of your suggestions — they help us prioritize which texts to work on acquiring next. Our goal is to make all Jewish texts available in Sefaria’s library, however it does take time. If you have ideas, please email us at hello@sefaria.org.
+
+### Who prepares the translations?
+Our translations come from a few different sources.  We import public domain translations, work with publishers to release existing translations into the commons, support crowdsourced translations, and in some cases commission translations from professionals.  On the table of contents for any text, the source of each of the different versions is specified. 
+
 
 ### Can you add more translations to the library? 
 We agree — the more translations, the better! As part of our commitment to making Jewish texts accessible to everyone, we provide content in both Hebrew and translation (English, for now). We have imported public domain translations and allowed users to create crowd-sourced translations, but that’s not the only avenue we’ve been pursuing. We are also actively working with authors and publishers to release texts from copyright restrictions, making them free for use and reuse via Sefaria. [Read] (http://blog.sefaria.org/2015/02/11/sefaria-and-urim-publications-strike-unprecedented/) about our recent deal with Urim Publications to release the translation Mikraot Gedolot Hachut Hameshulash by Eliyahu Munk. 
