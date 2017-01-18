@@ -34,8 +34,8 @@ We've begun to add translations in languages other than English, but we're just 
 
 ### Do you have a mobile app?
 Yes! We have an iOS app and an Android app. Both apps are free to download.  
-Our iOS app is available on Apple's App Store for iPhone and iPad. http://apple.co/2hHwQGD  
-The Android app is available on GooglePlay https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en
+Our iOS app is available on Apple's [App Store](http://apple.co/2hHwQGD ) for iPhone and iPad.  
+The Android app is available on [GooglePlay](https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en). 
 
 
 ### I love the apps. How can I change the font size on the display?
