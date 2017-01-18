@@ -1,5 +1,5 @@
 ### Do you have the text I'm looking for?
-Maybe! Take a look [here](http://www.sefaria.org/texts).
+Maybe! Take a look at our [texts page](http://www.sefaria.org/texts) to see what we currently have, organized by category. You can also start typing the name of the text you're looking for into the search box. If we have the text, it will show up as a suggested title. We add new texts every week; keep an eye on [what's new] (http://www.sefaria.org/updates).
 
 ### Where do you get all the text?
 Many places. You can find out more by clicking on the "about text" button at the bottom of the screen to find out more about any text and where it came from. In general we have three methods of acquiring text:
