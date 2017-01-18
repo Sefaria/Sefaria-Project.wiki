@@ -22,38 +22,35 @@ In order to preserve textual reliability we lock original texts to editing . (If
 
 
 ### Can I trust that texts and translations on Sefaria are accurate?
-Sefaria is transparent about where our texts come from and who was involved in bringing them online. For any text you can see which people were involved in copying, editing or translating, and for every person you can see their complete history of activity on Sefaria. To get this project off the ground, we do not currently require that new texts or translations be formally reviewed before becoming visible on the site. Soon, however, that won’t be the case. We are working now on designing and building a review process to help ensure that all of our texts are vetted and of the highest quality.
+Sefaria is transparent about sources used to digitize our original texts. For community texts, you can see who was involved in copying, editing or translating - as well as user history and activity.
+
 
 ### What if two people can’t agree on how to translate a text?
 Let them disagree! Sefaria is built to support multiple translations of each text and to make it easy for anyone to move between, or compare, different ways of translating. The translation we show you by default may be determined by its popularity, how favorably it’s been reviewed or (eventually) according to what fits with the personal preferences you’ve indicated to Sefaria.
 
 ### Will Sefaria host translations in languages besides English?
-Yes. The Sefaria platform was designed with multiple languages in mind. We’d love to see texts available in Russian, Spanish, French or any other language our community requests. We’ll be opening up the ability to add translations in languages other than English soon.
+We've begun to add translations in languages other than English, but we're just at the beginning of the process.  We have a classic Judeo-Arabic translation of Torah, and parts of a French and a Finnish Torah translation.  In the future, we hope to expand strongly into other languages.  If you know of public domain texts in languages other than English, please do bring them to our attention.
 
-### What features are you developing next?
-Take a look at our [Roadmap](https://workflowy.com/s/63b30672-66b5-744f-b3e2-1dd7da3e0822) for some of the bigger projects we have in mind, or browse through our forum to see discussions of changes we’re thinking about. Of course if you know the next big thing we should be working on and you don't see it mentioned in places, let us know.
 
 ### Do you have a mobile app?
-We are currently develop Sefaria Apps for both Android and iOS which we look forward to releasing soon.
+Yes! We have an iOS app and an Android app. Both apps are free to download.  
+Our iOS app is available on Apple's App Store for iPhone and iPad. http://apple.co/2hHwQGD  
+The Android app is available on GooglePlay https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en
 
-In the meantime, check out the Andorid app and iOS mobile apps created by users in our community. Thanks to Sefaria’s open source capabilities, any third-party developer can develop an app using our data. 
 
-_Android Apps_
-
-[BetaMidrash] (https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash)
-
-_iOS Apps_
-
-[Mishnah to Go] (https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8)
-
-[Daf Yomi] (https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=981030098&mt=8)
-
-[Yolaroo - Library of Jewish Texts] (https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8)
+### I love the apps. How can I change the font size on the display?
+While reading a book, you can either use two fingers to zoom in or you can tap the Aא icon in the upper right hand corner which opens the text settings. At the bottom are the font size control buttons.
 
 ### Can I print your texts or reuse them on my website?
-Yes! Click the "About Text" button on any text, and check out its Source first. You may be required to give attribution when you reuse a text.
+Nearly all of our texts can be reused freely! Clicking on the name of the text will take you to the table of contents.  There, you can find a list of each version of that text and its license.  Many licenses are completely free (public domain, CC0).  Some can be freely used for any purpose, but require attribution (CC-BY).  A few can be used only for noncommercial purposes (CC-BY-NC). If you scroll down to the bottom of the same page, you will see a tool to download the data for each version as Text, CSV, or JSON.
 
-###I reported a bug. When will it be fixed? 
+
+### I reported a bug. When will it be fixed? 
 Thank for you letting us know about the bug you encountered using Sefaria. We are doing our best to fix the issue so that you don’t experience this in the future. Please let us know if you continue to have a problem or encounter something new by emailing hello@sefaria.org. 
+
+
+### Has anyone actually made any interesting applications using Sefaria's data or API?
+Yes! Take a look at our list of projects powered by Sefaria. https://github.com/Sefaria/Sefaria-Project/wiki/Projects-Powered-by-Sefaria
+
 
 Still have questions? Post them to our forum for discussion or send us an email.
