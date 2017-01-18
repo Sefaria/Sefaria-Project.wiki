@@ -27,10 +27,7 @@ Our translations come from a few different sources.  We import public domain tra
 We agree — the more translations, the better! As part of our commitment to making Jewish texts accessible to everyone, we provide content in both Hebrew and translation (English, for now). We have imported public domain translations and allowed users to create crowd-sourced translations, but that’s not the only avenue we’ve been pursuing. We translate some works in house, and are also actively working with authors and publishers to release texts from copyright restrictions, making them free for use and reuse via Sefaria. To stay updated on the newest translations, follow us on our [blog](https://blog.sefaria.org)  and check our [news-feed](http://www.sefaria.org/updates).
 
 ### Where are the vowels? 
-Getting the vowels for every text we have is no small task if they need to be inserted manually. We’re currently researching methods for automated vocalization, which we hope can give us a head start. If there are particular texts for which you think vowels are especially important, let us know so we can prioritize them. 
-
-### Why are the commentaries difficult to navigate? 
-Our current interface was designed at a time when we were lucky to have 20 sources for each chapter of Tanakh. Now, most chapters have more than 1,000 sources! We’re aware that what worked in the beginning won’t work going forward. We’re in the midst of a large redesign project to address this and any related issues.
+We don't have vowels for everything, but we do have them for some works - e.g. Tanach, Mishnah, and Rashi’s commentary on Torah. Check the version to see if there is a vocalized edition available.
 
 ### How can I report a mistake in the text?
 Click here to learn what information is most helpful in reporting corrections: [[How to Report a Mistake]].
