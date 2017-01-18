@@ -2,13 +2,13 @@
 Maybe! Take a look at our [texts page](http://www.sefaria.org/texts) to see what we currently have, organized by category. You can also start typing the name of the text you're looking for into the search box. If we have the text, it will show up as a suggested title. We add new texts every week; keep an eye on [what's new] (http://www.sefaria.org/updates).
 
 ### Where do you get all the text?
-Many places. You can find out more by clicking on the "about text" button at the bottom of the screen to find out more about any text and where it came from. In general we have three methods of acquiring text:
+Many places. Click on the name of the text at the top of the screen to find out more about any text and where it came from. In general we have three methods of acquiring text:
 
-1. We scan public domain books and then use [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) software to obtain the actual text. Unfortunately OCR software is notoriously inaccurate, so we have a small team of people whose job it is to run the software, correct errors, and format the text properly for importing into our system. It is a time consuming process, but we hope that by digitizing many of these wonderful books now, and releasing them without usage restrictions, we will be bringing them into the modern age and no one will ever have to repeat this work again.
+1. We scan public domain books and then use [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) software to obtain the digitized text. Unfortunately OCR software is notoriously inaccurate, so we have a small team of people whose job it is to run the software, correct errors, and format the text properly for importing into our system. It is a time consuming process, but we hope that by digitizing many of these important books now, and releasing them without usage restrictions, we will be bringing them into the modern age and no one will ever have to repeat this work again.
 
-2. We also import already digitized texts from other online sources which allow to copying and reuse such as [wikisource](https://he.wikisource.org/wiki/%D7%A2%D7%9E%D7%95%D7%93_%D7%A8%D7%90%D7%A9%D7%99) and [OYW](http://mobile.tora.ws).
+2. We also import already digitized texts from other online sources which allow copying and reuse such as [Wikisource](https://he.wikisource.org/wiki/%D7%A2%D7%9E%D7%95%D7%93_%D7%A8%D7%90%D7%A9%D7%99) and [On Your Way](http://mobile.tora.ws).
 
-3. Many times people donate or sell their work to us. We work with publishers, authors, and translators to acquire the rights to published and unpublished works so we can add them to the Sefaria database.
+3. Many times people donate their work to the commons, or place it in the commons in exchange for a fee. We work with publishers, authors, and translators to facilitate the entry of works into the commons so that we can add them to the Sefaria database.
 
 ### What books have you OCRed and imported to date?
 The current list of what Sefaria has digitized is [here](http://www.sefaria.org/digitized-by-sefaria).
