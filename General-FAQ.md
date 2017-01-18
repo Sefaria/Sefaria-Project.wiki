@@ -50,7 +50,7 @@ Thank for you letting us know about the bug you encountered using Sefaria. We ar
 
 
 ### Has anyone actually made any interesting applications using Sefaria's data or API?
-Yes! Take a look at our list of projects powered by Sefaria. https://github.com/Sefaria/Sefaria-Project/wiki/Projects-Powered-by-Sefaria
+Yes! Take a look at our list of [[projects powered by Sefaria]]. 
 
 
 Still have questions? Post them to our forum for discussion or send us an email.
