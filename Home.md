@@ -10,6 +10,8 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Content FAQ]]
 * [[Copyright FAQ]]
 
+### Tutorials
+
 ### Educators
 * [[Sefaria for Educators]]
 
