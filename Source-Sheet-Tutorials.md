@@ -1,5 +1,5 @@
 #### Creating and building a source sheet
-[overview of a source sheet](#####overview of a source sheet)     
+[Overview of a source sheet](#####overview-of-a-source-sheet)     
 Starting a new source sheet   
 Saving a source sheet  
 Adding a source from the database    
@@ -48,7 +48,7 @@ Learning more about the author of a source sheet
 “Liking” a source sheet    
 
 
-#####overview of a source sheet
+#####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
 Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick introduction to source sheets.   
