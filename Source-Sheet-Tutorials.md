@@ -36,6 +36,34 @@ Printing directly from the site
 What are my editing options?    
 How do I edit a source?
 
+#### Public Source Sheets   
+
+Searching public source sheets by topic   
+Searching public source sheets by author    
+Copying a public source sheet     
+Tagging a source sheet    
+Making your source sheet public    
+Following a source sheet creator    
+Learning more about the author of a source sheet   
+“Liking” a source sheet    
+
+
+####Overview of a source sheet   
+Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
+   
+Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick introduction to source sheets.   
+
+Getting started:     
+Once you have created a free account on Sefaria, you are ready to make your first source sheet.  
+
+![](http://i.imgur.com/zZTOvns.png)   
+
+Use the tutorials to help you as you discover the Sefaria database and utilize the Source Sheet Builder.
+    
+
+
+
+
 
  
   
