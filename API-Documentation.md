@@ -11,6 +11,8 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 All API responses are in JSON. If there is an error that doesn't prevent a response, an error message is returned in the field error. All API methods support JSONP.
 
 ### GET /api/texts/:ref
+### GET /api/texts/:ref/lang/version
+
 Retrieves the text and other metadata for the text reference string ref (read more on text references below).
 ##Parameters
 You can request a particular version of a text by specifying a version title and language, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
