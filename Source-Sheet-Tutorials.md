@@ -48,7 +48,7 @@ Learning more about the author of a source sheet
 “Liking” a source sheet    
 
 
-#####Overview of a source sheet
+####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
 Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick introduction to source sheets.   
@@ -58,7 +58,19 @@ Once you have created a free account on Sefaria, you are ready to make your firs
 
 ![](http://i.imgur.com/zZTOvns.png)   
 
-Use the tutorials to help you as you discover the Sefaria database and utilize the Source Sheet Builder.
+Use the tutorials to help you as you discover the Sefaria database and utilize the Source Sheet Builder.     
+
+####Starting a new source sheet     
+To start a new source sheet:     
+      1. From the home page, click on “Start a Sheet”.   
+
+![](http://i.imgur.com/dUJ8Dyb.png)      
+      2. You may now begin creating your new source sheet.      
+
+![](http://i.imgur.com/H7F8UuB.png) 
+
+
+
     
 
 
