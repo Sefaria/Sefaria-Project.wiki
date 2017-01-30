@@ -67,7 +67,17 @@ To start a new source sheet:
 ![](http://i.imgur.com/dUJ8Dyb.png)      
       2. You may now begin creating your new source sheet.      
 
-![](http://i.imgur.com/H7F8UuB.png) 
+![](http://i.imgur.com/H7F8UuB.png)     
+
+####Saving a source sheet        
+Once you have created a source sheet, click the "save" button to save it.      
+
+![](http://i.imgur.com/aUfgbil.png)      
+
+After the initial save, the source sheet will save automatically.     
+
+####Adding a source from the database       
+
 
 
 
