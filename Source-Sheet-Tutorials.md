@@ -1,8 +1,8 @@
 #### Creating and building a source sheet
 [Overview of a source sheet](#overview-of-a-source-sheet)     
-Starting a new source sheet   
-Saving a source sheet  
-Adding a source from the database    
+[Starting a new source sheet](#starting-a-new-source-sheet)   
+[Saving a source sheet](#saving-a-source-sheet)  
+[Adding a source from the database](#adding-a-source-from-the-database)    
 Adding a source from within a source sheet  
 Adding an image, youtube video or MP3   
 Adding a connection from within a source sheet
