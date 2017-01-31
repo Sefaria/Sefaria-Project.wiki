@@ -4,7 +4,7 @@
 [Saving a source sheet](#saving-a-source-sheet)  
 [Adding a source from the database](#adding-a-source-from-the-database)    
 [Adding a source from within a source sheet](#adding-a-source-from-within-a-source-sheet)  
-Adding an image, youtube video or MP3   
+[Adding an image, youtube video or MP3](#adding-an-image,-youtube-video-or-MP3)   
 Adding a connection from within a source sheet
 Adding an outside text    
 Reordering sources    
@@ -99,7 +99,19 @@ Step-by-step instructions:
 4. Click on any “+” to add a new source.      
     ![](http://i.imgur.com/bcIPj0M.png)     
 5. You can also add a source by clicking on “Insert”.       
-    ![](http://i.imgur.com/FAjakX7.png)
+    ![](http://i.imgur.com/FAjakX7.png)      
+
+####Adding an image, youtube video or MP3       
+To add an image, media or MP3 to a source sheet:     
+
+1. Click on the media button.       
+    ![](http://i.imgur.com/oaVFamv.png)       
+2. To add a video, copy the URL from youtube into the box and press “add to sheet”.      
+3. To add an image, enter the URL of the image in the box or click “upload an image” to add an image from your computer.        
+    ![](http://i.imgur.com/sTU7iVa.png)     
+4. You can also add an MP3 file to your source sheet by entering the URL into the box.
+
+
 
 
 
