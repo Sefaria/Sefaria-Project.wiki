@@ -1,6 +1,5 @@
 #### Creating and building a source sheet
-[header](article)
-[overview of a source sheet](####Overview-of-a-source-sheet)     
+[Overview of a source sheet](####Overview-of-a-source-sheet)     
 Starting a new source sheet   
 Saving a source sheet  
 Adding a source from the database    
@@ -11,7 +10,7 @@ Adding an outside text
 Reordering sources    
 Removing sources   
 Deleting a source sheet   
-article
+
 #### Privacy settings on a source sheet   
 
 Definition of privacy settings    
