@@ -1,17 +1,18 @@
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
-* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin)
-* [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App including offline access to the full Sefaria Library and to all connections. The Creators of this app have adapted their work together with Sefaria to create [Sefaria's official Android App](https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en). 
+* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin)(https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en). 
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
 * [TorahSummary](http://www.torahsummary.com/)
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
 * [Quantified Cantillation](https://quantifiedcantillation.nl/)
 * [Liz Shayne's Visualizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
 * [Sefaria Networks](https://github.com/DanyaLagos/SefariaNetworksPython) - Project Studying Networks in Python using Sefaria.
-* [Russel Neiss' Mircography](https://github.com/rneiss/micrography) - convert an image and Judaic text source into a computer generated micrograph.
+* (Markov Torah)[https://sapir.me/markovtorah) - Generating Hebrew verses using Tanakh as training data.  
+* [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - convert an image and Judaic text source into a computer generated micrograph.
 * [MyJewishLearning](http://www.myjewishlearning.com) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Virtual Beit Midrash](http://etzion.org.il/) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Halachipedia](http://halachipedia.com/) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Jewish Interactive](http://jewishinteractive.net/)
 * [Sefaria .NET Framework](https://github.com/orenfromberg/sefariadotnet)
+* [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App including offline access to the full Sefaria Library and to all connections. The Creators of this app have adapted their work together with Sefaria to create [Sefaria's official Android App]
 * [OnYourWay (with Sefaria)](https://itunes.apple.com/us/app/onyourway-sefaria-wblktk-bdrk/id1031080793?mt=8) - [Currently down from the app store for improvements] iOS app from the creator of the popular OnYourWay including the full Sefaria library. He's also created apps using Sefaria translations specifically for [Tanach](https://itunes.apple.com/us/app/bible-to-go-tn-k-ldrk/id997079965?mt=8), [Mishnah](https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8), and [Daf Yomi](https://itunes.apple.com/us/app/daf-yomi-hdp-hywmy/id981030098?mt=8).
 * [Yolaroo Library of Jewish Texts, iOS app](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) ([code on GitHub](https://github.com/yolaroo/SefariaiOSv0.1))
