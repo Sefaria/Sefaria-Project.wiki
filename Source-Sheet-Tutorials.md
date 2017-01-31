@@ -62,12 +62,11 @@ Use the tutorials to help you as you discover the Sefaria database and utilize t
 
 ####Starting a new source sheet     
 To start a new source sheet:     
-      1. From the home page, click on “Start a Sheet”.   
 
-![](http://i.imgur.com/dUJ8Dyb.png)      
-      2. You may now begin creating your new source sheet.      
-
-![](http://i.imgur.com/H7F8UuB.png)     
+1. From the home page, click on “Start a Sheet”.   
+    ![](http://i.imgur.com/dUJ8Dyb.png)      
+2. You may now begin creating your new source sheet.      
+    ![](http://i.imgur.com/H7F8UuB.png)     
 
 ####Saving a source sheet        
 Once you have created a source sheet, click the "save" button to save it.      
@@ -84,7 +83,8 @@ After the initial save, the source sheet will save automatically.
 3. Click "Add to Source Sheet".
     ![](http://i.imgur.com/FoBUk63.png)
 4. Create a new source sheet or select an existing source sheet to copy to.
-    ![](http://i.imgur.com/sk2OBCF.png)
+    ![](http://i.imgur.com/sk2OBCF.png)      
+
 
 
 
