@@ -3,7 +3,7 @@
 [Starting a new source sheet](#starting-a-new-source-sheet)   
 [Saving a source sheet](#saving-a-source-sheet)  
 [Adding a source from the database](#adding-a-source-from-the-database)    
-Adding a source from within a source sheet  
+[Adding a source from within a source sheet](#adding-a-source-from-within-a-source-sheet)  
 Adding an image, youtube video or MP3   
 Adding a connection from within a source sheet
 Adding an outside text    
@@ -84,6 +84,25 @@ After the initial save, the source sheet will save automatically.
     ![](http://i.imgur.com/FoBUk63.png)
 4. Create a new source sheet or select an existing source sheet to copy to.
     ![](http://i.imgur.com/sk2OBCF.png)      
+
+####Adding a source from within a source sheet       
+Watch a [video](https://www.youtube.com/watch?v=mWOsy_Gvjos) explaining how to add sources to a source sheet.     
+
+Step-by-step instructions:      
+
+1. Select "Source".
+    ![](http://i.imgur.com/MvzfAeP.png)       
+2. Type your source (1) or browse sources (2).      
+    ![](http://i.imgur.com/zuA2KjX.png)       
+3. Select the source and it will appear in your source sheet.        
+    ![](http://i.imgur.com/f5ErFEU.png)     
+4. Click on any “+” to add a new source.      
+    ![](http://i.imgur.com/bcIPj0M.png)     
+5. You can also add a source by clicking on “Insert”.       
+    ![](http://i.imgur.com/FAjakX7.png)
+
+
+
 
 
 
