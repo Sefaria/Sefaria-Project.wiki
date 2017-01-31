@@ -80,9 +80,9 @@ After the initial save, the source sheet will save automatically.
   
 1. From the database, select the text that you would like to add.      
 2. Click "Tools" to open the tool panel.
-    ![](http://i.imgur.com/YyBfV3h.png)     
+    ![](http://i.imgur.com/YyBfV3h.png)
 3. Click "Add to Source Sheet".
-    ![](http://i.imgur.com/FoBUk63.png)        
+    ![](http://i.imgur.com/FoBUk63.png)
 4. Create a new source sheet or select an existing source sheet to copy to.
     ![](http://i.imgur.com/sk2OBCF.png)
 
