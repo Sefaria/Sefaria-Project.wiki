@@ -9,7 +9,7 @@
 [Adding an outside text](#adding-an-outside-text)    
 [Reordering sources](#reordering-sources)    
 [Removing sources](#removing-sources)   
-Deleting a source sheet   
+[Deleting a source sheet](#deleting-a-source-sheet)   
 
 #### Privacy settings on a source sheet   
 
@@ -136,7 +136,11 @@ There are 2 ways to rearrange the order of texts on a source sheet.
 
 ####Removing sources        
 Hover over the left side of the source. You will find a set of options. Click on the second icon, the circle with a line in it. This will remove the source from your source sheet.         
-    ![](http://i.imgur.com/tapzgjt.png)
+    ![](http://i.imgur.com/tapzgjt.png)          
+
+####Deleting a source sheet       
+To delete a source sheet, click on "File" and select "Delete Sheet".       
+    ![](http://i.imgur.com/HQeI71o.png)
 
 
 
