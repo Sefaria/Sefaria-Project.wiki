@@ -31,7 +31,7 @@ Adding בס״ד to the top of your source sheet
 [Exporting to Google Drive](#exporting-to-google-drive)    
 [Printing directly from the site](#printing-directly-from-the-site)
 
-#### Editing a source     
+#### Editing sources     
 
 [What are my editing options?](#what-are-my-editing-options)    
 [Editing a source](#editing-a-source)
