@@ -22,7 +22,7 @@
 [Changing the language of an individual source](#changing-the-language-of-an-individual-source)    
 [How to box and/or number your sources](#how-to-box-and-number-your-sources)   
 [Adding a source heading](#adding-a-source-heading)    
-Setting how the Divine Name appears on your source sheet   
+[Setting how the Divine Name appears on your source sheet](#setting how the Divine Name appears on your source sheet)   
 Adding בס״ד to the top of your source sheet   
 How to move into “visualize” mode
 
@@ -181,7 +181,11 @@ Once selected, your source sheet will look like this:
 1. Select a source. Notice the blue line on the left side when a source is selected.       
     ![](http://i.imgur.com/HPz4sxW.png)        
 2. Click on "Add Source Title" from the Format menu. Type your title in the text box that has been created above the source.       
-    ![](http://i.imgur.com/nZGatJ0.png)
+    ![](http://i.imgur.com/nZGatJ0.png)          
+
+####Setting how the Divine Name appears on your source sheet        
+From the "Format" menu, click on "Divine Names" and choose your preference.       
+    ![](http://i.imgur.com/GOAjjYH.png)
 
 
 
