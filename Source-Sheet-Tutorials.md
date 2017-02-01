@@ -8,7 +8,7 @@
 [Adding a connection from within a source sheet] (#adding-a-connection-from-within-a-source-sheet)        
 [Adding an outside text](#adding-an-outside-text)    
 [Reordering sources](#reordering-sources)    
-Removing sources   
+[Removing sources](#removing-sources)   
 Deleting a source sheet   
 
 #### Privacy settings on a source sheet   
@@ -132,7 +132,11 @@ There are 2 ways to rearrange the order of texts on a source sheet.
 
 1. Hover over the left side of the source. You will find a set of options. Click on the triangle pointing up, and your source will move up one spot. Click on the triangle pointing down and your source will move down one.       
     ![](http://i.imgur.com/0v5yY5D.png)            
-2. The second way to move a source is to simply click and drag on the source, moving it up and down as you wish.
+2. The second way to move a source is to simply click and drag on the source, moving it up and down as you wish.  
+
+####Removing sources        
+Hover over the left side of the source. You will find a set of options. Click on the second icon, the circle with a line in it. This will remove the source from your source sheet.         
+    ![](http://i.imgur.com/tapzgjt.png)
 
 
 
