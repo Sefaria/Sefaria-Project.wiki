@@ -24,7 +24,7 @@
 [Adding a source heading](#adding-a-source-heading)    
 [Setting how the Divine Name appears on your source sheet](#setting-how-the-divine-name-appears-on-your-source-sheet)   
 Adding בס״ד to the top of your source sheet   
-How to move into “visualize” mode
+[Moving into “visualize” mode](#moving-into-visualize-mode)
 
 #### Printing a source sheet    
 
@@ -185,7 +185,13 @@ Once selected, your source sheet will look like this:
 
 ####Setting how the Divine Name appears on your source sheet        
 From the "Format" menu, click on "Divine Names" and choose your preference.       
-    ![](http://i.imgur.com/GOAjjYH.png)
+    ![](http://i.imgur.com/GOAjjYH.png)         
+
+####Moving into “visualize” mode          
+Once a source sheet has been created, you can select "Visualize" from the "File" menu.       
+    ![](http://i.imgur.com/qQ7Ou1W.png)        
+A new page is created with its own URL. On the visualized page the sources are turned into post-it notes which you can re-size, change the color and move around the page.      
+    ![](http://i.imgur.com/5womp99.png)
 
 
 
