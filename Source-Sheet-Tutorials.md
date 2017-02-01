@@ -28,7 +28,7 @@ Adding בס״ד to the top of your source sheet
 
 #### Printing a source sheet    
 
-[Exporting to Google Drive](#exporting-to-Google-Drive)    
+[Exporting to Google Drive](#exporting-to-google-drive)    
 Printing directly from the site
 
 #### Editing a source     
