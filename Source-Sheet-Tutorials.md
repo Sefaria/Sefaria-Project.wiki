@@ -22,7 +22,7 @@
 [Changing the language of an individual source](#changing-the-language-of-an-individual-source)    
 [How to box and/or number your sources](#how-to-box-and-number-your-sources)   
 [Adding a source heading](#adding-a-source-heading)    
-[Setting how the Divine Name appears on your source sheet](#setting how the Divine Name appears on your source sheet)   
+[Setting how the Divine Name appears on your source sheet](#setting how the divine name appears on your source sheet)   
 Adding בס״ד to the top of your source sheet   
 How to move into “visualize” mode
 
