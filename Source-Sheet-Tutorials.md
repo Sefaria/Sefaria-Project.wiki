@@ -18,7 +18,7 @@
 
 #### Formatting a source sheet   
 
-Setting the language for the source sheet   
+[Setting the language for the source sheet](#setting-the-language-for-the-source-sheet)   
 Changing the language of an individual source    
 How to box and/or number your sources   
 Adding a source heading    
@@ -155,7 +155,14 @@ Explanation of privacy settings:
 After you have saved your source sheet once,      
     ![](http://i.imgur.com/Buzn1YR.png)          
 you can set the privacy settings by clicking “share” (1), choosing the setting, and clicking “save” (2).        
-    ![](http://i.imgur.com/2NU95BU.png)            
+    ![](http://i.imgur.com/2NU95BU.png)              
+
+####Setting the language for the source sheet        
+To set the language for the source sheet:         
+1. Click on "Format" and choose English, Hebrew or Bilingual.       
+    ![](http://i.imgur.com/eSrFhg2.png)         
+2. If you chose bilingual, you can now choose to have the two languages stacked or side-by-side by clicking on "Sheet Layout" under "Format".       
+    ![](http://i.imgur.com/KsOUvby.png)
 
 
 
