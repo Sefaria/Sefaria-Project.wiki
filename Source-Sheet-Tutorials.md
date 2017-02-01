@@ -34,7 +34,7 @@ Adding בס״ד to the top of your source sheet
 #### Editing a source     
 
 [What are my editing options?](#what-are-my-editing-options)    
-How do I edit a source?
+[Editing a source](#editing-a-source)
 
 #### Public Source Sheets   
 
@@ -207,7 +207,11 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 
 ####What are my editing options?        
 The source sheet builder provides users with many editing options. Note the tool bar below to see the editing options, including bold, italics, right/left/center justifying, text color, background color, numbering and font size.           
-    ![](http://i.imgur.com/vBaMbp9.png)
+    ![](http://i.imgur.com/vBaMbp9.png)           
+
+####Editing a source           
+To edit any source on a source sheet, click on the source itself. You will se a light blue rectangle around the source and you will notice the editing tool bar on the top. You are now ready to edit. When you are done, click out of the box and your work will be saved. You may edit both the Hebrew and English texts.       
+    ![](http://i.imgur.com/DlPzxOg.png)
 
 
 
