@@ -13,7 +13,7 @@
 
 #### Privacy settings on a source sheet   
 
-Definition of privacy settings    
+[Definition of privacy settings](#definition-of-privacy-settings)    
 Changing privacy settings    
 
 #### Formatting a source sheet   
@@ -140,7 +140,22 @@ Hover over the left side of the source. You will find a set of options. Click on
 
 ####Deleting a source sheet       
 To delete a source sheet, click on "File" and select "Delete Sheet".       
-    ![](http://i.imgur.com/HQeI71o.png)
+    ![](http://i.imgur.com/HQeI71o.png)         
+
+####Definition of privacy settings        
+Explanation of privacy settings:          
+**Private** - The source sheet is private to you. You may share the URL with anyone but the sheet will not be searchable.        
+**Listed for Sefaria Users** - The source sheet is publicly available to Sefaria users. Users can search by topic, read  and copy the source sheet. They can not edit or add to the source sheet.        
+**Anyone can Add** - The source sheet is publicly available to Sefaria users and they can add to the sheet. The name of the person who added to the source sheet will be written along with the addition.       
+**Any can Add - Unlisted** - The source sheet is not publicly available to Sefaria uses but the URL can be shared as the author wishes. Those with access to the source sheet can add to it.      
+**Anyone can Edit** -  The source sheet is publicly available to Sefaria users and they can edit the sheet. Edits are not attributed to the person who made the edit.      
+**Anyone can Edit - Unlisted** - The source sheet is not publicly available to Sefaria users but the URL can be shared as the author wishes. Those with access to the source sheet can edit it.
+
+
+
+
+
+
 
 
 
