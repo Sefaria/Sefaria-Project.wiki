@@ -33,7 +33,7 @@ Adding בס״ד to the top of your source sheet
 
 #### Editing a source     
 
-What are my editing options?    
+[What are my editing options?](#what-are-my-editing-options)    
 How do I edit a source?
 
 #### Public Source Sheets   
@@ -203,7 +203,11 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 1. Select "Print" from the "File" menu.          
     ![](http://i.imgur.com/hbGKzxy.png)         
 2. Choose your print options.       
-    ![](http://i.imgur.com/EAkTCZT.png)
+    ![](http://i.imgur.com/EAkTCZT.png)       
+
+####What are my editing options?        
+The source sheet builder provides users with many editing options. Note the tool bar below to see the editing options, including bold, italics, right/left/center justifying, text color, background color, numbering and font size.           
+    ![](http://i.imgur.com/vBaMbp9.png)
 
 
 
