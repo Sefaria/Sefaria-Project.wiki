@@ -7,7 +7,7 @@
 [Adding an image, youtube video or MP3](#adding-an-image-youtube-video-or-mp3)   
 [Adding a connection from within a source sheet] (#adding-a-connection-from-within-a-source-sheet)        
 [Adding an outside text](#adding-an-outside-text)    
-Reordering sources    
+[Reordering sources](#reordering-sources)    
 Removing sources   
 Deleting a source sheet   
 
@@ -125,7 +125,15 @@ To add an image, media or MP3 to a source sheet:
 1. Click on the “Text” button.       
 2. Choose Hebrew, English or bilingual and type or copy and paste a text.      
 3. Click “Add to Sheet”.       
-    ![](http://i.imgur.com/A5qN8Je.png)
+    ![](http://i.imgur.com/A5qN8Je.png)         
+
+####Reordering sources             
+There are 2 ways to rearrange the order of texts on a source sheet.          
+
+1. Hover over the left side of the source. You will find a set of options. Click on the triangle pointing up, and your source will move up one spot. Click on the triangle pointing down and your source will move down one.       
+    ![](http://i.imgur.com/0v5yY5D.png)            
+2. The second way to move a source is to simply click and drag on the source, moving it up and down as you wish.
+
 
 
   
