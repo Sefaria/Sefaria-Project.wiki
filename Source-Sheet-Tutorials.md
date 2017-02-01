@@ -14,7 +14,7 @@
 #### Privacy settings on a source sheet   
 
 [Definition of privacy settings](#definition-of-privacy-settings)    
-Changing privacy settings    
+[Changing privacy settings](#changing-privacy-settings)    
 
 #### Formatting a source sheet   
 
@@ -149,7 +149,14 @@ Explanation of privacy settings:
 **Anyone can Add** - The source sheet is publicly available to Sefaria users and they can add to the sheet. The name of the person who added to the source sheet will be written along with the addition.       
 **Any can Add - Unlisted** - The source sheet is not publicly available to Sefaria uses but the URL can be shared as the author wishes. Those with access to the source sheet can add to it.      
 **Anyone can Edit** -  The source sheet is publicly available to Sefaria users and they can edit the sheet. Edits are not attributed to the person who made the edit.      
-**Anyone can Edit - Unlisted** - The source sheet is not publicly available to Sefaria users but the URL can be shared as the author wishes. Those with access to the source sheet can edit it.
+**Anyone can Edit - Unlisted** - The source sheet is not publicly available to Sefaria users but the URL can be shared as the author wishes. Those with access to the source sheet can edit it.          
+
+####Changing privacy settings        
+After you have saved your source sheet once,      
+    ![](http://i.imgur.com/Buzn1YR.png)          
+you can set the privacy settings by clicking “share” (1), choosing the setting, and clicking “save” (2).        
+    ![](http://i.imgur.com/2NU95BU.png)            
+
 
 
 
