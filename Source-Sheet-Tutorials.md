@@ -136,11 +136,11 @@ There are 2 ways to rearrange the order of texts on a source sheet.
 
 ####Removing sources        
 Hover over the left side of the source. You will find a set of options. Click on the second icon, the circle with a line in it. This will remove the source from your source sheet.         
-    ![](http://i.imgur.com/tapzgjt.png)          
+![](http://i.imgur.com/tapzgjt.png)          
 
 ####Deleting a source sheet       
 To delete a source sheet, click on "File" and select "Delete Sheet".       
-    ![](http://i.imgur.com/HQeI71o.png)         
+![](http://i.imgur.com/HQeI71o.png)         
 
 ####Definition of privacy settings        
 Explanation of privacy settings:          
@@ -153,9 +153,9 @@ Explanation of privacy settings:
 
 ####Changing privacy settings        
 After you have saved your source sheet once,      
-    ![](http://i.imgur.com/Buzn1YR.png)          
+![](http://i.imgur.com/Buzn1YR.png)          
 you can set the privacy settings by clicking “share” (1), choosing the setting, and clicking “save” (2).        
-    ![](http://i.imgur.com/2NU95BU.png)              
+![](http://i.imgur.com/2NU95BU.png)              
 
 ####Setting the language for the source sheet        
 To set the language for the source sheet:         
@@ -172,9 +172,9 @@ To set the language for the source sheet:
 
 ####How to box and number your sources          
 From the "Format" menu, you can select "number sources" and/or "box sources".         
-    ![](http://i.imgur.com/obTZLhN.png)         
+![](http://i.imgur.com/obTZLhN.png)         
 Once selected, your source sheet will look like this:      
-    ![](http://i.imgur.com/rVqxGDq.png)         
+![](http://i.imgur.com/rVqxGDq.png)         
 
 ####Adding a source heading           
 
@@ -185,18 +185,18 @@ Once selected, your source sheet will look like this:
 
 ####Setting how the Divine Name appears on your source sheet        
 From the "Format" menu, click on "Divine Names" and choose your preference.       
-    ![](http://i.imgur.com/GOAjjYH.png)         
+![](http://i.imgur.com/GOAjjYH.png)         
 
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
-    ![](http://i.imgur.com/qQ7Ou1W.png)        
+![](http://i.imgur.com/qQ7Ou1W.png)        
 
 A new page is created with its own URL. On the visualized page the sources are turned into post-it notes which you can re-size, change the color and move around the page.      
-    ![](http://i.imgur.com/5womp99.png)          
+![](http://i.imgur.com/5womp99.png)          
 
 ####Exporting to Google Drive         
 Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
-    ![](http://i.imgur.com/kXh8FnU.png)        
+![](http://i.imgur.com/kXh8FnU.png)        
 
 ####Printing directly from the site         
 
@@ -207,11 +207,11 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 
 ####What are my editing options?        
 The source sheet builder provides users with many editing options. Note the tool bar below to see the editing options, including bold, italics, right/left/center justifying, text color, background color, numbering and font size.           
-    ![](http://i.imgur.com/vBaMbp9.png)           
+![](http://i.imgur.com/vBaMbp9.png)           
 
 ####Editing a source           
 To edit any source on a source sheet, click on the source itself. You will se a light blue rectangle around the source and you will notice the editing tool bar on the top. You are now ready to edit. When you are done, click out of the box and your work will be saved. You may edit both the Hebrew and English texts.       
-    ![](http://i.imgur.com/DlPzxOg.png)
+![](http://i.imgur.com/DlPzxOg.png)
 
 
 
