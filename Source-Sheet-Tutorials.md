@@ -19,7 +19,7 @@
 #### Formatting a source sheet   
 
 [Setting the language for the source sheet](#setting-the-language-for-the-source-sheet)   
-Changing the language of an individual source    
+[Changing the language of an individual source](#changing-the-language-of-an-individual-source)    
 How to box and/or number your sources   
 Adding a source heading    
 Setting how the Divine Name appears on your source sheet   
@@ -162,7 +162,13 @@ To set the language for the source sheet:
 1. Click on "Format" and choose English, Hebrew or Bilingual.       
     ![](http://i.imgur.com/eSrFhg2.png)         
 2. If you chose bilingual, you can now choose to have the two languages stacked or side-by-side by clicking on "Sheet Layout" under "Format".       
-    ![](http://i.imgur.com/KsOUvby.png)
+    ![](http://i.imgur.com/KsOUvby.png)            
+
+####Changing the language of an individual source          
+1. Select the source on which you would like to change the language, by clicking on it. Notice the blue bar on the left side indicating that it has been selected.       
+    ![](http://i.imgur.com/R3iYt0x.png)          
+2. From the "Format" menu, select "Source Language" and choose English, Hebrew or Bilingual. If you choose bilingual, you will also have the option to select the source layout - stacked or side-by-side.        
+    ![](http://i.imgur.com/ZGisWVF.png)
 
 
 
