@@ -28,7 +28,7 @@ Adding בס״ד to the top of your source sheet
 
 #### Printing a source sheet    
 
-Exporting to Google Drive    
+[Exporting to Google Drive](#exporting-to-Google-Drive)    
 Printing directly from the site
 
 #### Editing a source     
@@ -192,7 +192,11 @@ Once a source sheet has been created, you can select "Visualize" from the "File"
     ![](http://i.imgur.com/qQ7Ou1W.png)        
 
 A new page is created with its own URL. On the visualized page the sources are turned into post-it notes which you can re-size, change the color and move around the page.      
-    ![](http://i.imgur.com/5womp99.png)
+    ![](http://i.imgur.com/5womp99.png)          
+
+####Exporting to Google Drive         
+Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
+    ![](http://i.imgur.com/kXh8FnU.png)
 
 
 
