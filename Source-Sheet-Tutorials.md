@@ -38,7 +38,7 @@
 
 #### Public Source Sheets   
 
-Searching public source sheets by topic   
+[Searching public source sheets by topic](#searching-public-source-sheets-by-topic)   
 Searching public source sheets by author    
 Copying a public source sheet     
 Tagging a source sheet    
@@ -215,7 +215,15 @@ The source sheet builder provides users with many editing options. Note the tool
 
 ####Editing a source           
 To edit any source on a source sheet, click on the source itself. You will se a light blue rectangle around the source and you will notice the editing tool bar on the top. You are now ready to edit. When you are done, click out of the box and your work will be saved. You may edit both the Hebrew and English texts.       
-![](http://i.imgur.com/DlPzxOg.png)
+![](http://i.imgur.com/DlPzxOg.png)               
+
+####Searching public source sheets by topic              
+
+1. Click on "Explore Sheets" from the home page.            
+    ![](http://i.imgur.com/7Bcqc8d.png)               
+2. Type your search topic into the search bar or look for your topic in a tag. You can search tags by most used, alphabetical or trending.            
+    ![](http://i.imgur.com/rBdgMqh.png)
+
 
 
 
