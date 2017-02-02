@@ -187,7 +187,9 @@ Once selected, your source sheet will look like this:
 From the "Format" menu, click on "Divine Names" and choose your preference.       
 ![](http://i.imgur.com/GOAjjYH.png) 
 
-####Adding בסד to the top of your source sheet        
+####Adding בסד to the top of your source sheet           
+From the "Format" menu, click on "בס״ד" and it will appear on the source sheet.       
+![](http://i.imgur.com/tqUC8DM.png)  
 
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
