@@ -23,7 +23,7 @@
 [How to box and/or number your sources](#how-to-box-and-number-your-sources)   
 [Adding a source heading](#adding-a-source-heading)    
 [Setting how the Divine Name appears on your source sheet](#setting-how-the-divine-name-appears-on-your-source-sheet)   
-Adding בס״ד to the top of your source sheet   
+[Adding בס״ד to the top of your source sheet](#adding-בסד-to-the-top-of-your-source-sheet)   
 [Moving into “visualize” mode](#moving-into-visualize-mode)
 
 #### Printing a source sheet    
@@ -185,7 +185,9 @@ Once selected, your source sheet will look like this:
 
 ####Setting how the Divine Name appears on your source sheet        
 From the "Format" menu, click on "Divine Names" and choose your preference.       
-![](http://i.imgur.com/GOAjjYH.png)         
+![](http://i.imgur.com/GOAjjYH.png) 
+
+####Adding בסד to the top of your source sheet        
 
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
