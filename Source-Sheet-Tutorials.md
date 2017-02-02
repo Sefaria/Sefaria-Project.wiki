@@ -42,7 +42,7 @@
 [Searching public source sheets by author](#searching-public-source-sheets-by-author)        
 [Following a source sheet creator](#following-a-source-sheet-creator)   
 [Copying a public source sheet](#copying-a-public-source-sheet)     
-Tagging a source sheet    
+[Tagging a source sheet](#tagging-a-source-sheet)    
 Making your source sheet public    
 Learning more about the author of a source sheet   
 “Liking” a source sheet    
@@ -240,7 +240,11 @@ To search public source sheets by the name of an author, type the name into any 
 1. In the "File" menu, click "Copy Sheet".    
     ![](http://i.imgur.com/PB1p9cO.png)          
 2. Once the sheet is copied, it says that it is created by, you based on a sheet by the original author. The sheet is now yours and you can edit it to fit your needs.         
-    ![](http://i.imgur.com/DpnaCDA.png)      
+    ![](http://i.imgur.com/DpnaCDA.png)         
+
+####Tagging a source sheet          
+Add tags to a source sheet by clicking on "Edit Sheet Tags" in the "File" menu.        
+![](http://i.imgur.com/qoK1O8f.png)
 
 
 
