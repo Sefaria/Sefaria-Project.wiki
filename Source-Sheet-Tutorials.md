@@ -39,11 +39,11 @@
 #### Public Source Sheets   
 
 [Searching public source sheets by topic](#searching-public-source-sheets-by-topic)   
-[Searching public source sheets by author](#searching-public-source-sheets-by-author)    
+[Searching public source sheets by author](#searching-public-source-sheets-by-author)        
+[Following a source sheet creator](#following-a-source-sheet-creator)   
 Copying a public source sheet     
 Tagging a source sheet    
 Making your source sheet public    
-Following a source sheet creator    
 Learning more about the author of a source sheet   
 “Liking” a source sheet    
 
@@ -226,7 +226,14 @@ To edit any source on a source sheet, click on the source itself. You will se a 
 
 ####Searching public source sheets by author           
 To search public source sheets by the name of an author, type the name into any search bar. A list of all of the public source sheets created by the author will appear.        
-![](http://i.imgur.com/bHG4dOw.png)   
+![](http://i.imgur.com/bHG4dOw.png)            
+
+####Following a source sheet creator           
+
+1. Click on the name of a source sheet author.         
+    ![](http://i.imgur.com/B41MnW2.png)        
+2. Click "Follow".        
+    ![](http://i.imgur.com/r48r5g2.png)
 
 
 
