@@ -43,9 +43,8 @@
 [Following a source sheet creator](#following-a-source-sheet-creator)   
 [Copying a public source sheet](#copying-a-public-source-sheet)     
 [Tagging a source sheet](#tagging-a-source-sheet)    
-[Making your source sheet public](#making-your-source-sheet-public)    
-Learning more about the author of a source sheet   
-“Liking” a source sheet    
+[Making your source sheet public](#making-your-source-sheet-public)      
+[“Liking” a source sheet](#liking-a-source-sheet)    
 
 
 ####Overview of a source sheet
@@ -233,7 +232,8 @@ To search public source sheets by the name of an author, type the name into any 
 1. Click on the name of a source sheet author.         
     ![](http://i.imgur.com/B41MnW2.png)        
 2. Click "Follow".        
-    ![](http://i.imgur.com/r48r5g2.png)            
+    ![](http://i.imgur.com/r48r5g2.png)     
+3. You will be notified whenever the people you are following publish a new, public source sheet.         
 
 ####Copying a public source sheet           
 
@@ -248,7 +248,11 @@ Add tags to a source sheet by clicking on "Edit Sheet Tags" in the "File" menu.
 
 ####Making your source sheet public        
 To make your source sheet public, click on "Share" in the top right corner and select "Listed for Sefaria Users" and click "Save".         
-![](http://i.imgur.com/GEO1k0N.png)
+![](http://i.imgur.com/GEO1k0N.png)         
+
+####Liking a source sheet         
+"Like" a source sheet by clicking "Like" on any source sheet.           
+![](http://i.imgur.com/q7uabjl.png)
 
 
 
