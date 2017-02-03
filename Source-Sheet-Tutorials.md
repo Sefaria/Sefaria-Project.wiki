@@ -23,7 +23,8 @@
 [How to box and/or number your sources](#how-to-box-and-number-your-sources)   
 [Adding a source heading](#adding-a-source-heading)    
 [Setting how the Divine Name appears on your source sheet](#setting-how-the-divine-name-appears-on-your-source-sheet)   
-[Adding בס״ד to the top of your source sheet](#adding-בסד-to-the-top-of-your-source-sheet)   
+[Adding בס״ד to the top of your source sheet](#adding-בסד-to-the-top-of-your-source-sheet)     
+[Removing source nikkudot](#removing-source-nikkudot)       
 [Moving into “visualize” mode](#moving-into-visualize-mode)
 
 #### Printing a source sheet    
@@ -188,7 +189,15 @@ From the "Format" menu, click on "Divine Names" and choose your preference.
 
 ####Adding בסד to the top of your source sheet           
 From the "Format" menu, click on "בס״ד" and it will appear on the source sheet.       
-![](http://i.imgur.com/tqUC8DM.png)  
+![](http://i.imgur.com/tqUC8DM.png)       
+
+####Removing source nikkudot        
+Nikkudot can be removed from any source.        
+
+1. Select the source that you would like to remove the nikkudot from.       
+2. Click on "Remove Source Nikkudot" from the "Format" menu.     
+3. The nikkudot will be removed only from the source that you selected.        
+    ![](http://i.imgur.com/ztJ2wyN.png)
 
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
