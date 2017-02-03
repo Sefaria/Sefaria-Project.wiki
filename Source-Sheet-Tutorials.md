@@ -25,7 +25,8 @@
 [Setting how the Divine Name appears on your source sheet](#setting-how-the-divine-name-appears-on-your-source-sheet)   
 [Adding בס״ד to the top of your source sheet](#adding-בסד-to-the-top-of-your-source-sheet)     
 [Removing source nikkudot](#removing-source-nikkudot)            
-[Auto-segmenting source text](#auto-segmenting-source-text)          
+[Auto-segmenting source text](#auto-segmenting-source-text)         
+[Resetting source text](#resetting-source-text)            
 [Moving into “visualize” mode](#moving-into-visualize-mode)
 
 #### Printing a source sheet    
@@ -207,7 +208,16 @@ When a text is added to a source sheet, it loses its segmentation. Once the sour
 2. Click "Auto-Segment Source Text" from the "Format" menu.       
     ![](http://i.imgur.com/a33hCMo.png)       
 3. The source that you selected will now be segmented.        
-    ![](http://i.imgur.com/X5Znx2l.png)
+    ![](http://i.imgur.com/X5Znx2l.png)               
+
+####Resetting source text        
+There are many ways to edit texts, including removing the nikkudot, adding segmentation and editing words. If, after editing, you decide that you would like to return to the original text, you can reset the source text.    
+
+1. Select the source that you would like to reset.       
+2. Click "Reset Source Text" from the "Format" menu.      
+    ![](http://i.imgur.com/QuPnCYf.png)       
+3. Click on the option that suits your needs.      
+    ![](http://i.imgur.com/6UORIsP.png)
 
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
