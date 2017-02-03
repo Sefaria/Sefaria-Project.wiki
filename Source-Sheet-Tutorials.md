@@ -24,7 +24,8 @@
 [Adding a source heading](#adding-a-source-heading)    
 [Setting how the Divine Name appears on your source sheet](#setting-how-the-divine-name-appears-on-your-source-sheet)   
 [Adding בס״ד to the top of your source sheet](#adding-בסד-to-the-top-of-your-source-sheet)     
-[Removing source nikkudot](#removing-source-nikkudot)       
+[Removing source nikkudot](#removing-source-nikkudot)            
+[Auto-segmenting source text](#auto-segmenting-source-text)          
 [Moving into “visualize” mode](#moving-into-visualize-mode)
 
 #### Printing a source sheet    
@@ -197,7 +198,16 @@ Nikkudot can be removed from any source.
 1. Select the source that you would like to remove the nikkudot from.       
 2. Click on "Remove Source Nikkudot" from the "Format" menu.     
 3. The nikkudot will be removed only from the source that you selected.        
-    ![](http://i.imgur.com/ztJ2wyN.png)
+    ![](http://i.imgur.com/ztJ2wyN.png)       
+
+####Auto segmenting source text         
+When a text is added to a source sheet, it loses its segmentation. Once the source is on your sheet, you can choose to add the segmentation.        
+
+1. Select the source that you would like to auto-segment.       
+2. Click "Auto-Segment Source Text" from the "Format" menu.       
+    ![](http://i.imgur.com/a33hCMo.png)       
+3. The source that you selected will now be segmented.        
+    ![](http://i.imgur.com/X5Znx2l.png)
 
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
