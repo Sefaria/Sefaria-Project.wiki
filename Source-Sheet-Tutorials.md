@@ -62,6 +62,8 @@ Once you have created a free account on Sefaria, you are ready to make your firs
 
 Use the tutorials to help you as you discover the Sefaria database and utilize the Source Sheet Builder.     
 
+***
+
 ####Starting a new source sheet     
 To start a new source sheet:     
 
@@ -77,6 +79,8 @@ Once you have created a source sheet, click the "save" button to save it.
 
 After the initial save, the source sheet will save automatically.     
 
+***     
+
 ####Adding a source from the database    
   
 1. From the database, select the text that you would like to add.      
@@ -86,6 +90,8 @@ After the initial save, the source sheet will save automatically.
     ![](http://i.imgur.com/FoBUk63.png)
 4. Create a new source sheet or select an existing source sheet to copy to.
     ![](http://i.imgur.com/sk2OBCF.png)      
+
+***      
 
 ####Adding a source from within a source sheet       
 Watch a [video](https://www.youtube.com/watch?v=mWOsy_Gvjos) explaining how to add sources to a source sheet.     
@@ -103,6 +109,8 @@ Step-by-step instructions:
 5. You can also add a source by clicking on “Insert”.       
     ![](http://i.imgur.com/FAjakX7.png)      
 
+***   
+
 ####Adding an image, youtube video or MP3       
 To add an image, media or MP3 to a source sheet:     
 
@@ -113,6 +121,8 @@ To add an image, media or MP3 to a source sheet:
     ![](http://i.imgur.com/sTU7iVa.png)     
 4. You can also add an MP3 file to your source sheet by entering the URL into the box.     
 
+***    
+
 ####Adding a connection from within a source sheet       
 
 1. Click on the source and the connection option will appear.      
@@ -122,12 +132,16 @@ To add an image, media or MP3 to a source sheet:
 3. Select the connection that you want and click “Add to Sheet”.        
     ![](http://i.imgur.com/L6sequu.png)      
 
+***
+
 ####Adding an outside text         
 
 1. Click on the “Text” button.       
 2. Choose Hebrew, English or bilingual and type or copy and paste a text.      
 3. Click “Add to Sheet”.       
     ![](http://i.imgur.com/A5qN8Je.png)         
+
+***
 
 ####Reordering sources             
 There are 2 ways to rearrange the order of texts on a source sheet.          
@@ -136,13 +150,19 @@ There are 2 ways to rearrange the order of texts on a source sheet.
     ![](http://i.imgur.com/0v5yY5D.png)            
 2. The second way to move a source is to simply click and drag on the source, moving it up and down as you wish.  
 
+***
+
 ####Removing sources        
 Hover over the left side of the source. You will find a set of options. Click on the second icon, the circle with a line in it. This will remove the source from your source sheet.         
 ![](http://i.imgur.com/tapzgjt.png)          
 
+***
+
 ####Deleting a source sheet       
 To delete a source sheet, click on "File" and select "Delete Sheet".       
 ![](http://i.imgur.com/HQeI71o.png)         
+
+***    
 
 ####Definition of privacy settings        
 Explanation of privacy settings:          
@@ -153,11 +173,15 @@ Explanation of privacy settings:
 **Anyone can Edit** -  The source sheet is publicly available to Sefaria users and they can edit the sheet. Edits are not attributed to the person who made the edit.      
 **Anyone can Edit - Unlisted** - The source sheet is not publicly available to Sefaria users but the URL can be shared as the author wishes. Those with access to the source sheet can edit it.          
 
+***
+
 ####Changing privacy settings        
 After you have saved your source sheet once,      
 ![](http://i.imgur.com/Buzn1YR.png)          
 you can set the privacy settings by clicking “share” (1), choosing the setting, and clicking “save” (2).        
 ![](http://i.imgur.com/2NU95BU.png)              
+
+***
 
 ####Setting the language for the source sheet        
 To set the language for the source sheet:         
@@ -166,17 +190,23 @@ To set the language for the source sheet:
 2. If you chose bilingual, you can now choose to have the two languages stacked or side-by-side by clicking on "Sheet Layout" under "Format".       
     ![](http://i.imgur.com/KsOUvby.png)            
 
+***
+
 ####Changing the language of an individual source          
 1. Select the source on which you would like to change the language, by clicking on it. Notice the blue bar on the left side indicating that it has been selected.       
     ![](http://i.imgur.com/R3iYt0x.png)          
 2. From the "Format" menu, select "Source Language" and choose English, Hebrew or Bilingual. If you choose bilingual, you will also have the option to select the source layout - stacked or side-by-side.        
     ![](http://i.imgur.com/ZGisWVF.png)         
 
+***
+
 ####How to box and number your sources          
 From the "Format" menu, you can select "number sources" and/or "box sources".         
 ![](http://i.imgur.com/obTZLhN.png)         
 Once selected, your source sheet will look like this:      
 ![](http://i.imgur.com/rVqxGDq.png)         
+
+***
 
 ####Adding a source heading           
 
@@ -185,13 +215,19 @@ Once selected, your source sheet will look like this:
 2. Click on "Add Source Title" from the Format menu. Type your title in the text box that has been created above the source.       
     ![](http://i.imgur.com/nZGatJ0.png)          
 
+***
+
 ####Setting how the Divine Name appears on your source sheet        
 From the "Format" menu, click on "Divine Names" and choose your preference.       
 ![](http://i.imgur.com/GOAjjYH.png) 
 
+***
+
 ####Adding בסד to the top of your source sheet           
 From the "Format" menu, click on "בס״ד" and it will appear on the source sheet.       
 ![](http://i.imgur.com/tqUC8DM.png)       
+
+***
 
 ####Removing source nikkudot        
 Nikkudot can be removed from any source.        
@@ -200,6 +236,8 @@ Nikkudot can be removed from any source.
 2. Click on "Remove Source Nikkudot" from the "Format" menu.     
 3. The nikkudot will be removed only from the source that you selected.        
     ![](http://i.imgur.com/ztJ2wyN.png)       
+
+***
 
 ####Auto segmenting source text         
 When a text is added to a source sheet, it loses its segmentation. Once the source is on your sheet, you can choose to add the segmentation.        
@@ -210,6 +248,8 @@ When a text is added to a source sheet, it loses its segmentation. Once the sour
 3. The source that you selected will now be segmented.        
     ![](http://i.imgur.com/X5Znx2l.png)               
 
+***
+
 ####Resetting source text        
 There are many ways to edit texts, including removing the nikkudot, adding segmentation and editing words. If, after editing, you decide that you would like to return to the original text, you can reset the source text.    
 
@@ -219,6 +259,8 @@ There are many ways to edit texts, including removing the nikkudot, adding segme
 3. Click on the option that suits your needs.      
     ![](http://i.imgur.com/6UORIsP.png)
 
+***
+
 ####Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
 ![](http://i.imgur.com/qQ7Ou1W.png)        
@@ -226,9 +268,13 @@ Once a source sheet has been created, you can select "Visualize" from the "File"
 A new page is created with its own URL. On the visualized page the sources are turned into post-it notes which you can re-size, change the color and move around the page.      
 ![](http://i.imgur.com/5womp99.png)          
 
+***
+
 ####Exporting to Google Drive         
 Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
 ![](http://i.imgur.com/kXh8FnU.png)        
+
+***
 
 ####Printing directly from the site         
 
@@ -237,13 +283,19 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 2. Choose your print options.       
     ![](http://i.imgur.com/EAkTCZT.png)       
 
+***
+
 ####What are my editing options?        
 The source sheet builder provides users with many editing options. Note the tool bar below to see the editing options, including bold, italics, right/left/center justifying, text color, background color, numbering and font size.           
 ![](http://i.imgur.com/vBaMbp9.png)           
 
+***
+
 ####Editing a source           
 To edit any source on a source sheet, click on the source itself. You will se a light blue rectangle around the source and you will notice the editing tool bar on the top. You are now ready to edit. When you are done, click out of the box and your work will be saved. You may edit both the Hebrew and English texts.       
 ![](http://i.imgur.com/DlPzxOg.png)               
+
+***
 
 ####Searching public source sheets by topic              
 
@@ -252,9 +304,13 @@ To edit any source on a source sheet, click on the source itself. You will se a 
 2. Type your search topic into the search bar or look for your topic in a tag. You can search tags by most used, alphabetical or trending.            
     ![](http://i.imgur.com/rBdgMqh.png)           
 
+***
+
 ####Searching public source sheets by author           
 To search public source sheets by the name of an author, type the name into any search bar. A list of all of the public source sheets created by the author will appear.        
 ![](http://i.imgur.com/bHG4dOw.png)            
+
+***
 
 ####Following a source sheet creator           
 
@@ -264,6 +320,8 @@ To search public source sheets by the name of an author, type the name into any 
     ![](http://i.imgur.com/r48r5g2.png)     
 3. You will be notified whenever the people you are following publish a new, public source sheet.         
 
+***
+
 ####Copying a public source sheet           
 
 1. In the "File" menu, click "Copy Sheet".    
@@ -271,13 +329,19 @@ To search public source sheets by the name of an author, type the name into any 
 2. Once the sheet is copied, it says that it is created by, you based on a sheet by the original author. The sheet is now yours and you can edit it to fit your needs.         
     ![](http://i.imgur.com/DpnaCDA.png)         
 
+***
+
 ####Tagging a source sheet          
 Add tags to a source sheet by clicking on "Edit Sheet Tags" in the "File" menu.        
 ![](http://i.imgur.com/qoK1O8f.png)           
 
+***
+
 ####Making your source sheet public        
 To make your source sheet public, click on "Share" in the top right corner and select "Listed for Sefaria Users" and click "Save".         
 ![](http://i.imgur.com/GEO1k0N.png)         
+
+***
 
 ####Liking a source sheet         
 "Like" a source sheet by clicking "Like" on any source sheet.           
