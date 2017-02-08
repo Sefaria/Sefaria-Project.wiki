@@ -1,3 +1,18 @@
+####Database       
+[Overview of the database](#overview-of-the-database)        
+Searching for a text      
+Finding connections 
+Using the dictionary      
+Table of Contents      
+Using various versions        
+Finding information about the translation        
+Adding notes               
+Adding translations             
+Comparing texts           
+Adding connections            
+Library calendar              
+       
+
 #### Creating and building a source sheet
 [Overview of a source sheet](#overview-of-a-source-sheet)     
 [Starting a new source sheet](#starting-a-new-source-sheet)   
@@ -49,6 +64,12 @@
 [Making your source sheet public](#making-your-source-sheet-public)      
 [“Liking” a source sheet](#liking-a-source-sheet)    
 
+####Overview of the data base           
+Sefaria's database provides the user with a wide range of digitized Jewish texts. In fact, our library is continually growing! Digitized texts allow for learning opportunities that have never been possible before.
+
+Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database.      
+
+***
 
 ####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
