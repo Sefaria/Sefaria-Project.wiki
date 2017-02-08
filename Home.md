@@ -6,7 +6,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 
 ### Frequently Asked Questions
 * [[General FAQ]]
-* [[Source Sheet Tutorials]]
+* [[Database and Source Sheet Tutorials]]
 * [[Content FAQ]]
 * [[Copyright FAQ]]
 
