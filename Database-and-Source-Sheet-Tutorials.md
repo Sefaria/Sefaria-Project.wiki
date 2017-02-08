@@ -64,7 +64,7 @@ Library calendar
 [Making your source sheet public](#making-your-source-sheet-public)      
 [“Liking” a source sheet](#liking-a-source-sheet)    
 
-####Overview of the data base           
+####Overview of the database           
 Sefaria's database provides the user with a wide range of digitized Jewish texts. In fact, our library is continually growing! Digitized texts allow for learning opportunities that have never been possible before.
 
 Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database.      
