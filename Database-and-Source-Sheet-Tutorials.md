@@ -68,6 +68,7 @@ Library calendar
 Sefaria's database provides the user with a wide range of digitized Jewish texts. In fact, our library is continually growing! Digitized texts allow for learning opportunities that have never been possible before.
 
 Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database.      
+For an introduction to navigating the database, watch the [video](https://www.youtube.com/watch?v=eOHubXZ-j54).    
 
 ***
 
