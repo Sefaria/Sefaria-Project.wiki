@@ -39,7 +39,10 @@ The Android app is available on [GooglePlay](https://play.google.com/store/apps/
 
 
 ### I love the apps. How can I change the font size on the display?
-While reading a book, you can either use two fingers to zoom in or you can tap the Aא icon in the upper right hand corner which opens the text settings. At the bottom are the font size control buttons.
+While reading a book, you can either use two fingers to zoom in or you can tap the Aא icon in the upper right hand corner which opens the text settings. At the bottom are the font size control buttons.           
+
+###Can I get Sefaria offline on my computer?         
+Although not officially supported, we recommend you use an Android emulator such as http://www.bluestacks.com . This will allow you to use your computer as an Android tablet and then you can download the offline library.  (And you can create a new Gmail account if you would like to keep it separate from your other devices). 
 
 ### Can I print your texts or reuse them on my website?
 Nearly all of our texts can be reused freely! Clicking on the name of the text will take you to the table of contents.  There, you can find a list of each version of that text and its license.  Many licenses are completely free (public domain, CC0).  Some can be freely used for any purpose, but require attribution (CC-BY).  A few can be used only for noncommercial purposes (CC-BY-NC). If you scroll down to the bottom of the same page, you will see a tool to download the data for each version as Text, CSV, or JSON.
