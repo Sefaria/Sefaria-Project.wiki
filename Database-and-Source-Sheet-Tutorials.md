@@ -6,7 +6,7 @@
 [Table of Contents](#table-of-contents)      
 [Using various versions](#using-various-versions)        
 [Finding information about the translation](#finding-information-about-the-translation)        
-Adding notes               
+[Adding notes](#adding-notes)               
 Adding translations             
 Comparing texts           
 Adding connections            
@@ -123,6 +123,21 @@ The Table of Contents (TOC) contains information about the translation. Click on
 
 ***
 
+####Adding notes          
+Users can add notes to the database. Users can opt to make their notes public to the Sefaria community or to keep them private. 
+To add notes:        
+1. Click on the verse or text to open the connections/tools panel.       
+2. Click on "Tools".      
+3. Click on "Add Note".      
+    ![](http://i.imgur.com/AAgGEy9.png)      
+4. Write your note. (1)      
+5. Choose "Public" or "Private". (2)      
+6. Click "Add Note". (3)     
+    ![](http://i.imgur.com/N3kFHLe.png)       
+To read your notes, click "My Notes" from "Tools". (See image above)       
+
+***
+  
 ####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
