@@ -3,7 +3,7 @@
 [Searching for a text](#searching-for-a-text)      
 [Finding connections](#finding-connections)        
 [Using the dictionary](#using-the-dictionary)      
-Table of Contents      
+[Table of Contents](#table-of-contents)      
 Using various versions        
 Finding information about the translation        
 Adding notes               
@@ -101,6 +101,15 @@ The database contains a dictionary for Tanakh. To use the dictionary, double cli
 
 ***
  
+####Table of Contents      
+The Table of Contents (TOC) contains a wealth of information.     
+To open the TOC for any text, click on the name of the text.       
+![](http://i.imgur.com/VyVqRlL.png)       
+Navigation of the text is easy from the TOC. Simply click on the chapter number.      
+![](http://i.imgur.com/PZPiYag.png)       
+
+***
+
 ####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
