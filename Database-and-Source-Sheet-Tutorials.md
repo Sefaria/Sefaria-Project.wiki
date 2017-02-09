@@ -56,6 +56,7 @@ Library calendar
 
 #### Public Source Sheets   
 
+[Overview of public source sheets](#overview-of-public-source-sheets)        
 [Searching public source sheets by topic](#searching-public-source-sheets-by-topic)   
 [Searching public source sheets by author](#searching-public-source-sheets-by-author)        
 [Following a source sheet creator](#following-a-source-sheet-creator)   
@@ -316,6 +317,11 @@ The source sheet builder provides users with many editing options. Note the tool
 ####Editing a source           
 To edit any source on a source sheet, click on the source itself. You will se a light blue rectangle around the source and you will notice the editing tool bar on the top. You are now ready to edit. When you are done, click out of the box and your work will be saved. You may edit both the Hebrew and English texts.       
 ![](http://i.imgur.com/DlPzxOg.png)               
+
+***
+
+####Overview of public source sheets         
+Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an overview of public source sheets.      
 
 ***
 
