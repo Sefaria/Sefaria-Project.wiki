@@ -11,7 +11,7 @@
 [Comparing texts](#comparing-texts)           
 [Adding connections](#adding-connections)            
 [Library calendar](#library-calendar)         
-Changing the language           
+[Changing the language](#changing-the-language)           
        
 
 #### Creating and building a source sheet
@@ -202,6 +202,13 @@ For easy access to daily and weekly texts, the library posts the weekly Torah po
 
 ***
 
+####Changing the language     
+To change the language on any page on the site, toggle between "A" or ״א״ .       
+
+![](http://i.imgur.com/pbDQ7gb.png)       
+
+***
+ 
 ####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
