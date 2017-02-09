@@ -7,7 +7,7 @@
 [Using various versions](#using-various-versions)        
 [Finding information about the translation](#finding-information-about-the-translation)        
 [Adding notes](#adding-notes)               
-Adding translations             
+[Adding translations](#adding-translations)             
 Comparing texts           
 Adding connections            
 Library calendar         
@@ -138,6 +138,19 @@ To read your notes, click "My Notes" from "Tools". (See image above)
 
 ***
   
+####Adding translations      
+The Sefaria Community translation is a crowd-source version that is contributed to and edited by the community. Any registered sefaria user can modify this version via Sefaria's desktop mode.      
+To add a translation:    
+
+1. Click on the text you would like to translate.      
+2. Click on "Tools".      
+3. Click on "Add Translation".         
+    ![](http://i.imgur.com/pvykgxr.png)         
+4. Type your translation and click "Save".       
+    ![](http://i.imgur.com/LgPx5x4.png)        
+
+***
+
 ####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
