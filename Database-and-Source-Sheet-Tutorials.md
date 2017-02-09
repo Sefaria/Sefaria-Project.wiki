@@ -9,7 +9,7 @@
 [Adding notes](#adding-notes)               
 [Adding translations](#adding-translations)             
 [Comparing texts](#comparing-texts)           
-Adding connections            
+[Adding connections](#adding-connections)            
 Library calendar         
 Changing the language           
        
@@ -169,6 +169,29 @@ To compare texts:
     ![](http://i.imgur.com/MP6T3BJ.png)    
    
 Another text can be added by following the same steps with the second selected text.       
+
+***
+
+####Adding connections           
+Users may manually add connections that don't already exist on the database. 
+To add a connection follow these steps:         
+
+1. Select the text, click on it and open the "Tools" panel and click "Add Connection".         
+    ![](http://i.imgur.com/cj3dAO1.png)          
+
+2. You will be prompted to click on "old Sefaria" in order to be redirected to s1.       
+    ![](http://i.imgur.com/sgiuDIe.png)       
+
+3. Click on your text until you see  "+". Click on "+".          
+    ![](http://i.imgur.com/Rhx7bMF.png)          
+
+4. Click "Add Source".       
+    ![](http://i.imgur.com/GOwx2fW.png)      
+
+5. Follow the prompts to add the source that you would like connected to the text.       
+    ![](http://i.imgur.com/QJUbGdn.png)        
+
+When you have finished adding the connection, return to s2 by clicking on www.sefaria.org/s2.        
 
 ***
 
