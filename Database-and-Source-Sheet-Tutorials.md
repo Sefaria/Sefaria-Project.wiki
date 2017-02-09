@@ -1,7 +1,7 @@
 ####Database       
 [Overview of the database](#overview-of-the-database)        
 Searching for a text      
-Finding connections 
+Finding connections        
 Using the dictionary      
 Table of Contents      
 Using various versions        
