@@ -4,7 +4,7 @@
 [Finding connections](#finding-connections)        
 [Using the dictionary](#using-the-dictionary)      
 [Table of Contents](#table-of-contents)      
-Using various versions        
+[Using various versions](#using-various-versions)        
 Finding information about the translation        
 Adding notes               
 Adding translations             
@@ -107,6 +107,13 @@ To open the TOC for any text, click on the name of the text.
 ![](http://i.imgur.com/VyVqRlL.png)       
 Navigation of the text is easy from the TOC. Simply click on the chapter number.      
 ![](http://i.imgur.com/PZPiYag.png)       
+
+***
+
+####Using various versions        
+For many texts, Sefaria hosts various versions. Information about the versions is located on the Table of Contents (TOC). Users may also select their desired version from the TOC.        
+Click on "versions" from the TOC and a list of all of the versions will appear. Click on the version that you would like to use. Clicking on "version history" will provide you with additional information about the text.      
+![](http://i.imgur.com/9vz0XbT.png)       
 
 ***
 
