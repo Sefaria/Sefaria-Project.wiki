@@ -1,6 +1,6 @@
 ####Database       
 [Overview of the database](#overview-of-the-database)        
-Searching for a text      
+[Searching for a text](#searching-for-a-text)      
 Finding connections        
 Using the dictionary      
 Table of Contents      
@@ -10,7 +10,8 @@ Adding notes
 Adding translations             
 Comparing texts           
 Adding connections            
-Library calendar              
+Library calendar         
+Changing the language           
        
 
 #### Creating and building a source sheet
@@ -70,6 +71,17 @@ Sefaria's database provides the user with a wide range of digitized Jewish texts
 
 Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database.      
 For an introduction to navigating the database, watch the [video](https://www.youtube.com/watch?v=eOHubXZ-j54).    
+
+***
+
+####Searching for a text        
+There are two ways to search for a text on the database.        
+
+1. Type the name of the text in any search bar on the site.      
+    ![](http://i.imgur.com/PvEzEjP.png)       
+2. Click on the three lines to arrive at the library, choose the category, find your book and click on it.       
+    ![](http://i.imgur.com/bStEeGf.png)       
+    ![](http://i.imgur.com/tn5LDIM.png)           
 
 ***
 
