@@ -2,7 +2,7 @@
 [Overview of the database](#overview-of-the-database)        
 [Searching for a text](#searching-for-a-text)      
 [Finding connections](#finding-connections)        
-Using the dictionary      
+[Using the dictionary](#using-the-dictionary)      
 Table of Contents      
 Using various versions        
 Finding information about the translation        
@@ -95,6 +95,12 @@ To find connections on the Sefaria database, you simply click and read. With eac
 
 ***
 
+####Using the dictionary        
+The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the connections panel.      
+![](http://i.imgur.com/LecJ4hq.png)        
+
+***
+ 
 ####Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
