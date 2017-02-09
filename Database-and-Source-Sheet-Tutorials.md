@@ -1,7 +1,7 @@
 ####Database       
 [Overview of the database](#overview-of-the-database)        
 [Searching for a text](#searching-for-a-text)      
-Finding connections        
+[Finding connections](#finding-connections)        
 Using the dictionary      
 Table of Contents      
 Using various versions        
@@ -82,6 +82,16 @@ There are two ways to search for a text on the database.
 2. Click on the three lines to arrive at the library, choose the category, find your book and click on it.       
     ![](http://i.imgur.com/bStEeGf.png)       
     ![](http://i.imgur.com/tn5LDIM.png)           
+
+***
+
+####Finding connections       
+To find connections on the Sefaria database, you simply click and read. With each click, a side panel will open with a list of connections from within the database.         
+
+1. Click on the text and the connection panel will open.       
+    ![](http://i.imgur.com/aonJGpj.png)        
+2. Click on the connection that you are interested in. You may continue clicking on texts which will open new connection panels with a new list of connections.       
+    ![](http://i.imgur.com/2Kp0ABh.png)            
 
 ***
 
