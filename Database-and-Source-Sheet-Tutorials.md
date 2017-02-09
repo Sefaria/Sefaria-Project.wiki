@@ -157,7 +157,8 @@ To add an image, media or MP3 to a source sheet:
 
 ***
 
-####Adding an outside text         
+####Adding an outside text            
+Click on the [video](https://www.youtube.com/watch?v=fKNrBTNyQYA) to learn how to add an outside text. 
 
 1. Click on the “Text” button.       
 2. Choose Hebrew, English or bilingual and type or copy and paste a text.      
