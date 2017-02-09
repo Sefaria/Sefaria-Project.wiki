@@ -10,7 +10,7 @@
 [Adding translations](#adding-translations)             
 [Comparing texts](#comparing-texts)           
 [Adding connections](#adding-connections)            
-Library calendar         
+[Library calendar](#library-calendar)         
 Changing the language           
        
 
@@ -192,6 +192,13 @@ To add a connection follow these steps:
     ![](http://i.imgur.com/QJUbGdn.png)        
 
 When you have finished adding the connection, return to s2 by clicking on www.sefaria.org/s2.        
+
+***
+
+####Library calendar         
+For easy access to daily and weekly texts, the library posts the weekly Torah portion, Haftara and daily Daf Yomi. Simply click on the appropriate link.         
+
+![](http://i.imgur.com/ahnFz5v.png)       
 
 ***
 
