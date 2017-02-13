@@ -1,5 +1,6 @@
 ####Database       
-[Overview of the database](#overview-of-the-database)        
+[Overview of the database](#overview-of-the-database)          
+[Creating a free Sefaria account](#creating-a-free-sefaria-account)                
 [Searching for a text](#searching-for-a-text)      
 [Finding connections](#finding-connections)        
 [Using the dictionary](#using-the-dictionary)      
@@ -71,6 +72,17 @@ Sefaria's database provides the user with a wide range of digitized Jewish texts
 
 Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database.      
 For an introduction to navigating the database, watch the [video](https://www.youtube.com/watch?v=eOHubXZ-j54).    
+
+***
+
+####Creating a free Sefaria account          
+It is very quick and easy to sign up for a free Sefaria account.                
+
+1. Click "Sign Up" on the homepage.         
+    ![](http://i.imgur.com/wTYXTu4.png)          
+2. Enter an e-mail address and create a password.           
+    ![](http://i.imgur.com/cX9dZqc.png)         
+Welcome to Sefaria!          
 
 ***
 
