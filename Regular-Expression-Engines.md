@@ -32,5 +32,5 @@ Compile and install pyre2 from the repository (https://github.com/axiak/pyre2). 
 ```
 git clone git://github.com/axiak/pyre2.git
 cd pyre2
-sudo python setup.py install
+sudo python setup.py install  # If using a virtualenv, don't use sudo
 ```
