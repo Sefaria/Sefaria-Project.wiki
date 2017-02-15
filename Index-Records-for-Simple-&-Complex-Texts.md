@@ -1,7 +1,7 @@
 # Overview 
-For the first couple years, all texts in Sefaria had a Book-Chapter-Verse kind of structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a refactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.  This allows us to support a broad range of text structures.
+For the first couple years, all texts in Sefaria had a Book-Chapter-Verse structure, and were stored as Jagged Arrays - arrays of arrays.  In the beginning of 2015, we completed a refactor of our text structures, allowing us to support more complex text formats, including texts with introductions, multiple sections with differing structures, overlapping reference schemas that differ from the storage format, named sections, and sections that are referred to both by name and by number.
 
-It makes index records quite a bit more complicated. 
+This allows new structure allows us to support a broad range of text structures, but it makes index records quite a bit more complicated. 
 
 #API for complex Index records
 The API endpoint for GETing and POSTing index records in the new format is `/api/v2/raw/index/:title`. 
@@ -23,11 +23,10 @@ See [[API Documentation]] for details.
 * `enDesc` (string) - English language description of the text  
 * `heDesc` (string) - Hebrew language description of the text
 * `pubDate` (int) - Publication date (Gregorian)
-The compilation date has an optional error margin, to make it a range.  For example, a compDate of 300, with an errorMargin of 50 is understood to mean 250-350. 
-* `compDate` (int) - Composition/Compilation date (Gregorian)
+* `compDate` (int) - Composition/Compilation date (Gregorian). Note that the compilation date has an optional error margin, to make it a range.  For example, a compDate of 300, with an errorMargin of 50 is understood to mean 250-350.
 * `errorMargin` (int) - Margin of error, +/- this many years, for the compilation date.  
 * `compPlace` (string) - Place of composition - key to the `Place` collection
-* `pubPlace` (string) - Place of publication - Key to the `Place` collection
+* `pubPlace` (string) - Place of publication - key to the `Place` collection
 * `era` (string) - Key to the `TimePeriod` collection - usually one of `Gaonim`, `Rishonim`, `Achronim`, or `Contemporary`
 
 # Index Schemas
@@ -35,12 +34,12 @@ Index schemas define the structure of texts within the database.  These schemas 
 In the Python code, these are nodes are instances of the class `sefaria.model.schema.SchemaNode` and its children.  The trees are stored in the database and transmitted through the API in a serialized form. 
 
 ## Serialized form
-The simplest Index records in the system have schema trees with just one node - a content node.  Specifically, they have a JaggedArrayNode, which is a type of content node.  
+The simplest Index records in the system have schema trees with just one node - a content node.  Specifically, they have a `JaggedArrayNode`, which is a type of content node.  
 
 ### Simple Schemas (Single Node Trees)
-Content nodes describe a repeating structure that the text is stored in, from that level of the tree on.  Currently, all content nodes are JaggedArrayNodes - they describe a jagged array (array of arrays) structure.  
+Content nodes describe a repeating structure that the text is stored in, from that level of the tree on.  Currently, all content nodes are `JaggedArrayNodes` - they describe a jagged array (array of arrays) structure.  
 
-An example of a simple schema is the book of Genesis.  The text for Genesis is stored in a depth 2 jagged array - An array with 50 elements, each representing a chapter, and each element being an array containing strings, which are verses. 
+An example of a simple schema is the book of Genesis.  The text for Genesis is stored in a depth 2 jagged array - an array of elements of elements. Each outer element represents a chapter, and each element within that element is an array of strings, which are verses. 
 
 The content for this book looks like this:
 ```
@@ -99,12 +98,12 @@ The Index schema describing the book looks like this.  (We'll discuss the conten
 Properties of the schema:
 * `key`: a text field.  For a single node schema like this, the value of "key" is the same as the value of the "title" field on the Index record.  
 * `nodeType`: This corresponds to a related class in the Python code. The value above, `JaggedArrayNode`, is currently the only one that is always used for single-node classes. 
-* `titles`: is an array of dictionaries specifying titles for this node. (For the full description of how titles work, see [Titles](#titles) below) Each title dictionary has two required keys:
+* `titles`: is an array of dictionaries specifying titles for this node (for full description of how titles work, see [Titles](#titles) below). Each title dictionary has two required keys:
     * `text`: the title string
     * `lang`: either "en" or "he"
-    * and optionally, `primary`: this field needs to be present and true for exactly one Hebrew and one English title.
+    * and optionally, `primary`: this field needs to be present and True for exactly one Hebrew and one English title.
  
-JaggedArray nodes have these attributes as well:
+`JaggedArrayNodes` have these attributes as well:
 * `depth`: Integer: the depth of the Jagged Array
 * `addressTypes`: Array with `depth` number of values, each one indicating how that level of the jagged array is addressed.  Most commonly, these values are `Integer`, but could also be `Talmud`, or some less common values defined in `safaria.model.schema`
 * `sectionNames`: Array with `depth` number of values, each one a string name for that level of the jagged array, e.g. `["Chapter","Verse"]`
@@ -113,13 +112,13 @@ JaggedArray nodes have these attributes as well:
 
 ### Complex Schemas (Multi-Node Trees)
 
-Texts which are more complex than a simple Jagged Array need a complex Index schema.  Complex schemas are always structured as trees made up of many nodes.  Each node has a key and titles, and either has other nodes as children, or else describes Jagged Array content, as the node above does.  
+Texts which are more complex than a simple Jagged Array need a complex Index schema.  Complex schemas are always structured as trees made up of many nodes.  Each node has a `key` and `titles`, and either has other nodes as children, or else describes Jagged Array content, as the node above does.  
 
 Let's look at a moderately complex text, and then at the Index Schema that describes it.
 This text has an introduction section, a main body, and a conclusion. 
 The introduction and conclusion both have a series of paragraphs, while the main body is structured as chapter and section. 
 
-The text looks like this.  
+The text looks like this:
 ```
 {
     "Introduction": ["Intro Paragraph 1", "Intro Paragraph 2", ...],
@@ -250,7 +249,7 @@ A node can have explicit titles defined on it.  That's what we see above, using 
 
 It optionally has two other keys:
 
-* `primary`: this field needs to be present and true for exactly one Hebrew and one English title.  It specifies the default title used for presentation and normalization. 
+* `primary`: this field needs to be present and True for exactly one Hebrew and one English title.  It specifies the default title used for presentation and normalization. 
 * `presentation`: This field, if present, can have one of three values:
     * `combined`: in referencing this node, earlier titles nodes are prepended to this one.  This is the default assumed, if no value is specified. 
     * `alone`: this node is reference by this title alone
@@ -259,7 +258,7 @@ It optionally has two other keys:
 ## Shared Titles (Terms)
 Instead of listing its titles in the `titles` field, a node can specify the key of a shared title in the `sharedTitles` field.  This is useful for titles that are used repeatedly, like parsha names and mesechet names.  Each shared title has a collection of title dictionaries that are used on the node as if they were defined on that node. Valid keys for shared titles are defined by the `Term` class. A node that defines `sharedTitle` does not have a `titles` field.  
 
-An Example node with shared titles"
+An example node with shared titles:
 ```
 {
 	"key" : "Genesis",
@@ -277,7 +276,7 @@ An Example node with shared titles"
 }
 ```
 
-If you are creating a new index with no titles or changing the titles within an object, the field "sharedTitle" cannot be set,and instead the method "add_shared_term()" must be called, as follows:
+If you are creating a new index with no titles or changing the titles within an object, the field `sharedTitle` cannot be set, and instead the method `add_shared_term()` must be called, as follows:
 
 ```
 node = JaggedArrayNode()
@@ -296,11 +295,11 @@ Look at our "Example Book" Index record above.  The section called 'Contents' se
 Some rules about default nodes:
 
 * must have `key: "default"` 
-* must have `default: True` specified.  
-* can not have `titles` or `sharedTitle` attributes.  
-* must not have another sibling that is a default node (There can be only one default node among siblings.)
-* must be a content node (e.g. JaggedArrayNode), 
-* can not have any children nodes. 
+* must have `default: True` specified  
+* can not have `titles` or `sharedTitle` attributes  
+* must not have another sibling that is a default node (There can be only one default node among siblings)
+* must be a content node (e.g. `JaggedArrayNode`) 
+* can not have any children nodes
 
 Once a default node is specified, references to the parent that do not match other nodes will default to matching from the default node and below. 
 
@@ -429,7 +428,7 @@ In these cases, the intermediate node, which usually does not have `nodeType`, `
 
 # Alternate Structures
 
-Oftentimes a text is referred to using more than one overlapping scheme.  In cases like this, alternate structures may be specified on Index records.  Examples of this are Torah, which has both a chapter-verse addressing schema, and a parsha-aliyah addressing schema, and Talmud which has both a daf addressing schema and a chapter-mishnah schema.  
+Often times a text is referred to using more than one overlapping scheme.  In cases like this, alternate structures may be specified on Index records.  Examples of this are Torah, which has both a chapter-verse addressing schema, and a parsha-aliyah addressing schema, and Talmud which has both a daf addressing schema and a chapter-mishnah schema.  
 
 One structure, the one with the greatest detail, is used as the storage format of the text.  It is specified in the `schema` attribute of the Index record.  The other formats are specified in the `alt_structs` attribute of the Index record.  
 
@@ -443,7 +442,7 @@ One structure, the one with the greatest detail, is used as the storage format o
 * Display attributes can be set which affect how an alternate structure is visualized in its Table of Contents:
     * `includeSections`: when True, the node will include links to each individual section within `wholeRef` underneath the alternate node name (e.g., [Zohar](http://www.sefaria.org/Zohar)).
 
-Here is an example of one section of the alternate structure of the book of Exodus
+Here is an example of one section of the alternate structure of the book of Exodus:
 ```
    "alt_structs" : {
         "Parasha" : {
