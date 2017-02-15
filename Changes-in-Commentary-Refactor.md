@@ -1,18 +1,16 @@
 New attributes on Index records:
 
-```
-        "dependence", # Values: "Commentary" or "Targum" - to denote commentaries and other potential not standalone texts
-        "base_text_titles", # the base book(s) this one is dependant on
-        "base_text_mapping", # string that matches a key in sefaria.helper.link.AutoLinkerFactory._class_map
-        "collective_title", # String value for a group of index records - the former commentator name.  Requires a matching term. 
-        "is_cited",  # only indexes with this attribute set to True will be picked up as a citation in a text by default
-```
+* "dependence", # Values: "Commentary" or "Targum" - to denote commentaries and other potential not standalone texts
+* "base_text_titles", # the base book(s) this one is dependant on
+* "base_text_mapping", # string that matches a key in sefaria.helper.link.AutoLinkerFactory._class_map
+* "collective_title", # String value for a group of index records - the former commentator name.  Requires a matching term. 
+* "is_cited",  # only indexes with this attribute set to True will be picked up as a citation in a text by default
 
 Example:
 
 ```
 "base_text_titles": [
-"Genesis"
+   "Genesis"
 ],
 "base_text_mapping": "commentary_increment_base_text_depth",
 "collective_title": "Ramban",
