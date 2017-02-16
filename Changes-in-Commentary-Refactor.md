@@ -1,4 +1,4 @@
-New attributes on Index records:
+## New attributes on Index records:
 
 * "dependence", # Values: "Commentary" or "Targum" - to denote commentaries and other potential not standalone texts
 * "base_text_titles", # list of strings - the base book(s) this one is dependant on
