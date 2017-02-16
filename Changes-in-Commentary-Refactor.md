@@ -16,3 +16,13 @@ Example:
 "collective_title": "Ramban",
 "dependence": "Commentary",
 ```
+
+## Category
+
+The category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
+
+* For a commentary, the category "Commentary" generally comes after one top level category . E.g.
+`["Torah", "Commentary", "Rashi"]`
+
+* In some cases, it comes after two categories, particularly for Talmud. E.g.
+`["Talmud","Bavli","Commentary","Rashi"]`
