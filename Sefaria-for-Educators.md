@@ -20,7 +20,22 @@ Sefaria supports Project Based Learning (PBL) and student centered learning. Eve
 3. **Can I embed videos, pictures, etc.?** Yes! Media is an option in the insert menu. Click for directions for [inserting media](#inserting-media).          
 4. **What are my options for formatting a source sheet?** You have many options for formatting on a source sheet. You may choose options such "Divine Name", "Number Sources", "Box Sources", "Sheet Language" and "Sheet Layout". The sheet language option allows you to display the Hebrew and English side-by-side or stacked one on top of the other. The other options allow you to put a box around sources, number the sources, choose how you would like G-d's name written on your sheet and put בס״ד on the top of your source sheet.    
 Go to [[Database and Source Sheet Tutorials]] for tutorials on formatting source sheets.         
-5. **Do all of my texts on a source sheet have to be in the same language?** No. Each source can be displayed in Hebrew, English or Bilingual. If the text is available in bilingual, you will then have the option to display it side-by-side or stacked. Click here for directions for [changing the language of an individual source](#changing-the-language-of-an-individual-source).     
+5. **Do all of my texts on a source sheet have to be in the same language?** No. Each source can be displayed in Hebrew, English or Bilingual. If the text is available in bilingual, you will then have the option to display it side-by-side or stacked. Click here for directions for [changing the language of an individual source](#changing-the-language-of-an-individual-source).           
+6. **Can I assign a source sheet to my students?** Yes. Teachers can easily assign source sheets to students. An assigned source sheet can be used by students for preparing for a lesson, for completing work at home or for assessing their learning. When a teacher assigns a source sheet to a class, a template is made for the teacher and a copy is created for each student. When the student completes the source sheet, the teacher receives notification on the template. Teachers can even respond to the student’s work on individual source sheets.
+Go to [[Database and Source Sheet Tutorials]] for tutorials on using the assignment feature.        
+7. **How can I share a source sheet with my students?** Each source sheet has a unique URL which can be shared in a variety of ways. You can e-mail the URL to students or embed it in your LMS or class website or send the URL in any other way that you communicate with students.            
+8. **How can source sheets be used for classroom collaboration and family involvement?** Students can add their comments to source sheets (with attribution below their comment or source) and colleagues can brainstorm together. In addition, you can create a running blog or discussion group on a topic or source and have students or parents add at home. Students can also do this work during group work or chevruta time, and they can share what they’re learning with their families and add the family’s  comments to the class source sheet. Adult students in an informal setting can add comments or questions to a source sheet before or after a class, to jump-start the conversation or to continue the discussion afterwards.    
+Collaborative source sheets are created through the use of privacy settings.       
+Go to [[Database and Source Sheet Tutorials]] for tutorials on privacy settings.         
+9. **What is the best way to collaborate with my colleagues at school?** Sefaria is a great tool for collaboration. You can share your source sheet with your colleagues in the same way that you can share with your students (see above). A group can also be created for your school. Contact us and we will set up a group for you. You can save your source sheets to the group and they become accessible only to other members of the group.         
+10. **Can I display separate texts side-by-side?**   Yes! Use the “Compare” feature to display texts side-by-side.    
+Click here for directions for [comparing texts](#comparing-texts).           
+11. **Can I export to Google Drive?** Absolutely! The “Export to Google Drive” feature allows you to use Google Drive’s editing and formatting capabilities. It is also a good way to print a source sheet. FYI Google Docs does not support Rashi script so text that are in Rashi script on your source sheet will switch to another font when exported. Click here for directions for [exporting to Google Drive](#exporting-to-google-drive).
+
+
+
+
+ 
 
 ***
 
@@ -43,3 +58,30 @@ To add an image, media or MP3 to a source sheet:
     ![](http://i.imgur.com/ZGisWVF.png)         
 
 ***    
+
+###Comparing texts       
+To compare texts:        
+
+1. Click on your first text to open the "Connections/Tools" panel.      
+2. Click on "Tools".      
+3. Select "Compare".        
+
+    ![](http://i.imgur.com/zTZiKb2.png)   
+   
+4. A complete Table of Contents page will open next to your original text. Choose the text that you would like to place next to your text.        
+
+    ![](http://i.imgur.com/lCbgsi7.png)       
+5. The two texts will now be displayed side-by-side.   
+   
+    ![](http://i.imgur.com/MP6T3BJ.png)    
+   
+Another text can be added by following the same steps with the second selected text.       
+
+***
+
+###Exporting to Google Drive      
+Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
+![](http://i.imgur.com/kXh8FnU.png)          
+
+***
+
