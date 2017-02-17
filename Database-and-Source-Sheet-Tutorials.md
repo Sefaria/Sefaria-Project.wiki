@@ -60,7 +60,7 @@
 [Assigning a source sheet](#assigning-a-source-sheet)         
 [Receiving completed assignments from students](#receiving-completed-assignments-from-students)        
 [Commenting on student work](#commenting-on-student-work)        
-Stopping the collection of assignments   
+[Stopping the collection of assignments](#stopping-the-collection-of-assignments)   
 
 #### Public Source Sheets   
 
@@ -501,6 +501,14 @@ Teachers may comment on a student's work.
 2. Add a comment to the student's sheet.
 3. The comment will appear on the student's sheet with the teacher's name.         
     ![](http://i.imgur.com/E8SffRk.png)         
+
+***
+
+####Stopping the collection of assignments         
+A teacher stops the collection of assignments by clicking on the "Stop Collecting Assignments" button in the assignment box.         
+![](http://i.imgur.com/vT0gDhf.png)        
+
+A teacher may begin assigning a source sheet again at any time.      
 
 ***
 
