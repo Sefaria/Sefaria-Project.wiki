@@ -54,7 +54,13 @@
 #### Editing sources     
 
 [What are my editing options?](#what-are-my-editing-options)    
-[Editing a source](#editing-a-source)
+[Editing a source](#editing-a-source)       
+
+####Using the Assignment Feature on a Source Sheet     
+[Assigning a source sheet](#assigning-a-source-sheet)         
+Receiving completed assignments from students        
+Commenting on a student's work        
+Stopping the collection of assignments   
 
 #### Public Source Sheets   
 
@@ -468,6 +474,17 @@ To edit any source on a source sheet, click on the source itself. You will se a 
 ![](http://i.imgur.com/DlPzxOg.png)               
 
 ***
+
+####Assigning a source sheet        
+Any source sheet can be assigned to a class. Assigning a source sheet creates a template for the teacher and a copy for each student. A new link is created for the assigned source sheet which the teacher shares with the class. The student opens the link, receives an individual copy of the sheet, completes the sheet which then gets shared back to the teacher.           
+To assign a source sheet, follow the steps below:            
+
+1. Click on "Assignments" in the "File" menu.       
+    ![](http://i.imgur.com/HXQcapv.png)           
+2. Click "Assign this Sheet"          
+    ![](http://i.imgur.com/LrJRB9m.png)         
+3. Send the newly created URL to your students.        
+    ![](http://i.imgur.com/iD77F5z.png)            
 
 ####Overview of public source sheets         
 Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an overview of public source sheets.      
