@@ -15,12 +15,13 @@ Sefaria supports Project Based Learning (PBL) and student centered learning. Eve
 
 ###Frequently Asked Questions (FAQs) for Educators         
 
-1. **Can I edit the texts?** Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around.        
+1. **Can I edit the texts?** Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around.       
+Go to [[Database and Source Sheet Tutorials]] for tutorials on editing sources.              
 2. **I like my students to underline key words, highlight the questions in the sugya, highlight dialogue in the text. Can they do that on a source sheet?** Great idea! Your students can edit the texts in the same way that you can. You can write directions by adding a comment.         
-3. **Can I embed videos, pictures, etc.?** Yes! Media is an option in the insert menu. Click for directions for [inserting media](#inserting-media).          
+3. **Can I embed videos, pictures, etc.?** Yes! Media is an option in the insert menu. Click [here](#inserting-media) for directions for inserting media.          
 4. **What are my options for formatting a source sheet?** You have many options for formatting on a source sheet. You may choose options such "Divine Name", "Number Sources", "Box Sources", "Sheet Language" and "Sheet Layout". The sheet language option allows you to display the Hebrew and English side-by-side or stacked one on top of the other. The other options allow you to put a box around sources, number the sources, choose how you would like G-d's name written on your sheet and put בס״ד on the top of your source sheet.    
 Go to [[Database and Source Sheet Tutorials]] for tutorials on formatting source sheets.         
-5. **Do all of my texts on a source sheet have to be in the same language?** No. Each source can be displayed in Hebrew, English or Bilingual. If the text is available in bilingual, you will then have the option to display it side-by-side or stacked. Click here for directions for [changing the language of an individual source](#changing-the-language-of-an-individual-source).           
+5. **Do all of my texts on a source sheet have to be in the same language?** No. Each source can be displayed in Hebrew, English or Bilingual. If the text is available in bilingual, you will then have the option to display it side-by-side or stacked. Click [here](#changing-the-language-of-an-individual-source) for directions for changing the language of an individual source.           
 6. **Can I assign a source sheet to my students?** Yes. Teachers can easily assign source sheets to students. An assigned source sheet can be used by students for preparing for a lesson, for completing work at home or for assessing their learning. When a teacher assigns a source sheet to a class, a template is made for the teacher and a copy is created for each student. When the student completes the source sheet, the teacher receives notification on the template. Teachers can even respond to the student’s work on individual source sheets.
 Go to [[Database and Source Sheet Tutorials]] for tutorials on using the assignment feature.        
 7. **How can I share a source sheet with my students?** Each source sheet has a unique URL which can be shared in a variety of ways. You can e-mail the URL to students or embed it in your LMS or class website or send the URL in any other way that you communicate with students.            
@@ -29,24 +30,17 @@ Collaborative source sheets are created through the use of privacy settings.
 Go to [[Database and Source Sheet Tutorials]] for tutorials on privacy settings.         
 9. **What is the best way to collaborate with my colleagues at school?** Sefaria is a great tool for collaboration. You can share your source sheet with your colleagues in the same way that you can share with your students (see above). A group can also be created for your school. Contact us and we will set up a group for you. You can save your source sheets to the group and they become accessible only to other members of the group.         
 10. **Can I display separate texts side-by-side?**   Yes! Use the “Compare” feature to display texts side-by-side.    
-Click here for directions for [comparing texts](#comparing-texts).           
-11. **Can I export to Google Drive?** Absolutely! The “Export to Google Drive” feature allows you to use Google Drive’s editing and formatting capabilities. It is also a good way to print a source sheet. FYI Google Docs does not support Rashi script so text that are in Rashi script on your source sheet will switch to another font when exported. Click here for directions for [exporting to Google Drive](#exporting-to-google-drive).          
-12. **What can I do with public source sheets?** Public source sheets are a great resource for teachers and students.  If you find a source sheet that you like, you can use it as is. If it’s not exactly how you would like it, see below. Click here for a video introduction to source sheets.       
+Click [here](#comparing-texts) for directions for comparing texts.           
+11. **Can I export to Google Drive?** Absolutely! The “Export to Google Drive” feature allows you to use Google Drive’s editing and formatting capabilities. It is also a good way to print a source sheet. FYI Google Docs does not support Rashi script so text that are in Rashi script on your source sheet will switch to another font when exported. Click [here](#exporting-to-google-drive) for directions for exporting to Google Drive.          
+12. **What can I do with public source sheets?** Public source sheets are a great resource for teachers and students.  If you find a source sheet that you like, you can use it as is. If it’s not exactly how you would like it, see below. Click [here](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a video introduction to source sheets.       
 Go to [[Database and Source Sheet Tutorials]] for tutorials on using source sheets.       
-13. **I found a great source sheet on Sefaria, it’s just not exactly right for my audience. How do I make a really good source sheet perfect for me?** In the file menu, choose “Copy Sheet”. A copy of the source sheet has now been made. It will say “Source sheet by you, based on a sheet by the name of the original author” You can then edit the source sheet to make it perfect for your needs. Click here for directions for [copying a public source sheet](#copying-a-public-source-sheet).          
-14. **Does Sefaria have a dictionary?** Sefaria has a dictionary for Tanakh. Click here for directions for [using the dictionary](#using-the-dictionary).            
-15. **Can I or my students take notes on Sefaria?** Taking notes on Sefaria’s database is a wonderful way to keep your students and yourself organized. Use the “Notes” feature in the database. Click here for directions for [adding notes](#adding-notes).          
+13. **I found a great source sheet on Sefaria, it’s just not exactly right for my audience. How do I make a really good source sheet perfect for me?** In the file menu, choose “Copy Sheet”. A copy of the source sheet has now been made. It will say “Source sheet by you, based on a sheet by the name of the original author” You can then edit the source sheet to make it perfect for your needs. Click [here](#copying-a-public-source-sheet) for directions for copying a public source sheet.          
+14. **Does Sefaria have a dictionary?** Sefaria has a dictionary for Tanakh. Click [here](#using-the-dictionary) for directions for using the dictionary.            
+15. **Can I or my students take notes on Sefaria?** Taking notes on Sefaria’s database is a wonderful way to keep your students and yourself organized. Use the “Notes” feature in the database. Click [here](#adding-notes) for directions for adding notes.          
 16. **Can Sefaria help me to be organized?** Are your classroom and home cluttered with worksheets, lesson plans and notes? Do you start each new school year by saying, “This is the year when I’ll be organized!”? Sefaria can help. Creating source sheets online, establishing a logical filing system with the use of tags, attaching your notes and lesson plans to the text by utilizing the notes feature, and sharing with your colleagues by forming a group are all ways that Sefaria can assist educators.      
 Go to [[Database and Source Sheet Tutorials]] for tutorials on tagging source sheets, utilizing the notes feature and forming a group.       
-
+17. **How can the Sefaria database help me to teach texts in the classroom?** Project Sefaria onto the wall, whiteboard, or SmartBoard. You can move easily between sources, display your source sheets, or show student work that they have done individually or in groups. With SmartInk, you can write on top of the text on Sefaria, adding punctuation, translation, or other notes, and then capture it and save it to SmartNotebook.
      
-
-
-
-
-
- 
-
 ***
 
 ####Inserting media
