@@ -30,7 +30,12 @@ Go to [[Database and Source Sheet Tutorials]] for tutorials on privacy settings.
 9. **What is the best way to collaborate with my colleagues at school?** Sefaria is a great tool for collaboration. You can share your source sheet with your colleagues in the same way that you can share with your students (see above). A group can also be created for your school. Contact us and we will set up a group for you. You can save your source sheets to the group and they become accessible only to other members of the group.         
 10. **Can I display separate texts side-by-side?**   Yes! Use the “Compare” feature to display texts side-by-side.    
 Click here for directions for [comparing texts](#comparing-texts).           
-11. **Can I export to Google Drive?** Absolutely! The “Export to Google Drive” feature allows you to use Google Drive’s editing and formatting capabilities. It is also a good way to print a source sheet. FYI Google Docs does not support Rashi script so text that are in Rashi script on your source sheet will switch to another font when exported. Click here for directions for [exporting to Google Drive](#exporting-to-google-drive).
+11. **Can I export to Google Drive?** Absolutely! The “Export to Google Drive” feature allows you to use Google Drive’s editing and formatting capabilities. It is also a good way to print a source sheet. FYI Google Docs does not support Rashi script so text that are in Rashi script on your source sheet will switch to another font when exported. Click here for directions for [exporting to Google Drive](#exporting-to-google-drive).          
+12. **What can I do with public source sheets?** Public source sheets are a great resource for teachers and students.  If you find a source sheet that you like, you can use it as is. If it’s not exactly how you would like it, see below. Click here for a video introduction to source sheets.       
+Go to [[Database and Source Sheet Tutorials]] for tutorials on using source sheets.       
+13. **I found a great source sheet on Sefaria, it’s just not exactly right for my audience. How do I make a really good source sheet perfect for me?** In the file menu, choose “Copy Sheet”. A copy of the source sheet has now been made. It will say “Source sheet by you, based on a sheet by the name of the original author” You can then edit the source sheet to make it perfect for your needs. Click here for directions for [copying a public source sheet](#copying-a-public-source-sheet). 
+     
+
 
 
 
@@ -59,7 +64,7 @@ To add an image, media or MP3 to a source sheet:
 
 ***    
 
-###Comparing texts       
+####Comparing texts       
 To compare texts:        
 
 1. Click on your first text to open the "Connections/Tools" panel.      
@@ -79,9 +84,17 @@ Another text can be added by following the same steps with the second selected t
 
 ***
 
-###Exporting to Google Drive      
+####Exporting to Google Drive      
 Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
 ![](http://i.imgur.com/kXh8FnU.png)          
+
+***
+
+####Copying a public source sheet           
+1. In the "File" menu, click "Copy Sheet".    
+    ![](http://i.imgur.com/PB1p9cO.png)          
+2. Once the sheet is copied, it says that it is created by, you based on a sheet by the original author. The sheet is now yours and you can edit it to fit your needs.         
+    ![](http://i.imgur.com/DpnaCDA.png)         
 
 ***
 
