@@ -33,7 +33,12 @@ Click here for directions for [comparing texts](#comparing-texts).
 11. **Can I export to Google Drive?** Absolutely! The “Export to Google Drive” feature allows you to use Google Drive’s editing and formatting capabilities. It is also a good way to print a source sheet. FYI Google Docs does not support Rashi script so text that are in Rashi script on your source sheet will switch to another font when exported. Click here for directions for [exporting to Google Drive](#exporting-to-google-drive).          
 12. **What can I do with public source sheets?** Public source sheets are a great resource for teachers and students.  If you find a source sheet that you like, you can use it as is. If it’s not exactly how you would like it, see below. Click here for a video introduction to source sheets.       
 Go to [[Database and Source Sheet Tutorials]] for tutorials on using source sheets.       
-13. **I found a great source sheet on Sefaria, it’s just not exactly right for my audience. How do I make a really good source sheet perfect for me?** In the file menu, choose “Copy Sheet”. A copy of the source sheet has now been made. It will say “Source sheet by you, based on a sheet by the name of the original author” You can then edit the source sheet to make it perfect for your needs. Click here for directions for [copying a public source sheet](#copying-a-public-source-sheet). 
+13. **I found a great source sheet on Sefaria, it’s just not exactly right for my audience. How do I make a really good source sheet perfect for me?** In the file menu, choose “Copy Sheet”. A copy of the source sheet has now been made. It will say “Source sheet by you, based on a sheet by the name of the original author” You can then edit the source sheet to make it perfect for your needs. Click here for directions for [copying a public source sheet](#copying-a-public-source-sheet).          
+14. **Does Sefaria have a dictionary?** Sefaria has a dictionary for Tanakh. Click here for directions for [using the dictionary](#using-the-dictionary).            
+15. **Can I or my students take notes on Sefaria?** Taking notes on Sefaria’s database is a wonderful way to keep your students and yourself organized. Use the “Notes” feature in the database. Click here for directions for [adding notes](#adding-notes).          
+16. **Can Sefaria help me to be organized?** Are your classroom and home cluttered with worksheets, lesson plans and notes? Do you start each new school year by saying, “This is the year when I’ll be organized!”? Sefaria can help. Creating source sheets online, establishing a logical filing system with the use of tags, attaching your notes and lesson plans to the text by utilizing the notes feature, and sharing with your colleagues by forming a group are all ways that Sefaria can assist educators.      
+Go to [[Database and Source Sheet Tutorials]] for tutorials on tagging source sheets, utilizing the notes feature and forming a group.       
+
      
 
 
@@ -98,3 +103,23 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 
 ***
 
+####Using the dictionary         
+The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the connections panel.      
+![](http://i.imgur.com/LecJ4hq.png)             
+
+***  
+
+####Adding notes         
+Users can add notes to the database. Users can opt to make their notes public to the Sefaria community or to keep them private. 
+To add notes:        
+1. Click on the verse or text to open the connections/tools panel.       
+2. Click on "Tools".      
+3. Click on "Add Note".      
+    ![](http://i.imgur.com/AAgGEy9.png)      
+4. Write your note. (1)      
+5. Choose "Public" or "Private". (2)      
+6. Click "Add Note". (3)     
+    ![](http://i.imgur.com/N3kFHLe.png)       
+To read your notes, click "My Notes" from "Tools". (See image above)      
+
+***
