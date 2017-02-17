@@ -2,8 +2,8 @@ Whether you are a classroom teacher, informal educator, pulpit rabbi, campus edu
 
 ### Make Source Sheets on Sefaria:
 If you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with students, colleagues and parents. Hosting the source sheets on the Sefaria site keeps your students connected at all times to a library of Jewish texts which continues to grow.       
-Watch a video for a quick introduction to source sheets.            
-Use the source sheet tutorials for assistance in creating source sheets.
+Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick introduction to source sheets.       
+Use the [[Database and Source Sheet Tutorials]] for assistance in creating source sheets.
 
 ### Create collaborative source sheets:
 Students can add their comments (with attribution below their comment or source), colleagues can brainstorm together. In addition, you can create a running blog or discussion group on a topic or source and have students or parents add at home. Students can also do this work during group work or chevruta time, and adult students in an informal setting can add comments or questions before or after a class, to jump-start the conversation or to continue the discussion afterwards. 
