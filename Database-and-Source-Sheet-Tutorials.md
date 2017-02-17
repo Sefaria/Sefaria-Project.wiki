@@ -58,7 +58,7 @@
 
 ####Using the Assignment Feature on a Source Sheet     
 [Assigning a source sheet](#assigning-a-source-sheet)         
-Receiving completed assignments from students        
+[Receiving completed assignments from students](#receiving-completed-assignments-from-students)        
 Commenting on a student's work        
 Stopping the collection of assignments   
 
@@ -484,7 +484,15 @@ To assign a source sheet, follow the steps below:
 2. Click "Assign this Sheet"          
     ![](http://i.imgur.com/LrJRB9m.png)         
 3. Send the newly created URL to your students.        
-    ![](http://i.imgur.com/iD77F5z.png)            
+    ![](http://i.imgur.com/iD77F5z.png)    
+
+***
+
+####Receiving completed assignments from students         
+Once a student completes the assigned sheet and saves it, the teacher receives notification.      
+![](http://i.imgur.com/pLXf96u.png)      
+
+***        
 
 ####Overview of public source sheets         
 Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an overview of public source sheets.      
