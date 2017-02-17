@@ -15,4 +15,4 @@ Sefaria supports Project Based Learning (PBL) and student centered learning. Eve
 
 ###Frequently Asked Questions (FAQs) for Educators         
 
-1. Can I edit the texts? Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around.[Editing a source](#editing-a-source)
+1. Can I edit the texts? Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around. 
