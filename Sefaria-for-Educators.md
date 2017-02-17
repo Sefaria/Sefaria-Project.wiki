@@ -1,9 +1,10 @@
 Whether you are a classroom teacher, informal educator, pulpit rabbi, campus educator, supplementary school teacher, or a lay person who teaches the occasional class, Sefaria can help. Both our database and our source sheet builder are great resources for educators, and you can help us to make them even better. Email sara@sefaria.org if you have suggestions, feature or text requests, or just want to share a cool new use for Sefaria in the classroom!
 
-### Can you give me some ideas as to how I might use Sefaria as an educational tool?
-So glad you asked! Here are a few of the ways that we know of that educators are using Sefaria in various teaching venues. If you have other ideas, or other features that would help you in your teaching or learning, please get in touch!
-### Make your source sheets on Sefaria:
-If you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with both students (send them a link, or print them out, or embed them on your website) and with colleagues (more details in the discussion of group source sheets above). 
+### Make Source Sheets on Sefaria:
+If you use source sheets for teaching, making them on Sefaria means that they are super-easy to share with students, colleagues and parents. Hosting the source sheets on the Sefaria site keeps your students connected at all times to a library of Jewish texts which continues to grow.       
+Watch a video for a quick introduction to source sheets.            
+Use the source sheet tutorials for assistance in creating source sheets.
+
 ### Create collaborative source sheets:
 Students can add their comments (with attribution below their comment or source), colleagues can brainstorm together. In addition, you can create a running blog or discussion group on a topic or source and have students or parents add at home. Students can also do this work during group work or chevruta time, and adult students in an informal setting can add comments or questions before or after a class, to jump-start the conversation or to continue the discussion afterwards. 
 ### Give students research opportunities:
