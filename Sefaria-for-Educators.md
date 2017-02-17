@@ -15,4 +15,31 @@ Sefaria supports Project Based Learning (PBL) and student centered learning. Eve
 
 ###Frequently Asked Questions (FAQs) for Educators         
 
-1. Can I edit the texts? Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around. 
+1. **Can I edit the texts?** Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around.        
+2. **I like my students to underline key words, highlight the questions in the sugya, highlight dialogue in the text. Can they do that on a source sheet?** Great idea! Your students can edit the texts in the same way that you can. You can write directions by adding a comment.         
+3. **Can I embed videos, pictures, etc.?** Yes! Media is an option in the insert menu. Click for directions for [inserting media](#inserting-media).          
+4. **What are my options for formatting a source sheet?** You have many options for formatting on a source sheet. You may choose options such "Divine Name", "Number Sources", "Box Sources", "Sheet Language" and "Sheet Layout". The sheet language option allows you to display the Hebrew and English side-by-side or stacked one on top of the other. The other options allow you to put a box around sources, number the sources, choose how you would like G-d's name written on your sheet and put בס״ד on the top of your source sheet.    
+Go to [[Database and Source Sheet Tutorials]] for tutorials on formatting source sheets.         
+5. **Do all of my texts on a source sheet have to be in the same language?** No. Each source can be displayed in Hebrew, English or Bilingual. If the text is available in bilingual, you will then have the option to display it side-by-side or stacked. Click here for directions for [changing the language of an individual source](#changing-the-language-of-an-individual-source).     
+
+***
+
+####Inserting media
+To add an image, media or MP3 to a source sheet:     
+
+1. Click on the media button.       
+    ![](http://i.imgur.com/oaVFamv.png)       
+2. To add a video, copy the URL from youtube into the box and press “add to sheet”.      
+3. To add an image, enter the URL of the image in the box or click “upload an image” to add an image from your computer.        
+    ![](http://i.imgur.com/sTU7iVa.png)     
+4. You can also add an MP3 file to your source sheet by entering the URL into the box. 
+
+***
+
+####Changing the language of an individual source         
+1. Select the source on which you would like to change the language, by clicking on it. Notice the blue bar on the left side indicating that it has been selected.       
+    ![](http://i.imgur.com/R3iYt0x.png)          
+2. From the "Format" menu, select "Source Language" and choose English, Hebrew or Bilingual. If you choose bilingual, you will also have the option to select the source layout - stacked or side-by-side.        
+    ![](http://i.imgur.com/ZGisWVF.png)         
+
+***    
