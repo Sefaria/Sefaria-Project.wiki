@@ -59,7 +59,7 @@
 ####Using the Assignment Feature on a Source Sheet     
 [Assigning a source sheet](#assigning-a-source-sheet)         
 [Receiving completed assignments from students](#receiving-completed-assignments-from-students)        
-Commenting on a student's work        
+[Commenting on student work](#commenting-on-student-work)        
 Stopping the collection of assignments   
 
 #### Public Source Sheets   
@@ -493,6 +493,16 @@ Once a student completes the assigned sheet and saves it, the teacher receives n
 ![](http://i.imgur.com/pLXf96u.png)      
 
 ***        
+
+####Commenting on student work             
+Teachers may comment on a student's work.        
+
+1. Open the student's source sheet from the list of saved assignments.            
+2. Add a comment to the student's sheet.
+3. The comment will appear on the student's sheet with the teacher's name.         
+    ![](http://i.imgur.com/E8SffRk.png)         
+
+***
 
 ####Overview of public source sheets         
 Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an overview of public source sheets.      
