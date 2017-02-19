@@ -21,10 +21,10 @@ Example:
 Example Terms API Payload:
 
 ```
-term_title = "Tester"
+
 term_obj = {
     "name": term_title,
-    "scheme": "Test Terms",
+    "scheme": "Ramban",
     "titles": [
         {
             "lang": "en",
@@ -33,19 +33,23 @@ term_obj = {
         },
         {
             "lang": "he",
-            "text": u"מונח לדוגמא",
+            "text": u"רמבן",
             "primary": True
         }
     ]
 }
-full_url = "http://whatever.server.exmp/api/terms/{}".format(urllib.quote(term_title))
+full_url = "http://whatever.server.exmp/api/terms/{}".format(urllib.quote("Ramban"))
 ```
 ## Category
 
-The category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
+An important thing that has changed is that the category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
+
+The categories are to be used chiefly to denote where the book will show up in the Sefaria main Table of Contents.
+This means that in the above/following example the text "Ramban on Genesis" will show up inside the Torah category, inside the Ramban category which in turn is in the Commentary section of the Tanakh main table of contents section. 
+
 
 * For a commentary, the category "Commentary" generally comes after one top level category . E.g.
-`["Tanakh", "Commentary", "Rashi"]`
+`["Tanakh", "Commentary", "Ramban", "Torah"]`
 
 * In some cases, it comes after two categories, particularly for Talmud. E.g.
 `["Talmud","Bavli","Commentary","Rashi"]`
