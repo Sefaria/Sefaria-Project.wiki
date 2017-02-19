@@ -40,6 +40,30 @@ term_obj = {
 }
 full_url = "http://whatever.server.exmp/api/terms/{}".format(urllib.quote("Ramban"))
 ```
+
+Alternatively, you can use the post_term method located in sources/functions.py in Sefaria-Data:
+```
+
+from sources.functions import post_term
+term_obj = {
+    "name": "Ramban",
+    "scheme": "commentary_works",
+    "titles": [
+        {
+            "lang": "en",
+            "text": "Ramban",
+            "primary": True
+        },
+        {
+            "lang": "he",
+            "text": u"רמבן",
+            "primary": True
+        }
+    ]
+}
+post_term(term_obj)
+
+```
 ## Category
 
 An important thing that has changed is that the category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
