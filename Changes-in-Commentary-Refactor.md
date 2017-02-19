@@ -17,6 +17,28 @@ Example:
 "dependence": "Commentary",
 ```
 
+Example Terms API Payload:
+
+```
+term_title = "Tester"
+term_obj = {
+    "name": term_title,
+    "scheme": "Test Terms",
+    "titles": [
+        {
+            "lang": "en",
+            "text": term_title,
+            "primary": True
+        },
+        {
+            "lang": "he",
+            "text": u"מונח לדוגמא",
+            "primary": True
+        }
+    ]
+}
+full_url = "http://whatever.server.exmp/api/terms/{}".format(urllib.quote(term_title))
+```
 ## Category
 
 The category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
