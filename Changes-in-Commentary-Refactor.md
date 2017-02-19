@@ -15,6 +15,7 @@ Example:
 "base_text_mapping": "commentary_increment_base_text_depth",
 "collective_title": "Ramban",
 "dependence": "Commentary",
+"categories": ["Tanakh", "Commentary", "Ramban", "Torah"]  
 ```
 
 Example Terms API Payload:
@@ -44,7 +45,7 @@ full_url = "http://whatever.server.exmp/api/terms/{}".format(urllib.quote(term_t
 The category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
 
 * For a commentary, the category "Commentary" generally comes after one top level category . E.g.
-`["Torah", "Commentary", "Rashi"]`
+`["Tanakh", "Commentary", "Rashi"]`
 
 * In some cases, it comes after two categories, particularly for Talmud. E.g.
 `["Talmud","Bavli","Commentary","Rashi"]`
