@@ -23,12 +23,12 @@ Example Terms API Payload:
 ```
 
 term_obj = {
-    "name": term_title,
-    "scheme": "Ramban",
+    "name": "Ramban",
+    "scheme": "commentary_works",
     "titles": [
         {
             "lang": "en",
-            "text": term_title,
+            "text": "Ramban",
             "primary": True
         },
         {
