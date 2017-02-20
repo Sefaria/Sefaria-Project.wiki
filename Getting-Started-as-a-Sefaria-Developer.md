@@ -25,7 +25,7 @@ We are currently building a package of reusable functions and classes to help si
 * getGematria(txt) which will calculate the Gematria of a hebrew text
 * ja_to_xml(ja, section_names, filename='output.xml') will create a representation of a jagged array (nested list of any depth with text at the lowest level) as an xml file. This function takes a jagged array as the first parameter, and a list of strings as the second. These stings should represent the names of each section (i.e. 'chapter', 'verse').
 * file_to_ja(...) This function is designed to format a text file into a jagged array structure. Documentation for this function can be found here:
-https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L449
+https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L454
 
 ## Setting up Sefaria-Data
 To use Sefaria-Data, fork the repository to your personal Github account then clone the forked repository  to your local system. **Warning** - Sefaria-Data requires over 5.3GB, so make sure your system has enough memory and a stable internet connection, as an interruption in the connection will require restarting the download.
