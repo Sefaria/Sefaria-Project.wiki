@@ -7,6 +7,13 @@ Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick intro
 
 Use the [[Database and Source Sheet Tutorials]] for assistance in creating source sheets.
 
+###Using the Database           
+Sefaria’s database puts a vast library in the hands of our users. What’s more, because the texts are digitized, connections between texts can be made. Click on a text in the database and a panel containing all of the connections to that text - from commentaries, Talmud, philosophy, liturgy, etc. - opens up and allows the user to easily explore the connecting texts.              
+
+Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database. 
+     
+For an introduction to navigating the database, watch the [video](https://www.youtube.com/watch?v=eOHubXZ-j54).
+
 ### Keep Notes on Sefaria
 What would it mean for a student in 8th grade to have his or her notes from 6th grade readily available? Would it change the way he or she encountered the text to see thoughts and ideas from the past? Students can keep notes on Sefaria, creating a kind of digital portfolio that is linked to the text. If Sefer Bereishit is the text studied one year, the notes from that year remain as a resource anytime the student looks up a verse from those sections as a part of his or her learning later on.
 
