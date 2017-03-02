@@ -2,7 +2,7 @@
 
 * `dependence` - Values: "Commentary" or "Targum" - to denote commentaries and other potential not standalone texts
 * `base_text_titles` - list of strings - the base book(s) this one is dependant on
-* `base_text_mapping` - string that matches a key in sefaria.helper.link.AutoLinkerFactory._class_map
+* `base_text_mapping` - string that matches a key in sefaria.helper.link.AutoLinkerFactory._class_map. So far, two options exist: "one_to_one" and "many_to_one"
 * `collective_title` - String value for a group of index records - the former commentator name.  Requires a matching term. 
 * `is_cited` - only indexes with this attribute set to True will be picked up as a citation in a text by default
 
@@ -12,7 +12,7 @@ Example:
 "base_text_titles": [
    "Genesis"
 ],
-"base_text_mapping": "commentary_increment_base_text_depth",
+"base_text_mapping": "many_to_one",
 "collective_title": "Ramban",
 "dependence": "Commentary",
 "categories": ["Tanakh", "Commentary", "Ramban", "Torah"]  
