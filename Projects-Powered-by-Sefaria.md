@@ -6,7 +6,7 @@
 * [Quantified Cantillation](https://quantifiedcantillation.nl/)
 * [Liz Shayne's Visualizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
 * [Sefaria Networks](https://github.com/DanyaLagos/SefariaNetworksPython) - Project Studying Networks in Python using Sefaria.
-* (Markov Torah)[https://sapir.me/markovtorah) - Generating Hebrew verses using Tanakh as training data.  
+* [Markov Torah](https://sapir.me/markovtorah) - Markov Chain text generation of Hebrew verses using the Tanakh as training data.  
 * [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - convert an image and Judaic text source into a computer generated micrograph.
 * [MyJewishLearning](http://www.myjewishlearning.com) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Virtual Beit Midrash](http://etzion.org.il/) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
