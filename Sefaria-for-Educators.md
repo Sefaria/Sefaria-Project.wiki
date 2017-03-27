@@ -7,7 +7,7 @@ Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick intro
 
 Use the [[Database and Source Sheet Tutorials]] for assistance in creating source sheets.
 
-###Using the Database           
+### Using the Database           
 Sefaria’s database puts a vast library in the hands of our users. What’s more, because the texts are digitized, connections between texts can be made. Click on a text in the database and a panel containing all of the connections to that text - from commentaries, Talmud, philosophy, liturgy, etc. - opens up and allows the user to easily explore the connecting texts.              
 
 Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database. 
@@ -20,7 +20,7 @@ What would it mean for a student in 8th grade to have his or her notes from 6th 
 ### Project Based Learning (PBL) with Sefaria
 Sefaria supports Project Based Learning (PBL) and student centered learning. Even students who don't have access to a vast library of books, or don't have the skills to access them, can easily follow connections between sources. Students of a variety of ages and skill levels can find all of the Biblical verses linked to a piece of Talmud, or find the legal codes that codify the material in that piece of Talmud. It is easy to find and compare multiple commentaries on a given verse or section of verses, or to research philosophical texts that connect to theme raised in another type of text. Students can even make their own source sheets, which empowers them to take their own learning and help to educate others. Sefaria’s database and source sheet builder give students the tools to conduct research and present their discoveries by citing original texts along with outside sources such as articles, media and images. 
 
-###Frequently Asked Questions (FAQs) for Educators         
+### Frequently Asked Questions (FAQs) for Educators         
 
 1. **Can I edit the texts?** Yes! When you click into a text on your source sheet, Sefaria opens a text editor. It works pretty much like your word processor - you can bold, italicize, underline, change colors and fonts, highlight text, and move things around.       
 Go to [[Database and Source Sheet Tutorials]] for tutorials on editing sources.              
@@ -50,7 +50,7 @@ Go to [[Database and Source Sheet Tutorials]] for tutorials on tagging source sh
      
 ***
 
-####Inserting media
+#### Inserting media
 To add an image, media or MP3 to a source sheet:     
 
 1. Click on the media button.       
@@ -62,7 +62,7 @@ To add an image, media or MP3 to a source sheet:
 
 ***
 
-####Changing the language of an individual source         
+#### Changing the language of an individual source         
 1. Select the source on which you would like to change the language, by clicking on it. Notice the blue bar on the left side indicating that it has been selected.       
     ![](http://i.imgur.com/R3iYt0x.png)          
 2. From the "Format" menu, select "Source Language" and choose English, Hebrew or Bilingual. If you choose bilingual, you will also have the option to select the source layout - stacked or side-by-side.        
@@ -70,7 +70,7 @@ To add an image, media or MP3 to a source sheet:
 
 ***    
 
-####Comparing texts       
+#### Comparing texts       
 To compare texts:        
 
 1. Click on your first text to open the "Connections/Tools" panel.      
@@ -90,13 +90,13 @@ Another text can be added by following the same steps with the second selected t
 
 ***
 
-####Exporting to Google Drive      
+#### Exporting to Google Drive      
 Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
 ![](http://i.imgur.com/kXh8FnU.png)          
 
 ***
 
-####Copying a public source sheet           
+#### Copying a public source sheet           
 1. In the "File" menu, click "Copy Sheet".    
     ![](http://i.imgur.com/PB1p9cO.png)          
 2. Once the sheet is copied, it says that it is created by, you based on a sheet by the original author. The sheet is now yours and you can edit it to fit your needs.         
@@ -104,13 +104,13 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 
 ***
 
-####Using the dictionary         
+#### Using the dictionary         
 The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the connections panel.      
 ![](http://i.imgur.com/LecJ4hq.png)             
 
 ***  
 
-####Adding notes         
+#### Adding notes         
 Users can add notes to the database. Users can opt to make their notes public to the Sefaria community or to keep them private. 
 To add notes:        
 1. Click on the verse or text to open the connections/tools panel.       
