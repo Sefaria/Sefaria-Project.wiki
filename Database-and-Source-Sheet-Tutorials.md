@@ -22,7 +22,7 @@
 [Adding a source from the database](#adding-a-source-from-the-database)    
 [Adding a source from within a source sheet](#adding-a-source-from-within-a-source-sheet)  
 [Adding an image, youtube video or MP3](#adding-an-image-youtube-video-or-mp3)   
-[Adding a connection from within a source sheet] (#adding-a-connection-from-within-a-source-sheet)        
+[Adding a connection from within a source sheet](#adding-a-connection-from-within-a-source-sheet)        
 [Adding an outside text](#adding-an-outside-text)    
 [Reordering sources](#reordering-sources)    
 [Removing sources](#removing-sources)   
