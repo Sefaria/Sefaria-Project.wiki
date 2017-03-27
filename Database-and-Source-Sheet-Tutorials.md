@@ -1,4 +1,4 @@
-####Database       
+#### Database       
 [Overview of the database](#overview-of-the-database)          
 [Creating a free Sefaria account](#creating-a-free-sefaria-account)                
 [Searching for a text](#searching-for-a-text)      
@@ -56,7 +56,7 @@
 [What are my editing options?](#what-are-my-editing-options)    
 [Editing a source](#editing-a-source)       
 
-####Using the Assignment Feature on a Source Sheet     
+#### Using the Assignment Feature on a Source Sheet     
 [Assigning a source sheet](#assigning-a-source-sheet)         
 [Receiving completed assignments from students](#receiving-completed-assignments-from-students)        
 [Commenting on student work](#commenting-on-student-work)        
@@ -73,7 +73,7 @@
 [Making your source sheet public](#making-your-source-sheet-public)      
 [“Liking” a source sheet](#liking-a-source-sheet)    
 
-####Overview of the database           
+#### Overview of the database           
 Sefaria's database provides the user with a wide range of digitized Jewish texts. In fact, our library is continually growing! Digitized texts allow for learning opportunities that have never been possible before.
 
 Watch the [video](https://www.youtube.com/watch?v=A9pcbt1awvs) for a quick overview of the Sefaria database.      
@@ -81,7 +81,7 @@ For an introduction to navigating the database, watch the [video](https://www.yo
 
 ***
 
-####Creating a free Sefaria account          
+#### Creating a free Sefaria account          
 It is very quick and easy to sign up for a free Sefaria account.                
 
 1. Click "Sign Up" on the homepage.         
@@ -92,7 +92,7 @@ Welcome to Sefaria!
 
 ***
 
-####Searching for a text        
+#### Searching for a text        
 There are two ways to search for a text on the database.        
 
 1. Type the name of the text in any search bar on the site.      
@@ -103,7 +103,7 @@ There are two ways to search for a text on the database.
 
 ***
 
-####Finding connections       
+#### Finding connections       
 To find connections on the Sefaria database, you simply click and read. With each click, a side panel will open with a list of connections from within the database.         
 
 1. Click on the text and the connection panel will open.       
@@ -113,13 +113,13 @@ To find connections on the Sefaria database, you simply click and read. With eac
 
 ***
 
-####Using the dictionary        
+#### Using the dictionary        
 The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the connections panel.      
 ![](http://i.imgur.com/LecJ4hq.png)        
 
 ***
  
-####Table of Contents      
+#### Table of Contents      
 The Table of Contents (TOC) contains a wealth of information.     
 To open the TOC for any text, click on the name of the text.       
 ![](http://i.imgur.com/VyVqRlL.png)       
@@ -128,20 +128,20 @@ Navigation of the text is easy from the TOC. Simply click on the chapter number.
 
 ***
 
-####Using various versions        
+#### Using various versions        
 For many texts, Sefaria hosts various versions. Information about the versions is located on the Table of Contents (TOC). Users may also select their desired version from the TOC.        
 Click on "versions" from the TOC and a list of all of the versions will appear. Click on the version that you would like to use. Clicking on "version history" will provide you with additional information about the text.      
 ![](http://i.imgur.com/9vz0XbT.png)       
 
 ***
 
-####Finding information about the translation          
+#### Finding information about the translation          
 The Table of Contents (TOC) contains information about the translation. Click on the TOC.       
 ![](http://i.imgur.com/ry6Gf6f.png)         
 
 ***
 
-####Adding notes          
+#### Adding notes          
 Users can add notes to the database. Users can opt to make their notes public to the Sefaria community or to keep them private. 
 To add notes:        
 1. Click on the verse or text to open the connections/tools panel.       
@@ -156,7 +156,7 @@ To read your notes, click "My Notes" from "Tools". (See image above)
 
 ***
   
-####Adding translations      
+#### Adding translations      
 The Sefaria Community translation is a crowd-source version that is contributed to and edited by the community. Any registered sefaria user can modify this version via Sefaria's desktop mode.      
 To add a translation:    
 
@@ -169,7 +169,7 @@ To add a translation:
 
 ***
 
-####Comparing texts        
+#### Comparing texts        
 The "Compare" feature allows the user to place 2 or more texts side-by-side. Each text can scroll up and down independently from the other texts.     
 To compare texts:        
 
@@ -190,7 +190,7 @@ Another text can be added by following the same steps with the second selected t
 
 ***
 
-####Adding connections           
+#### Adding connections           
 Users may manually add connections that don't already exist on the database. 
 To add a connection follow these steps:         
 
@@ -213,21 +213,21 @@ When you have finished adding the connection, return to s2 by clicking on www.se
 
 ***
 
-####Library calendar         
+#### Library calendar         
 For easy access to daily and weekly texts, the library posts the weekly Torah portion, Haftara and daily Daf Yomi. Simply click on the appropriate link.         
 
 ![](http://i.imgur.com/ahnFz5v.png)       
 
 ***
 
-####Changing the language     
+#### Changing the language     
 To change the language on any page on the site, toggle between "A" or ״א״ .       
 
 ![](http://i.imgur.com/pbDQ7gb.png)       
 
 ***
  
-####Overview of a source sheet
+#### Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
 Watch the [video](https://www.youtube.com/watch?v=RGSbxcWRfs4) for a quick introduction to source sheets.   
@@ -241,7 +241,7 @@ Use the tutorials to help you as you discover the Sefaria database and utilize t
 
 ***
 
-####Starting a new source sheet     
+#### Starting a new source sheet     
 To start a new source sheet:     
 
 1. From the home page, click on “Start a Sheet”.   
@@ -249,7 +249,7 @@ To start a new source sheet:
 2. You may now begin creating your new source sheet.      
     ![](http://i.imgur.com/H7F8UuB.png)     
 
-####Saving a source sheet        
+#### Saving a source sheet        
 Once you have created a source sheet, click the "save" button to save it.      
 
 ![](http://i.imgur.com/aUfgbil.png)      
@@ -258,7 +258,7 @@ After the initial save, the source sheet will save automatically.
 
 ***     
 
-####Adding a source from the database    
+#### Adding a source from the database    
   
 1. From the database, select the text that you would like to add.      
 2. Click "Tools" to open the tool panel.
@@ -270,7 +270,7 @@ After the initial save, the source sheet will save automatically.
 
 ***      
 
-####Adding a source from within a source sheet       
+#### Adding a source from within a source sheet       
 Watch a [video](https://www.youtube.com/watch?v=mWOsy_Gvjos) explaining how to add sources to a source sheet.     
 
 Step-by-step instructions:      
@@ -288,7 +288,7 @@ Step-by-step instructions:
 
 ***   
 
-####Adding an image, youtube video or MP3       
+#### Adding an image, youtube video or MP3       
 To add an image, media or MP3 to a source sheet:     
 
 1. Click on the media button.       
@@ -300,7 +300,7 @@ To add an image, media or MP3 to a source sheet:
 
 ***    
 
-####Adding a connection from within a source sheet       
+#### Adding a connection from within a source sheet       
 
 1. Click on the source and the connection option will appear.      
     ![](http://i.imgur.com/v3osATJ.png)        
@@ -311,7 +311,7 @@ To add an image, media or MP3 to a source sheet:
 
 ***
 
-####Adding an outside text            
+#### Adding an outside text            
 Click on the [video](https://www.youtube.com/watch?v=fKNrBTNyQYA) to learn how to add an outside text. 
 
 1. Click on the “Text” button.       
@@ -321,7 +321,7 @@ Click on the [video](https://www.youtube.com/watch?v=fKNrBTNyQYA) to learn how t
 
 ***
 
-####Reordering sources             
+#### Reordering sources             
 There are 2 ways to rearrange the order of texts on a source sheet.          
 
 1. Hover over the left side of the source. You will find a set of options. Click on the triangle pointing up, and your source will move up one spot. Click on the triangle pointing down and your source will move down one.       
@@ -330,19 +330,19 @@ There are 2 ways to rearrange the order of texts on a source sheet.
 
 ***
 
-####Removing sources        
+#### Removing sources        
 Hover over the left side of the source. You will find a set of options. Click on the second icon, the circle with a line in it. This will remove the source from your source sheet.         
 ![](http://i.imgur.com/tapzgjt.png)          
 
 ***
 
-####Deleting a source sheet       
+#### Deleting a source sheet       
 To delete a source sheet, click on "File" and select "Delete Sheet".       
 ![](http://i.imgur.com/HQeI71o.png)         
 
 ***    
 
-####Definition of privacy settings        
+#### Definition of privacy settings        
 Explanation of privacy settings:          
 **Private** - The source sheet is private to you. You may share the URL with anyone but the sheet will not be searchable.        
 **Listed for Sefaria Users** - The source sheet is publicly available to Sefaria users. Users can search by topic, read  and copy the source sheet. They can not edit or add to the source sheet.        
@@ -353,7 +353,7 @@ Explanation of privacy settings:
 
 ***
 
-####Changing privacy settings        
+#### Changing privacy settings        
 After you have saved your source sheet once,      
 ![](http://i.imgur.com/Buzn1YR.png)          
 you can set the privacy settings by clicking “share” (1), choosing the setting, and clicking “save” (2).        
@@ -361,7 +361,7 @@ you can set the privacy settings by clicking “share” (1), choosing the setti
 
 ***
 
-####Setting the language for the source sheet        
+#### Setting the language for the source sheet        
 To set the language for the source sheet:         
 1. Click on "Format" and choose English, Hebrew or Bilingual.       
     ![](http://i.imgur.com/eSrFhg2.png)         
@@ -370,7 +370,7 @@ To set the language for the source sheet:
 
 ***
 
-####Changing the language of an individual source          
+#### Changing the language of an individual source          
 1. Select the source on which you would like to change the language, by clicking on it. Notice the blue bar on the left side indicating that it has been selected.       
     ![](http://i.imgur.com/R3iYt0x.png)          
 2. From the "Format" menu, select "Source Language" and choose English, Hebrew or Bilingual. If you choose bilingual, you will also have the option to select the source layout - stacked or side-by-side.        
@@ -378,7 +378,7 @@ To set the language for the source sheet:
 
 ***
 
-####How to box and number your sources          
+#### How to box and number your sources          
 From the "Format" menu, you can select "number sources" and/or "box sources".         
 ![](http://i.imgur.com/obTZLhN.png)         
 Once selected, your source sheet will look like this:      
@@ -386,7 +386,7 @@ Once selected, your source sheet will look like this:
 
 ***
 
-####Adding a source heading           
+#### Adding a source heading           
 
 1. Select a source. Notice the blue line on the left side when a source is selected.       
     ![](http://i.imgur.com/HPz4sxW.png)        
@@ -395,19 +395,19 @@ Once selected, your source sheet will look like this:
 
 ***
 
-####Setting how the Divine Name appears on your source sheet        
+#### Setting how the Divine Name appears on your source sheet        
 From the "Format" menu, click on "Divine Names" and choose your preference.       
 ![](http://i.imgur.com/GOAjjYH.png) 
 
 ***
 
-####Adding בסד to the top of your source sheet           
+#### Adding בסד to the top of your source sheet           
 From the "Format" menu, click on "בס״ד" and it will appear on the source sheet.       
 ![](http://i.imgur.com/tqUC8DM.png)       
 
 ***
 
-####Removing source nikkudot        
+#### Removing source nikkudot        
 Nikkudot can be removed from any source.        
 
 1. Select the source that you would like to remove the nikkudot from.       
@@ -417,7 +417,7 @@ Nikkudot can be removed from any source.
 
 ***
 
-####Auto segmenting source text         
+#### Auto segmenting source text         
 When a text is added to a source sheet, it loses its segmentation. Once the source is on your sheet, you can choose to add the segmentation.        
 
 1. Select the source that you would like to auto-segment.       
@@ -428,7 +428,7 @@ When a text is added to a source sheet, it loses its segmentation. Once the sour
 
 ***
 
-####Resetting source text        
+#### Resetting source text        
 There are many ways to edit texts, including removing the nikkudot, adding segmentation and editing words. If, after editing, you decide that you would like to return to the original text, you can reset the source text.    
 
 1. Select the source that you would like to reset.       
@@ -439,7 +439,7 @@ There are many ways to edit texts, including removing the nikkudot, adding segme
 
 ***
 
-####Moving into “visualize” mode          
+#### Moving into “visualize” mode          
 Once a source sheet has been created, you can select "Visualize" from the "File" menu.   
 ![](http://i.imgur.com/qQ7Ou1W.png)        
 
@@ -448,13 +448,13 @@ A new page is created with its own URL. On the visualized page the sources are t
 
 ***
 
-####Exporting to Google Drive         
+#### Exporting to Google Drive         
 Export to Google Drive by selecting "Export to Google Drive" in the "File" menu. Once your source sheet is exported, it becomes a Google Doc and can be formatted and printed as any other Google Doc.          
 ![](http://i.imgur.com/kXh8FnU.png)        
 
 ***
 
-####Printing directly from the site         
+#### Printing directly from the site         
 
 1. Select "Print" from the "File" menu.          
     ![](http://i.imgur.com/hbGKzxy.png)         
@@ -463,19 +463,19 @@ Export to Google Drive by selecting "Export to Google Drive" in the "File" menu.
 
 ***
 
-####What are my editing options?        
+#### What are my editing options?        
 The source sheet builder provides users with many editing options. Note the tool bar below to see the editing options, including bold, italics, right/left/center justifying, text color, background color, numbering and font size.           
 ![](http://i.imgur.com/vBaMbp9.png)           
 
 ***
 
-####Editing a source           
+#### Editing a source           
 To edit any source on a source sheet, click on the source itself. You will se a light blue rectangle around the source and you will notice the editing tool bar on the top. You are now ready to edit. When you are done, click out of the box and your work will be saved. You may edit both the Hebrew and English texts.       
 ![](http://i.imgur.com/DlPzxOg.png)               
 
 ***
 
-####Assigning a source sheet        
+#### Assigning a source sheet        
 Any source sheet can be assigned to a class. Assigning a source sheet creates a template for the teacher and a copy for each student. A new link is created for the assigned source sheet which the teacher shares with the class. The student opens the link, receives an individual copy of the sheet, completes the sheet which then gets shared back to the teacher.           
 To assign a source sheet, follow the steps below:            
 
@@ -488,13 +488,13 @@ To assign a source sheet, follow the steps below:
 
 ***
 
-####Receiving completed assignments from students         
+#### Receiving completed assignments from students         
 Once a student completes the assigned sheet and saves it, the teacher receives notification.      
 ![](http://i.imgur.com/pLXf96u.png)      
 
 ***        
 
-####Commenting on student work             
+#### Commenting on student work             
 Teachers may comment on a student's work.        
 
 1. Open the student's source sheet from the list of saved assignments.            
@@ -504,7 +504,7 @@ Teachers may comment on a student's work.
 
 ***
 
-####Stopping the collection of assignments         
+#### Stopping the collection of assignments         
 A teacher stops the collection of assignments by clicking on the "Stop Collecting Assignments" button in the assignment box.         
 ![](http://i.imgur.com/vT0gDhf.png)        
 
@@ -512,12 +512,12 @@ A teacher may begin assigning a source sheet again at any time.
 
 ***
 
-####Overview of public source sheets         
+#### Overview of public source sheets         
 Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an overview of public source sheets.      
 
 ***
 
-####Searching public source sheets by topic              
+#### Searching public source sheets by topic              
 
 1. Click on "Explore Sheets" from the home page.            
     ![](http://i.imgur.com/7Bcqc8d.png)               
@@ -526,13 +526,13 @@ Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an over
 
 ***
 
-####Searching public source sheets by author           
+#### Searching public source sheets by author           
 To search public source sheets by the name of an author, type the name into any search bar. A list of all of the public source sheets created by the author will appear.        
 ![](http://i.imgur.com/bHG4dOw.png)            
 
 ***
 
-####Following a source sheet creator           
+#### Following a source sheet creator           
 
 1. Click on the name of a source sheet author.         
     ![](http://i.imgur.com/B41MnW2.png)        
@@ -542,7 +542,7 @@ To search public source sheets by the name of an author, type the name into any 
 
 ***
 
-####Copying a public source sheet           
+#### Copying a public source sheet           
 
 1. In the "File" menu, click "Copy Sheet".    
     ![](http://i.imgur.com/PB1p9cO.png)          
@@ -551,19 +551,19 @@ To search public source sheets by the name of an author, type the name into any 
 
 ***
 
-####Tagging a source sheet          
+#### Tagging a source sheet          
 Add tags to a source sheet by clicking on "Edit Sheet Tags" in the "File" menu.        
 ![](http://i.imgur.com/qoK1O8f.png)           
 
 ***
 
-####Making your source sheet public        
+#### Making your source sheet public        
 To make your source sheet public, click on "Share" in the top right corner and select "Listed for Sefaria Users" and click "Save".         
 ![](http://i.imgur.com/GEO1k0N.png)         
 
 ***
 
-####Liking a source sheet         
+#### Liking a source sheet         
 "Like" a source sheet by clicking "Like" on any source sheet.           
 ![](http://i.imgur.com/q7uabjl.png)
 
