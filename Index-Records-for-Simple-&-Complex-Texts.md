@@ -18,6 +18,7 @@ See [[API Documentation]] for details.
 
 ## Optional Attributes
 * `alt_structs` (dict) - one or more alternate addressing scheme for this text [Alternate Structures](#alternate-structures).
+* `default_struct` (string) - the alternate addressing scheme to use as the default view 
 * `order` (array of integers) - Order that this text appears in, within its category
 * `authors` (array of strings) - Keys to the `Persons` collection
 * `enDesc` (string) - English language description of the text  
