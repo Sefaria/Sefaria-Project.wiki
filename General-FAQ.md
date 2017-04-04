@@ -41,6 +41,12 @@ The Android app is available on [GooglePlay](https://play.google.com/store/apps/
 ### I love the apps. How can I change the font size on the display?
 While reading a book, you can either use two fingers to zoom in or you can tap the Aא icon in the upper right hand corner which opens the text settings. At the bottom are the font size control buttons.           
 
+### How do I update my app?
+Both the iOS and Android apps update automatically whenever we push an update.
+
+### How do I update my offline library after you have added updates?
+You can update manually through the settings page. You will receive a prompt within a few days after we update.
+
 ### Can I get Sefaria offline on my computer?         
 Although not officially supported, we recommend you use an Android emulator such as http://www.bluestacks.com . This will allow you to use your computer as an Android tablet and then you can download the offline library.  (And you can create a new Gmail account if you would like to keep it separate from your other devices).       
 
