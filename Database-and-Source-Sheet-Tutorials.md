@@ -206,7 +206,7 @@ To add a connection follow these steps:
 4. Click "Add Source".       
     ![](http://i.imgur.com/GOwx2fW.png)      
 
-5. Follow the prompts to add the source that you would like connected to the text.       
+5. Follow the prompts to add the source that you would like to connect to the text.       
     ![](http://i.imgur.com/QJUbGdn.png)        
 
 When you have finished adding the connection, return to s2 by clicking on www.sefaria.org/s2.        
