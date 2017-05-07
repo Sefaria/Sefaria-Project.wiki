@@ -68,6 +68,8 @@ post_term(term_obj)
 
 An important thing that has changed is that the category "Commentary" never comes first in a category list, and there is no more "Commnetary2" category used.
 
+****Each category also requires a matching Hebrew Term!**** So if you are creating a text with a heretofore unknown category, you must add a Hebrew term for it as described above.  
+
 The categories are to be used chiefly to denote where the book will show up in the Sefaria main Table of Contents.
 This means that in the above/following example the text "Ramban on Genesis" will show up inside the Torah category, inside the Ramban category which in turn is in the Commentary section of the Tanakh main table of contents section. 
 
