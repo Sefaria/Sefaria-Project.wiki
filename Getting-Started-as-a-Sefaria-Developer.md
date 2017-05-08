@@ -49,12 +49,8 @@ Importing local_settings.py is usually not necessary, as the modules that requir
 
     # create index
     schema = JaggedArrayNode()
-    schema.add_title(data['en'], 'en', True)
-    schema.add_title(data['he'], 'he', True)
-    schema.key = data['en']
-    schema.depth = 3
-    schema.addressTypes = ['Integer', 'Integer', 'Integer']
-    schema.sectionNames = ['Chapter', 'Verse', 'Comment']
+    schema.add_primary_titles(en_title, he_title)
+    schema.add_structure(["Chapter", "Verse", "Comment"])
     schema.validate()
 
     index_dict = {
