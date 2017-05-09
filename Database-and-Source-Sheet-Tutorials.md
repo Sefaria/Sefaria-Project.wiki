@@ -60,7 +60,9 @@
 [Assigning a source sheet](#assigning-a-source-sheet)         
 [Receiving completed assignments from students](#receiving-completed-assignments-from-students)        
 [Commenting on student work](#commenting-on-student-work)        
-[Stopping the collection of assignments](#stopping-the-collection-of-assignments)   
+[Stopping the collection of assignments](#stopping-the-collection-of-assignments) 
+
+#### Using the Highlighter Feature on a Source Sheet  
 
 #### Public Source Sheets   
 
