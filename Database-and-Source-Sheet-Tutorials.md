@@ -526,8 +526,43 @@ To leave Highlight Mode, click "Toggle Highlight Mode" again from the "File menu
 
 ***
 
-#### Creating tags and highlighting text           
+#### Creating tags and highlighting text 
+       
+1. Select the text that you would like to highlight.
+2. Name the tag in the dialogue box and click save.        
+     ![](http://i.imgur.com/VGjlXAA.png)         
+3. Continue naming tags according to your needs.      
+4. Each time text is selected, the drop down menu of tags will open. Select the tag and click "Save".
 
+Note: Make sure to select only the text and not the blank space after the text.      
+     ![](http://i.imgur.com/QsDkpVZ.png)     
+
+The highlighting will appear whenever you are in Highlight Mode. If you toggle out of Highlight mode (from the "File" menu), you will see the text without the highlights.    
+
+***
+
+#### Segmenting the text
+Select "Continuous" from the "Highlight Tools" menu and the text will be segmented according to the highlights.    
+![](http://i.imgur.com/3T23BGr.png)    
+
+To return to the un-segmented text, select "Segmented" from the "Highlights Tools" menu.                  
+
+***
+
+#### Filtering the text              
+Select "Filter" from the "Highlights Tools" menu. You will be given the option to filter the text according to highlights. Unselect the tags that you want to filter out.     
+  
+![](http://i.imgur.com/SPUCj9C.png)           
+
+The text will now appear with only the selected passages.        
+
+![](http://i.imgur.com/vavpVgd.png)         
+
+The segment and filter features can be used together.       
+
+![](http://i.imgur.com/cIXfUi8.png)         
+
+***
 
 
 #### Overview of public source sheets         
