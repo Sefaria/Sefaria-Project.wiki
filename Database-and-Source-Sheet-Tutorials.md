@@ -63,6 +63,10 @@
 [Stopping the collection of assignments](#stopping-the-collection-of-assignments) 
 
 #### Using the Highlighter Feature on a Source Sheet  
+[Entering Highlighting Mode](#entering-highlighting-mode)        
+[Creating Tags and Highlighting Text](#creating-tags-and-highlighting-text)        
+[Segmenting Text](#segmenting-text)         
+[Filtering the Text](#filtering-the-text)
 
 #### Public Source Sheets   
 
@@ -513,6 +517,18 @@ A teacher stops the collection of assignments by clicking on the "Stop Collectin
 A teacher may begin assigning a source sheet again at any time.      
 
 ***
+
+#### Entering highlighting mode          
+After you have added your texts to the source sheet and saved the sheet for the first time, select "Toggle Highlight Mode" from the "File" menu. Notice that it will say "Highlight Mode is On" in the top right-hand corner of your screen.         
+![](http://i.imgur.com/zbYB6UV.png)            
+
+To leave Highlight Mode, click "Toggle Highlight Mode" again from the "File menu.           
+
+***
+
+#### Creating tags and highlighting text           
+
+
 
 #### Overview of public source sheets         
 Click on the [video](https://www.youtube.com/watch?v=IkJTqMkbSEE) to get an overview of public source sheets.      
