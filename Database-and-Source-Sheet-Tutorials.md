@@ -64,8 +64,8 @@
 
 #### Using the Highlighter Feature on a Source Sheet  
 [Entering Highlighting Mode](#entering-highlighting-mode)        
-[Creating Tags and Highlighting Text](#creating-tags-and-highlighting-text)        
-[Segmenting Text](#segmenting-text)         
+[Creating Tags and Highlighting Text](#creating-tags-and-highlighting-text)          
+[Segmenting the Text](#segmenting-the-text)         
 [Filtering the Text](#filtering-the-text)
 
 #### Public Source Sheets   
@@ -541,7 +541,7 @@ The highlighting will appear whenever you are in Highlight Mode. If you toggle o
 
 ***
 
-#### Segmenting the text
+#### Segmenting the text            
 Select "Continuous" from the "Highlight Tools" menu and the text will be segmented according to the highlights.    
 ![](http://i.imgur.com/3T23BGr.png)    
 
