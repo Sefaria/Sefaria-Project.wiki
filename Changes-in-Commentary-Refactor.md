@@ -14,8 +14,8 @@ To this end, some new optional attributes on index records were introduced:
 * `base_text_mapping` - String. Matches a key in sefaria.helper.link.AutoLinkerFactory._class_map. So far, two options exist: "one_to_one" and "many_to_one". (This helps maintain the autolinking feature once afforded commentaries by default. It also makes room to expand and have various algorithms for linking between a dependent text and it's base text/s)
 * `collective_title` - String. Value for a group of index records - Used to contain the former commentator name which was once the primary handle on a commentary. Now used to group many commentaries belonging to a larger corpus. Requires a matching Hebrew `Term`. 
 * `is_cited` - Boolean. By default, only references to texts who's index record has this attribute set to True, will be picked up as a citation in another text referencing them.
-Example:
 
+Example:
 ```
 "title": "Ramban on Genesis"
 "base_text_titles": [
