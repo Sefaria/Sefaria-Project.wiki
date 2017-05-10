@@ -37,7 +37,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * Some [[Annotated Scripts]]
 * A bit about [[testing]]
 * [[Index Records for Simple & Complex Texts]]
-* [[Handling Commentaries]]
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
 * [[Datamining Mesorat HaShas]]
