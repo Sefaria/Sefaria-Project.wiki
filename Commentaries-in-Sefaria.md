@@ -1,3 +1,5 @@
+[[A Bit of History|Handling Commentaries]]
+
 # Changes in Commentary Refactor:
 
 The Sefaria code and database now treat commentaries the same as regular texts. This means that commentary texts have their own individual Index and Version records. 
