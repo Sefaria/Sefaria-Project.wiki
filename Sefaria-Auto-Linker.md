@@ -14,6 +14,7 @@ Place this code on your web page, just before the `</body>` tag.
 	    sefaria.link();
 	</script>
 ```
+You'll want to use https://www.sefaria.org/linker.js on your https pages.
 
 ## Options for embed code
 Options can be passed to the call to `sefaria.link()` that will change the behavior of the plugin
