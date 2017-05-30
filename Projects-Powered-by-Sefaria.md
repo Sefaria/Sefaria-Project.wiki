@@ -1,5 +1,5 @@
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
-* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin)(https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en). 
+* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin). 
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
 * [TorahSummary](http://www.torahsummary.com/)
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
