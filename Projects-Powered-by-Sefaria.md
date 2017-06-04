@@ -12,6 +12,7 @@
 * [Virtual Beit Midrash](http://etzion.org.il/) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Halachipedia](http://halachipedia.com/) - links citations on their site using the [Sefaria Linker](http://www.sefaria.org/linker)
 * [Jewish Interactive](http://jewishinteractive.net/)
+* [Parasha Bytes](https://parashabytes.zemon.name/bytes/) - Explore the foods of the Torah.
 * [Sefaria .NET Framework](https://github.com/orenfromberg/sefariadotnet)
 * [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App including offline access to the full Sefaria Library and to all connections. The Creators of this app have adapted their work together with Sefaria to create [Sefaria's official Android App](https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en).
 * [OnYourWay (with Sefaria)](https://itunes.apple.com/us/app/onyourway-sefaria-wblktk-bdrk/id1031080793?mt=8) - [Currently down from the app store for improvements] iOS app from the creator of the popular OnYourWay including the full Sefaria library. He's also created apps using Sefaria translations specifically for [Tanach](https://itunes.apple.com/us/app/bible-to-go-tn-k-ldrk/id997079965?mt=8), [Mishnah](https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8), and [Daf Yomi](https://itunes.apple.com/us/app/daf-yomi-hdp-hywmy/id981030098?mt=8).
