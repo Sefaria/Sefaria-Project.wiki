@@ -17,3 +17,7 @@
 * [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App including offline access to the full Sefaria Library and to all connections. The Creators of this app have adapted their work together with Sefaria to create [Sefaria's official Android App](https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en).
 * OnYourWay - includes texts and commentaries from Sefaria's library. [Tanach](https://itunes.apple.com/us/app/bible-to-go-tn-k-ldrk/id997079965?mt=8), [Mishnah](https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8), and [Daf Yomi](https://itunes.apple.com/us/app/daf-yomi-hdp-hywmy/id981030098?mt=8).
 * [Yolaroo Library of Jewish Texts, iOS app](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) ([code on GitHub](https://github.com/yolaroo/SefariaiOSv0.1))
+
+Please note: while we make out text, data and code available for others to reuse, the same is not true the name "Sefaria" and our logo, which are under trademark. The reason for is to keep clear whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
+
+![Powered by Sefaria Badge](https://www.sefaria.org/static/img/powered-by-sefaria-badge.png)
