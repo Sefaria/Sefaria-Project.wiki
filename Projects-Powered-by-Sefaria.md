@@ -1,5 +1,6 @@
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
-* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin). 
+* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin).
+* [Alexa Torah Scholar](https://github.com/pzp1997/alexa-torah-scholar) - Ask Amazon Alexa to recite verses and commentary from Tanakh!
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
 * [TorahSummary](http://www.torahsummary.com/)
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
