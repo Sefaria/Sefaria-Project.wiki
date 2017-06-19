@@ -77,19 +77,13 @@ Books that have named sections need to be a complex text. For example, a comment
 
     # create index record
     record = SchemaNode()
-    record.add_title('Baal HaTurim', 'en', primary=True, )
-    record.add_title(u'בעל הטורים', 'he', primary=True, )
-    record.key = 'Baal HaTurim'
+    record.add_primary_titles('Baal HaTurim', u'בעל הטורים')
 
     # add nodes
     for book in books:
         node = JaggedArrayNode()
-        node.add_title(book, 'en', primary=True)
-        node.add_title(hebrew_term(book), 'he', primary=True)
-        node.key = book
-        node.depth = 3
-        node.addressTypes = ['Integer', 'Integer', 'Integer']
-        node.sectionNames = ['Chapter', 'Verse', 'Comment']
+        node.add_primary_titles(book, hebrew_term(book))
+        node.add_structure(['Chapter', 'Verse', 'Comment'])
         record.append(node)
     record.validate()
 
