@@ -110,12 +110,13 @@ There are two ways to search for a text on the database.
 ***
 
 #### Finding connections       
-To find connections on the Sefaria database, you simply click and read. With each click, a side panel will open with a list of connections from within the database.         
+To find connections on the Sefaria database, you simply click and read. With each click, a side panel will open with a list of resources from within the database.         
 
-1. Click on the text and the connection panel will open.       
-    ![](http://i.imgur.com/aonJGpj.png)        
-2. Click on the connection that you are interested in. You may continue clicking on texts which will open new connection panels with a new list of connections.       
-    ![](http://i.imgur.com/2Kp0ABh.png)            
+1. Click on the text and the resource panel will open.       
+    ![](http://i.imgur.com/u8OZHmQ.png)        
+2. Click on the category that you are interested in, then click on the connection that you would like to open. You may continue clicking on texts which will open new resource panels with a lists of connections.       
+           
+    ![](http://i.imgur.com/G84MCEz.png)            
 
 ***
 
