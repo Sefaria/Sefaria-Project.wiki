@@ -121,8 +121,8 @@ To find connections on the Sefaria database, you simply click and read. With eac
 ***
 
 #### Using the dictionary        
-The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the connections panel.      
-![](http://i.imgur.com/LecJ4hq.png)        
+The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the resources panel.      
+![](http://i.imgur.com/HYYpVMs.png)        
 
 ***
  
