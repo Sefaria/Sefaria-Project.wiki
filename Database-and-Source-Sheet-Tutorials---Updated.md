@@ -129,7 +129,7 @@ The database contains a dictionary for Tanakh. To use the dictionary, double cli
 #### Table of Contents      
 The Table of Contents (TOC) contains a wealth of information.     
 To open the TOC for any text, click on the name of the text.       
-![](http://i.imgur.com/VyVqRlL.png)       
+![](http://i.imgur.com/T5v1GoM.png)       
 Navigation of the text is easy from the TOC. Simply click on the chapter number.      
 ![](http://i.imgur.com/PZPiYag.png)       
 
