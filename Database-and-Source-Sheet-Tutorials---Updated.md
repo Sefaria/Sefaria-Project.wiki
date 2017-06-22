@@ -199,23 +199,20 @@ To add a translation:
 ***
 
 #### Comparing texts        
-The "Compare" feature allows the user to place 2 or more texts side-by-side. Each text can scroll up and down independently from the other texts.     
+The "Other Text" feature allows the user to place 2 or more texts side-by-side. Each text can scroll up and down independently from the other texts.     
 To compare texts:        
 
-1. Click on your first text to open the "Connections/Tools" panel.      
-2. Click on "Tools".      
-3. Select "Compare".        
+1. Click on your first text to open the "Resources" panel.      
+2. Click on "Other Text".            
+    ![](http://i.imgur.com/E6cOXHW.png)               
+3. A complete Table of Contents page will open next to your original text. Choose the text that you would like to place next to your text.        
 
-    ![](http://i.imgur.com/zTZiKb2.png)   
-   
-4. A complete Table of Contents page will open next to your original text. Choose the text that you would like to place next to your text.        
-
-    ![](http://i.imgur.com/lCbgsi7.png)       
-5. The two texts will now be displayed side-by-side.   
+    ![](http://i.imgur.com/w3kzQwn.png)       
+4. The two texts will now be displayed side-by-side.   
    
     ![](http://i.imgur.com/MP6T3BJ.png)    
    
-Another text can be added by following the same steps with the second selected text.       
+5. Another text can be added by following the same steps with the second selected text.       
 
 ***
 
