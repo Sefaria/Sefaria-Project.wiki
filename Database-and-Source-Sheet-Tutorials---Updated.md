@@ -149,18 +149,39 @@ The Table of Contents (TOC) contains information about the translation. Click on
 ***
 
 #### Adding notes          
-Users can add notes to the database. Users can opt to make their notes public to the Sefaria community or to keep them private. 
-To add notes:        
-1. Click on the verse or text to open the connections/tools panel.       
-2. Click on "Tools".      
-3. Click on "Add Note".      
-    ![](http://i.imgur.com/AAgGEy9.png)      
-4. Write your note. (1)      
-5. Choose "Public" or "Private". (2)      
-6. Click "Add Note". (3)     
-    ![](http://i.imgur.com/N3kFHLe.png)       
-To read your notes, click "My Notes" from "Tools". (See image above)       
+Users can add private notes to the database. Notes can include links and text. Notes may be added to a source sheet. 
 
+To add notes:        
+1. Click on the verse or text to open the resources panel.       
+2. Click on "Notes".        
+    ![](http://i.imgur.com/EYz4y1v.png)      
+3. Write your note. When adding a URL, use http or https.            
+4. Click "Add Note".        
+    ![](http://i.imgur.com/pjfMtFi.png)      
+5. The note now appears in the resource panel.       
+    ![](http://i.imgur.com/EnwPG8D.png)    
+
+To edit/delete a note:        
+1. Click on “Notes” in the “Resource” panel.        
+    ![](http://i.imgur.com/1GHWvQO.png)          
+2. Hover over the note to reveal the pencil. Click on the pencil.            
+    ![](http://i.imgur.com/Kpj65uU.png)            
+3. Edit the note and click “Save”. Click “Delete Note” if you wish to delete the note.        
+    ![](http://i.imgur.com/7yhmwFQ.png)                 
+
+There are two ways to read your notes:          
+1. Click on the verse. The “Resources” panel will open and “Notes” will indicate that you have a note.            
+2. Click "My Notes" from "Resources". "My Notes" lists all of the notes that you have written, with the newest note on the top. The "My Notes" page helps users find their notes if they don’t remember which verse they attached the note to.              
+
+Adding notes to a source sheet:              
+1. In the resource panel, click on “Notes” and then click on “Go to My Notes”.            
+2. Hover over the note that you would like to add to a sheet.         
+3. Click on “Add to Sheet”.       
+    ![](http://i.imgur.com/GN7x1E7.png)        
+4. Select the sheet that you would like to add the note to or create a new sheet.           
+    ![](http://i.imgur.com/A87jIiY.png)            
+5. Click “Add to Sheet”.
+        
 ***
   
 #### Adding translations      
