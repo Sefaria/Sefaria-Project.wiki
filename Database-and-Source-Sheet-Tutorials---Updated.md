@@ -90,10 +90,14 @@ For an introduction to navigating the database, watch the [video](https://www.yo
 #### Creating a free Sefaria account          
 It is very quick and easy to sign up for a free Sefaria account.                
 
-1. Click "Sign Up" on the homepage.         
-    ![](http://i.imgur.com/wTYXTu4.png)          
-2. Enter an e-mail address and create a password. Check or uncheck the boxes to receive announcements or to receive the educator newsletter.                
-    ![](http://i.imgur.com/fdbcncG.png)         
+1. Click "Sign Up" on the homepage.       
+  
+    ![](http://i.imgur.com/wTYXTu4.png)       
+   
+2. Enter an e-mail address and create a password. Check or uncheck the boxes to receive announcements or to receive the educator newsletter.        
+        
+    ![](http://i.imgur.com/fdbcncG.png)  
+       
 Welcome to Sefaria!          
 
 ***
@@ -102,9 +106,13 @@ Welcome to Sefaria!
 There are two ways to search for a text on the database.        
 
 1. Type the name of the text in any search bar on the site.      
+
     ![](http://i.imgur.com/PvEzEjP.png)       
-2. Click on the three lines to arrive at the library, choose the category, find your book and click on it.       
-    ![](http://i.imgur.com/bStEeGf.png)       
+
+2. Click on the three lines to arrive at the library, choose the category, find your book and click on it. 
+      
+    ![](http://i.imgur.com/bStEeGf.png) 
+      
     ![](http://i.imgur.com/tn5LDIM.png)           
 
 ***
@@ -112,8 +120,10 @@ There are two ways to search for a text on the database.
 #### Finding connections       
 To find connections on the Sefaria database, you simply click and read. With each click, a side panel will open with a list of resources from within the database.         
 
-1. Click on the text and the resource panel will open.       
+1. Click on the text and the resource panel will open. 
+      
     ![](http://i.imgur.com/u8OZHmQ.png)        
+
 2. Click on the category that you are interested in, then click on the connection that you would like to open. You may continue clicking on texts which will open new resource panels with a lists of connections.       
            
     ![](http://i.imgur.com/G84MCEz.png)            
@@ -122,28 +132,35 @@ To find connections on the Sefaria database, you simply click and read. With eac
 
 #### Using the dictionary        
 The database contains a dictionary for Tanakh. To use the dictionary, double click on a word and the dictionary entry will appear at the top of the resources panel.      
+
 ![](http://i.imgur.com/HYYpVMs.png)        
 
 ***
  
 #### Table of Contents      
-The Table of Contents (TOC) contains a wealth of information.     
-To open the TOC for any text, click on the name of the text.       
+The Table of Contents (TOC) contains a wealth of information. 
+    
+To open the TOC for any text, click on the name of the text. 
+      
 ![](http://i.imgur.com/T5v1GoM.png)       
+
 Navigation of the text is easy from the TOC. Simply click on the chapter number.      
+
 ![](http://i.imgur.com/PZPiYag.png)       
 
 ***
 
 #### Using various versions        
 For many texts, Sefaria hosts various versions. Information about the versions is located on the Table of Contents (TOC). Users may also select their desired version from the TOC.        
-Click on "versions" from the TOC and a list of all of the versions will appear. Click on the version that you would like to use. Clicking on "version history" will provide you with additional information about the text.      
+Click on "versions" from the TOC and a list of all of the versions will appear. Click on the version that you would like to use. Clicking on "version history" will provide you with additional information about the text. 
+     
 ![](http://i.imgur.com/9vz0XbT.png)       
 
 ***
 
 #### Finding information about the translation          
-The Table of Contents (TOC) contains information about the translation. Click on the TOC.       
+The Table of Contents (TOC) contains information about the translation. Click on the TOC. 
+      
 ![](http://i.imgur.com/ry6Gf6f.png)         
 
 ***
@@ -152,62 +169,95 @@ The Table of Contents (TOC) contains information about the translation. Click on
 Users can add private notes to the database. Notes can include links and text. Notes may be added to a source sheet. 
 
 To add notes:        
-1. Click on the verse or text to open the resources panel.       
+
+1. Click on the verse or text to open the resources panel.  
+     
 2. Click on "Notes".        
+
     ![](http://i.imgur.com/EYz4y1v.png)      
-3. Write your note. When adding a URL, use http or https.            
+
+3. Write your note. When adding a URL, use http or https. 
+           
 4. Click "Add Note".        
-    ![](http://i.imgur.com/pjfMtFi.png)      
-5. The note now appears in the resource panel.       
+
+    ![](http://i.imgur.com/pjfMtFi.png)    
+  
+5. The note now appears in the resource panel. 
+      
     ![](http://i.imgur.com/EnwPG8D.png)    
 
 To edit/delete a note:        
+
 1. Click on “Notes” in the “Resource” panel.        
+
     ![](http://i.imgur.com/1GHWvQO.png)          
-2. Hover over the note to reveal the pencil. Click on the pencil.            
+
+2. Hover over the note to reveal the pencil. Click on the pencil.  
+          
     ![](http://i.imgur.com/Kpj65uU.png)            
-3. Edit the note and click “Save”. Click “Delete Note” if you wish to delete the note.        
+
+3. Edit the note and click “Save”. Click “Delete Note” if you wish to delete the note.     
+   
     ![](http://i.imgur.com/7yhmwFQ.png)                 
 
 There are two ways to read your notes:          
-1. Click on the verse. The “Resources” panel will open and “Notes” will indicate that you have a note.            
+
+1. Click on the verse. The “Resources” panel will open and “Notes” will indicate that you have a note. 
+           
 2. Click "My Notes" from "Resources". "My Notes" lists all of the notes that you have written, with the newest note on the top. The "My Notes" page helps users find their notes if they don’t remember which verse they attached the note to.              
 
 Adding notes to a source sheet:              
-1. In the resource panel, click on “Notes” and then click on “Go to My Notes”.            
-2. Hover over the note that you would like to add to a sheet.         
+
+1. In the resource panel, click on “Notes” and then click on “Go to My Notes”.  
+          
+2. Hover over the note that you would like to add to a sheet. 
+        
 3. Click on “Add to Sheet”.       
+
     ![](http://i.imgur.com/GN7x1E7.png)        
-4. Select the sheet that you would like to add the note to or create a new sheet.           
+
+4. Select the sheet that you would like to add the note to or create a new sheet.   
+        
     ![](http://i.imgur.com/A87jIiY.png)            
+
 5. Click “Add to Sheet”.
         
 ***
   
 #### Adding translations      
-The Sefaria Community translation is a crowd-source version that is contributed to and edited by the community. Any registered sefaria user can modify this version via Sefaria's desktop mode.      
+The Sefaria Community translation is a crowd-source version that is contributed to and edited by the community. Any registered sefaria user can modify this version via Sefaria's desktop mode. 
+     
 To add a translation:    
 
-1. Click on the text you would like to translate.      
-2. Click on "Tools" in the “Resources” panel.      
+1. Click on the text you would like to translate.     
+ 
+2. Click on "Tools" in the “Resources” panel.
+      
     ![](http://i.imgur.com/ttr8A7C.png)              
 3. Click on "Add Translation".         
+
     ![](http://i.imgur.com/RQRxxsF.png)         
-4. Type your translation and click "Save".       
+4. Type your translation and click "Save".  
+     
     ![](http://i.imgur.com/oWfHTnW.png)        
 
 ***
 
 #### Comparing texts        
 The "Other Text" feature allows the user to place 2 or more texts side-by-side. Each text can scroll up and down independently from the other texts.     
+
 To compare texts:        
 
-1. Click on your first text to open the "Resources" panel.      
-2. Click on "Other Text".            
-    ![](http://i.imgur.com/E6cOXHW.png)               
+1. Click on your first text to open the "Resources" panel. 
+     
+2. Click on "Other Text".        
+    
+    ![](http://i.imgur.com/E6cOXHW.png)     
+          
 3. A complete Table of Contents page will open next to your original text. Choose the text that you would like to place next to your text.        
 
     ![](http://i.imgur.com/w3kzQwn.png)       
+
 4. The two texts will now be displayed side-by-side.   
    
     ![](http://i.imgur.com/MP6T3BJ.png)    
@@ -217,25 +267,29 @@ To compare texts:
 ***
 
 #### Adding connections           
-Users may manually add connections that don't already exist on the database. 
-To add a connection follow these steps:         
+Editors may manually add connections that don't already exist on the database. To add a connection follow these steps:
+        
+1. Select the text, click on it to open the "Resources" panel.        
 
-1. Select the text, click on it and open the "Tools" panel and click "Add Connection".         
-    ![](http://i.imgur.com/cj3dAO1.png)          
+2. Click “Tools” and then “Add Connection”.   
+    
+    ![](http://i.imgur.com/p31Sdgg.png)       
 
-2. You will be prompted to click on "old Sefaria" in order to be redirected to s1.       
-    ![](http://i.imgur.com/sgiuDIe.png)       
+3. A Table of Contents page will open up. Select the text you would like to connect to the first text. Your two texts are now side-by-side.           
 
-3. Click on your text until you see  "+". Click on "+".          
-    ![](http://i.imgur.com/Rhx7bMF.png)          
+    ![](http://i.imgur.com/nDrvV8m.png)          
 
-4. Click "Add Source".       
-    ![](http://i.imgur.com/GOwx2fW.png)      
+4. Click on the second text. A third panel will open. Click “Tools”  
+    
+    ![](http://i.imgur.com/C8z74k8.png)      
 
-5. Follow the prompts to add the source that you would like to connect to the text.       
-    ![](http://i.imgur.com/QJUbGdn.png)        
+5. Click “Add Connection”. You will now see that your two texts will be connected.   
+     
+    ![](http://i.imgur.com/0oze8h0.png)        
+    
+6. Select your type of connection and “Add Connection”.           
 
-When you have finished adding the connection, return to s2 by clicking on www.sefaria.org/s2.        
+    ![](http://i.imgur.com/pSiCYju.png)             
 
 ***
 
