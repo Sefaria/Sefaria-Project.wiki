@@ -189,11 +189,12 @@ The Sefaria Community translation is a crowd-source version that is contributed 
 To add a translation:    
 
 1. Click on the text you would like to translate.      
-2. Click on "Tools".      
+2. Click on "Tools" in the “Resources” panel.      
+    ![](http://i.imgur.com/ttr8A7C.png)              
 3. Click on "Add Translation".         
-    ![](http://i.imgur.com/pvykgxr.png)         
+    ![](http://i.imgur.com/RQRxxsF.png)         
 4. Type your translation and click "Save".       
-    ![](http://i.imgur.com/LgPx5x4.png)        
+    ![](http://i.imgur.com/oWfHTnW.png)        
 
 ***
 
