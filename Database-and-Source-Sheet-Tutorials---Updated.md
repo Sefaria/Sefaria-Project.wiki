@@ -184,7 +184,7 @@ To add notes:
   
 5. The note now appears in the resource panel. 
       
-    ![](http://i.imgur.com/EnwPG8D.png)    
+    ![](http://i.imgur.com/xry9u88.png)    
 
 To edit/delete a note:        
 
