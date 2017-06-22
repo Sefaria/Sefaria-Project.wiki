@@ -340,13 +340,21 @@ After the initial save, the source sheet will save automatically.
 
 #### Adding a source from the database    
   
-1. From the database, select the text that you would like to add.      
-2. Click "Tools" to open the tool panel.
-    ![](http://i.imgur.com/YyBfV3h.png)
-3. Click "Add to Source Sheet".
-    ![](http://i.imgur.com/FoBUk63.png)
-4. Create a new source sheet or select an existing source sheet to copy to.
-    ![](http://i.imgur.com/sk2OBCF.png)      
+1. From the database, select the text that you would like to add.  
+    
+2. Click "Sheets" on the “Resources” panel. 
+
+    ![](http://i.imgur.com/LdOcNtU.png)
+
+3. At the top of the panel is the area for adding the text to one of your existing source sheets or to a new sheet that you create. Select the sheet and click “Add to Sheet”.
+             
+    ![](http://i.imgur.com/zFfpqow.png)          
+
+    ![](http://i.imgur.com/ckEIDUh.png)         
+
+4. The bottom of the panel lists all of the public source sheets that use the selected text. Your source sheets, whether public or private, are listed on the top followed by all of the public source sheets listed in descending order by the number of views. The lock icon indicates that your source sheet is private. The eye icon indicates a public source sheet. The number listed is the number of views.   
+
+    ![](http://i.imgur.com/hjAp46B.png)      
 
 ***      
 
