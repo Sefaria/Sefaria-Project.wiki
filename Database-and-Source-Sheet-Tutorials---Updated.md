@@ -267,7 +267,9 @@ To compare texts:
 ***
 
 #### Adding connections           
-Editors may manually add connections that don't already exist on the database. To add a connection follow these steps:
+Editors may manually add connections that don't already exist on the database. Please contact us at hello@sefaria.org if you would like to be an editor.          
+
+To add a connection follow these steps:
         
 1. Select the text, click on it to open the "Resources" panel.        
 
