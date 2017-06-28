@@ -32,6 +32,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Getting Started as a Sefaria Developer]]
 * [[API Documentation]]
 * [[Text References]]
+* [The Structure of a Book in Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/The-Structure-of-a-Book-in-Sefaria)
 * The [[Command Line Interface]]
 * [Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * Some [[Annotated Scripts]]
