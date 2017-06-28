@@ -47,4 +47,25 @@ Formatting text is relatively straightforward. One must only wrap the text that 
 ### Footnotes
 Footnotes contain two parts - a marker (usually a number) and text. Footnotes can be added to text using a \<sup> tag and an \<i class="footnote> tag for the marker and text respectively. An example of a segment with a footnote:
 
-Lorem ipsum dolor sit amet, \<sup>1\</sup>\<i class="footnote>The text inside the footnote\</i>consectetur adipiscing elit.  
+Lorem ipsum dolor sit amet, \<sup>1\</sup>\<i class="footnote>The text inside the footnote\</i>consectetur adipiscing elit.
+
+### Inline Reference
+Sometime a commentary will refer to a specific word or phrase within another text, but will not quote such a text. In printed books, a marker similar to a footnote can be found. Placing an entire commentary inside the parent text as we did with footnotes is not acceptable. In such a case, we display a small marker within the segment that will become apparent to the user when a commentary that requires such a reference is selected in the sidebar.
+
+Creating such a reference requires data to exist not only within the text segment, but also on the link between the commentator and the parent text. The parent segment will contain an \<i> tag with the css properties `data-commentator` and `data-order`. `data-commentator` must match the index title of the commentator exactly, and `data-order` will usually match the segment number of the linked comment (the exception to this rule is when individual comments are so long that they have their own internal structure - in such cases the section number can be used). In addition an optional `data-label` can be added - this is an all purpose override of any display logic - whatever this is set to is what will be displayed.
+
+The link object requires the field `inline_reference`. The value of `inline_reference` will be a dictionary with keys `data-commentator`, `data-order` and `data-label`(optional) whose values will be identical to what was set in the \<i> tag in the parent segment.
+
+Parent segment:
+Lorem ipsum \<i "data-commentator=Child" "data-order=1">\</i>consectetur adipiscing elit.
+
+Link Object:
+
+    {
+        'refs': ['Parent 1:1', 'Child 1:1'],
+        'type': 'commentary',
+        'inline_reference': {
+            'data-commentator': "Child",
+            'data-order': 1
+        }
+    }
