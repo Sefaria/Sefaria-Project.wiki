@@ -35,3 +35,16 @@ The first item below the root is itself an array which represents the first chap
 
 ### Sections and Segments
 In Sefaria, we refer to the strings at the bottom of the JaggedArray as **segments**. The arrays that contain those strings are called **sections**. In general, segments reflect the maximum resolution that we are capable of reaching in a given text - one cannot directly reference a part of a segment.
+
+## Going Below the Segment level
+On occasion it becomes necessary to convey information about a specific word or location within a segment. A common example is text formatting - the structure we outlined so far does not allow for any method of telegraphing that some words need to be formatted in one way or another.
+
+A common solution is to use html/xml tags within a segment. A major drawback of this is that such data is version specific. Unfortunately, this is the best method we currently have for including sub-segment level data.
+
+### Text Formatting
+Formatting text is relatively straightforward. One must only wrap the text that is to be formatted in an appropriate html tag. So, if I wish to mark a word as bold, I would simply wrap it in a \<b> tag. This is commonly used in commentaries that start off with a quote from the text they are commenting on (דיבור המתחיל).
+
+### Footnotes
+Footnotes contain two parts - a marker (usually a number) and text. Footnotes can be added to text using a \<sup> tag and an \<i class="footnote> tag for the marker and text respectively. An example of a segment with a footnote:
+
+Lorem ipsum dolor sit amet, \<sup>1\</sup>\<i class="footnote>The text inside the footnote\</i>consectetur adipiscing elit.  
