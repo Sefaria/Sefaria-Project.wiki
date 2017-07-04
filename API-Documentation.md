@@ -252,7 +252,7 @@ Posts an index record in the new format.  See [[Index Records for Simple & Compl
 
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
-##POST /api/texts/:ref
+## POST /api/texts/:ref
 Posts the text named by ref. ref must name a text already known to Sefaria. When posting a new text, add a new index record first, either manually on the site or programatically as described above. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
 
 **versionTitle**
