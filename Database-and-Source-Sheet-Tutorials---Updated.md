@@ -96,7 +96,7 @@ It is very quick and easy to sign up for a free Sefaria account.
    
 2. Enter an e-mail address and create a password. Check or uncheck the boxes to receive announcements or to receive the educator newsletter.        
         
-    ![](http://i.imgur.com/fdbcncG.png)  
+    ![](http://i.imgur.com/ECnjxOa.png)  
        
 Welcome to Sefaria!          
 
