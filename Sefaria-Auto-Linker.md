@@ -9,7 +9,7 @@ You can get browser bookmarklets [here](http://www.sefaria.org/linker)
 ## Embed Code
 Place this code on your web page, just before the `</body>` tag. 
 ```
-	<script type="text/javascript" charset="utf-8" src="http://sefaria.org/linker.js"></script>
+	<script type="text/javascript" charset="utf-8" src="https://sefaria.org/linker.js"></script>
 	<script>
 	    sefaria.link();
 	</script>
