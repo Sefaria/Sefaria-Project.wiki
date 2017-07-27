@@ -746,9 +746,7 @@ To make your source sheet public, click on "Share" in the top right corner and s
 #### Viewing sheets saved to a group    
 
 1. Select “Groups” from the account page.      
-
 2. Click on the name of the group that you would like to view.       
-
 3. Source sheets saved to that group will be listed.
          
          
