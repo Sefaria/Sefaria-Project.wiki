@@ -82,7 +82,8 @@
 #### Groups
 
 [Creating a group](#creating-a-group)         
-[Saving a source sheet to a group](#saving-a-source-sheet-to-a-group)  
+[Saving a source sheet to a group](#saving-a-source-sheet-to-a-group)      
+[Viewing sheets saved to a group](#viewing-sheets-saved-to-a-group)
 
 #### Overview of the database           
 Sefaria's database provides the user with a wide range of digitized Jewish texts. In fact, our library is continually growing! Digitized texts allow for learning opportunities that have never been possible before.
@@ -726,7 +727,30 @@ To make your source sheet public, click on "Share" in the top right corner and s
          
 4. Invite people to the group. Click on "Members" and send invitations by entering email addresses. Use the email address connected to the Sefaria account.       
             
-![](http://i.imgur.com/Uc4o87a.png)                    
+![](http://i.imgur.com/Uc4o87a.png)          
+
+***       
+
+#### Saving a source sheet to a group         
+
+1. Click the “Share” button on the top right corner of the source sheet.       
+
+2. Select the group that you would like to share the sheet with.       
+
+![](http://i.imgur.com/v0NhVml.png)        
+
+3. You may also set additional privacy choices (add, edit) by using the drop-down menu.       
+
+***
+
+#### Viewing sheets saved to a group    
+
+1. Select “Groups” from the account page.      
+
+2. Click on the name of the group that you would like to view.       
+
+3. Source sheets saved to that group will be listed.
+         
          
 
 
