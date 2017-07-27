@@ -77,7 +77,12 @@
 [Copying a public source sheet](#copying-a-public-source-sheet)     
 [Tagging a source sheet](#tagging-a-source-sheet)    
 [Making your source sheet public](#making-your-source-sheet-public)      
-[“Liking” a source sheet](#liking-a-source-sheet)    
+[“Liking” a source sheet](#liking-a-source-sheet)     
+
+#### Groups
+
+[Creating a group](#creating-a-group)         
+[Saving a source sheet to a group](#saving-a-source-sheet-to-a-group)  
 
 #### Overview of the database           
 Sefaria's database provides the user with a wide range of digitized Jewish texts. In fact, our library is continually growing! Digitized texts allow for learning opportunities that have never been possible before.
@@ -702,7 +707,20 @@ To make your source sheet public, click on "Share" in the top right corner and s
 
 #### Liking a source sheet         
 "Like" a source sheet by clicking "Like" on any source sheet.           
-![](http://i.imgur.com/q7uabjl.png)
+![](http://i.imgur.com/q7uabjl.png)           
+
+***
+
+#### Creating a group
+1. Select “Groups” from the account page.      
+![](http://i.imgur.com/EEC6W1D.png) 
+2. Click “Create a Group”.   
+![](http://i.imgur.com/3bErASM.png)         
+3. Fill out the form.          
+![](http://i.imgur.com/7CNARZq.png)         
+4. Invite people to the group. Click on "Members" and send invitations by entering email addresses. Use the email address connected to the Sefaria account.             
+![](http://i.imgur.com/Uc4o87a.png)                    
+         
 
 
 
