@@ -712,13 +712,20 @@ To make your source sheet public, click on "Share" in the top right corner and s
 ***
 
 #### Creating a group
-1. Select “Groups” from the account page.      
-![](http://i.imgur.com/EEC6W1D.png) 
-2. Click “Create a Group”.   
-![](http://i.imgur.com/3bErASM.png)         
-3. Fill out the form.          
-![](http://i.imgur.com/7CNARZq.png)         
-4. Invite people to the group. Click on "Members" and send invitations by entering email addresses. Use the email address connected to the Sefaria account.             
+1. Select “Groups” from the account page.     
+   
+![](http://i.imgur.com/EEC6W1D.png)    
+
+2. Click “Create a Group”.      
+
+![](http://i.imgur.com/3bErASM.png)     
+       
+3. Fill out the form.             
+
+![](http://i.imgur.com/7CNARZq.png)     
+         
+4. Invite people to the group. Click on "Members" and send invitations by entering email addresses. Use the email address connected to the Sefaria account.       
+            
 ![](http://i.imgur.com/Uc4o87a.png)                    
          
 
