@@ -9,6 +9,10 @@ Category objects require two attributes:
 * `titles`: a titles block, identical to other title blocks - for Index records or Terms 
 * `path`: a list of primary titles of categories that form the path of ancestors to this one.  The current category's title is included in the path.
 
+Optionally, they can have:
+* `enDesc`: An English language description
+* `heDesc`: A Hebrew language description
+
 ## The Category API
 A new API exists as `api/category`.  It accepts POST requests to create new categories, and GET requests to look up categories.  
 
