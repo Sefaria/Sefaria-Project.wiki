@@ -10,10 +10,10 @@ It is also possible to GET an index from `/api/v2/index/:title` - records return
 
 See [[API Documentation]] for details. 
 
-#Structure of an Index record
+# Structure of an Index record
 ## Required Attributes
 * `schema` (dict) - Storage format and primary addressing scheme of the text. See [Index Schemas](#index-schemas).
-* `categories` (array of strings) - List of categories that the text is kept in, starting with the top level category
+* `categories` (array of strings) - List of categories that the text is kept in, starting with the top level category.  Note that the category must already exist before posting an Index to the category.  See [[Categories as first class objects]].
 * `title` (string) - Identifying string for the Index record.  It's value must be identical to the 'key' field of the root schema node and the primary title of the root schema node.
 
 ## Optional Attributes
