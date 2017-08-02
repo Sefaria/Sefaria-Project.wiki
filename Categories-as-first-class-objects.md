@@ -9,7 +9,7 @@ Category objects require two attributes:
 * `titles`: a titles block, identical to other title blocks - for Index records or Terms 
 * `path`: a list of primary titles of categories that form the path of ancestors to this one.  The current category's title is included in the path.
 
-Another required attribute `lastPath` is derived from the `path` attribute.  It is used internally, and doesn't need to be specified on object creation.
+`lastPath` is another required attribute, but is derived from the `path` attribute, and doesn't need to be specified on object creation.
 
 Optionally, they can have:
 * `enDesc`: An English language description
