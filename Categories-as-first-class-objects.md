@@ -1,4 +1,4 @@
-In August 2017, we started treating Categories as first class objects.  Previously, the category tree implied by categories on Index records.  
+In August 2017, we started treating Categories as first class objects.  Previously, the category tree was implied by categories on Index records.  
 
 The Category object is defined in `sefaria/model/Category.py`, along with the OO table of contents tree.
 
