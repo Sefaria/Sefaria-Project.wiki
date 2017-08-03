@@ -1,9 +1,21 @@
+### Can I reuse a text I found on Sefaria for my project?
+Most of the time yes, but you need'll to check the particulars text's license or copyright status to see if there are any requirements, restrictions or exceptions. For any text you find, click on it's title in the header to view its Table of Contents page. From there, you can click on the "Versions" tab to see information for all the available versions of this text.
+
+Below each version's name there will always be a link to the source where Sefaria acquired this text. For most texts, you'll also see a Creative Commons license, a notice that the text is "Public Domain", or a copyright notice.
+
+Pubic domain texts can be reused without restriction. Texts with a Creative Commons license may carry requirements to give attribution, share derived work or limit usage in commercial contexts. Click on the CC license you see to learn about its requirements or restrictions. Please note that most of the time, if a text requires attribution, this means giving credit to the original source of the text, not to Sefaria. 
+
+If a text includes a copyright notice, you may not reuse the text without permission from the copyright holder.
+
+If no license or "Pubic Domain" notice is listed, it means Sefaria has not verified the copyright status of a text. In that case it is up to you to look in to the texts source link and determine for yourself if the the text is reusable for your purposes. 
+
 ### What licenses does Sefaria allow?
-Sefaria only want to include text which is open for reuse and sharing. Right now we try to restrict our texts to the following licenses:
+Sefaria only wants to include text which is open for reuse and sharing. Right now we try to restrict our texts to the following licenses:
 * [Public Domain](https://en.wikipedia.org/wiki/Public_domain)
 * [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
 * [CC-BY](http://creativecommons.org/licenses/by/4.0/)
-* [CC-BY-SA](creativecommons.org/licenses/by-sa/4.0/)
+* [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
+* [CC-BY-NC](https://creativecommons.org/licenses/by-nc/4.0/) (note: we only allow texts with this more restrictive license on a case by case basis). 
 
 ### I have book in my hands, can I copy from it?
 It depends. In order to copy the content, the book's copyright must have expired. The rules surrounding this are too numerous to list here, but the Cornell University Copyright center has an [excellent list of all the relevant rules](http://copyright.cornell.edu/resources/publicdomain.cfm) which should help you to determine the copyright status of your work.
