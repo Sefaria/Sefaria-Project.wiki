@@ -9,6 +9,9 @@ If a text includes a copyright notice, you may not reuse the text without permis
 
 If no license or "Pubic Domain" notice is listed, it means Sefaria has not verified the copyright status of a text. In that case it is up to you to look into the text's source link and determine for yourself if the text is reusable for your purposes. 
 
+### How do I get a copy of a text?
+On the text's Table of Contents (see above for how to find that), there is a download button, on the bottom of the page.  Choose which version of the text you want, and the format, and click Download. 
+
 ### What licenses does Sefaria allow?
 Sefaria only wants to include text which is open for reuse and sharing. Right now we try to restrict our texts to the following licenses:
 * [Public Domain](https://en.wikipedia.org/wiki/Public_domain)
