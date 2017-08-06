@@ -17,7 +17,7 @@ Sefaria only wants to include text which is open for reuse and sharing. Right no
 * [CC-BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
 * [CC-BY-NC](https://creativecommons.org/licenses/by-nc/4.0/) (note: we only allow texts with this more restrictive license on a case by case basis). 
 
-### I have book in my hands, can I copy from it?
+### I have a book in my hands, can I copy from it?
 It depends. In order to copy the content, the book's copyright must have expired. The rules surrounding this are too numerous to list here, but the Cornell University Copyright Center has an [excellent list of all the relevant rules](http://copyright.cornell.edu/resources/publicdomain.cfm) which should help you to determine the copyright status of your work.
 
 ### I found this text for free on the Internet, so I can copy it, right?
