@@ -2,12 +2,14 @@ In August 2017, we started treating Categories as first class objects.  Previous
 
 The Category object is defined in `sefaria/model/Category.py`, along with the OO table of contents tree.
 
-From now on, when an Index record is posted, the category that it is in must exist.  If the category does not exist, then the Index save will fail with a `InputError` Exception, and an Index post will return an JSON object with an `error` as its only key.   
+From now on, when an Index record is posted, the category that it is in must exist.  If the category does not exist, then the Index save will fail with a `InputError` Exception, and an Index post will return a JSON object with an `error` as its only key.   
  
 ## Structure of the object
-Category objects require two attributes:
-* `titles`: a titles block, identical to other title blocks - for Index records or Terms 
+Category objects require `path`:
 * `path`: a list of primary titles of categories that form the path of ancestors to this one.  The current category's title is included in the path.
+And either `titles` or `sharedTitle`:
+* `titles`: a titles block, identical to other title blocks - for Index records or Terms 
+* `sharedTitle`: a string key for an existing `Term` object.
 
 `lastPath` is another required attribute, but is derived from the `path` attribute, and doesn't need to be specified on object creation.
 
