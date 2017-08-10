@@ -7,6 +7,7 @@ From now on, when an Index record is posted, the category that it is in must exi
 ## Structure of the object
 Category objects require `path`:
 * `path`: a list of primary titles of categories that form the path of ancestors to this one.  The current category's title is included in the path.
+
 And either `titles` or `sharedTitle`:
 * `titles`: a titles block, identical to other title blocks - for Index records or Terms 
 * `sharedTitle`: a string key for an existing `Term` object.
