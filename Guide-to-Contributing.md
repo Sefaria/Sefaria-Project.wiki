@@ -18,7 +18,9 @@ We want to hear your questions, ideas, feedback and concerns.
 * Ask [@SefariaProject](https://twitter.com/sefariaproject)
 
 ## 1. Add Connections
-[ [Video Tutorial] ](https://www.youtube.com/watch?v=Epx-Ou2O_2M) Our tradition is full of connections between texts. We want to make a complete list of these connections in a form that a computer can understand. Any time Sefaria knows about connected texts, it shows a portion of the connected text on the right hand side of the screen.
+[Video Tutorial](https://www.youtube.com/watch?v=Epx-Ou2O_2M) 
+
+Our tradition is full of connections between texts. We want to make a complete list of these connections in a form that a computer can understand. Any time Sefaria knows about connected texts, it shows a portion of the connected text on the right hand side of the screen.
 
 You may be able to look up connections in resources like the Torah Temimah, or you may find a citation in a place like Wikisource and simply need to enter it.
 
@@ -32,14 +34,13 @@ There are many types of connections we're looking for:
 * Related Passage: Two texts are related or parallel in a way worth comparing.
 
 ### How to add connections:
-1. Open a text you want to add a connection to.
-1. Click the segment of text to connect then click Add Source in the (+) menu that appears next to the highlighted text.
-1. Enter a specific citation for the text to connect to. Sefaria will guide you as you type to make sure it gets the information is needs in a form it can understand.
-1. If Sefaria doesn't have the text you want to connect, you'll need to add it first (see below). You won't have to enter the whole thing, only the part you want to connect.
+[[Database and Source Sheet Tutorials#adding-connections]]
 
 
 ## 2. Add Texts
-[ [Video Tutorial] ](https://www.youtube.com/watch?v=R4h439Iyk-o)Our goal is to include in Sefaria all of the primary texts of the Jewish tradition. This means Tanach, Midrash, Mishnah, Gemara, Meforshim, Halacha, Kabalah, Chasidut, Machsheva, Musar and more.
+[Video Tutorial](https://www.youtube.com/watch?v=R4h439Iyk-o) 
+
+Our goal is to include in Sefaria all of the primary texts of the Jewish tradition. This means Tanach, Midrash, Mishnah, Gemara, Meforshim, Halacha, Kabalah, Chasidut, Machsheva, Musar and more.
 
 Some texts can be just be copy-and-pasted from other websites. Other texts will need to be transcribed from a book. Sefaria is built to support fragments, so you don't have do everything at once or start at the beginning. Each small piece by itself is a step closer.
 
@@ -71,7 +72,9 @@ Until we have a perfect OCR system in place, picking up a book and transcribing 
 Please note: even though the vast majority of classical Jewish texts are already in the public domain, a translation of a public domain work is legally a new work, and subject to copyright. Translations created after 1923 are most likely under copyright (though see this summary of Copyright Terms for various exceptions) and copyrighted works cannot be included in Sefaria without a license.
 
 ## 3. Correct Errors
-[ [Video Tutorial] ](https://www.youtube.com/watch?v=Go8uJJ9_6ug) If you see an error in Sefaria, please don't stand idly by! The more people who feel a responsibility to improve Sefaria's quality, the better it will get. Click Edit Text in the About Text menu to fix any problems you see and know how to correct. If you see strangely missing or badly segmented or aligned text, please check the text against its source link. Sometimes texts that are imported automatically to Sefaria get confused by unusual formatting and need to be hand corrected. You can adjust the way a text is broken up into segments by pressing enter or delete in the text editing box.
+[Video Tutorial](https://www.youtube.com/watch?v=Go8uJJ9_6ug) 
+
+If you see an error in Sefaria, please don't stand idly by! The more people who feel a responsibility to improve Sefaria's quality, the better it will get. Click Edit Text in the About Text menu to fix any problems you see and know how to correct. If you see strangely missing or badly segmented or aligned text, please check the text against its source link. Sometimes texts that are imported automatically to Sefaria get confused by unusual formatting and need to be hand corrected. You can adjust the way a text is broken up into segments by pressing enter or delete in the text editing box.
 
 If you see a connection that is not connected to the correct text, click it to expand it then click the edit connection link at the bottom. You can update the citation so that it points to the correct place.
 
@@ -80,17 +83,10 @@ If you see a citation in a text that is not being recognized by Sefaria, it help
 If you recognize a problem but don't know how to fix it, please report it to the Sefaria Forum.
 
 ## 4. Translate Texts
-[ [Video Tutorial] ](https://www.youtube.com/watch?v=Epx-Ou2O_2M) If you're comfortable translating Hebrew, creating new translations of classic texts and offering them to the world is an incredibly impactful way to share talents. There's a huge opportunity here, because so much of the basics have yet to be started. Search online and you'll find dozens of translations of Rashi on Tanach; but what about Rambam, Ibn Ezra or Sforno?
+[Video Tutorial](https://www.youtube.com/watch?v=Epx-Ou2O_2M) 
 
-Following the success of sites like Wikipedia and Wikisorce, Sefaria is adopting a collaborative approach. Anyone may start a new translation, and anyone else may step in to suggest improvements. As we grow we'll design systems for contributors to more thoroughly vet and approve new translations.
+If you're comfortable translating Hebrew, creating new translations of classic texts and offering them to the world is an incredibly impactful way to share talents. There's a huge opportunity here, because so much of the basics have yet to be started. Search online and you'll find dozens of translations of Rashi on Tanach; but what about Rambam, Ibn Ezra or Sforno?
 
-For texts that we have in their original, Sefaria offers a simple side by side tool for making new translations.
+Following the success of sites like Wikipedia and Wikisource, Sefaria is adopting a collaborative approach. Anyone may start a new translation, and anyone else may step in to suggest improvements. As we grow we'll design systems for contributors to more thoroughly vet and approve new translations.
 
-### How to add new translations:
-1. Open the Hebrew or Aramaic of a text you want translate.
-1. Open the About Text panel then select Add Translation +.
-1. Enter your translation in the large box.
-1. Keep your translation aligned with the original by using the enter and delete keys to separate segments of text.
-1. If you're copying an existing translation, be sure to include the Version Title and Source as described above.
-
-If you'd like to add translations in languages other than English, please see [[Adding Non-English Translations]].
+For texts that we have in their original, Sefaria offers a simple side by side tool for making new translations. See [[Database and Source Sheet Tutorials#adding-translations]] for a tutorial.
