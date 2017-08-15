@@ -3,11 +3,11 @@ Most of the time yes, but you'll need to check the particular text's license or 
 
 Below each version's name there will always be a link to the source where Sefaria acquired this text. For most texts, you'll also see a Creative Commons license, a notice that the text is "Public Domain", or a copyright notice.
 
-Pubic domain texts can be reused without restriction. Texts with a Creative Commons license may carry requirements to give attribution, share derived work or limit usage in commercial contexts. Click on the CC license you see to learn about its requirements or restrictions. Please note that most of the time, if a text requires attribution, this means giving credit to the original source of the text, not to Sefaria. 
+Public domain texts can be reused without restriction. Texts with a Creative Commons license may carry requirements to give attribution, share derived work or limit usage in commercial contexts. Click on the CC license you see to learn about its requirements or restrictions. Please note that most of the time, if a text requires attribution, this means giving credit to the original source of the text, not to Sefaria. 
 
 If a text includes a copyright notice, you may not reuse the text without permission from the copyright holder.
 
-If no license or "Pubic Domain" notice is listed, it means Sefaria has not verified the copyright status of a text. In that case it is up to you to look into the text's source link and determine for yourself if the text is reusable for your purposes. 
+If no license or "Public Domain" notice is listed, it means Sefaria has not verified the copyright status of a text. In that case it is up to you to look into the text's source link and determine for yourself if the text is reusable for your purposes. 
 
 ### How can I get a copy of a text?
 On the text's Table of Contents (see above for how to find that), there is a download button, on the bottom of the page.  Choose which version of the text you want, and the format, and click Download. 
