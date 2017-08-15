@@ -22,7 +22,7 @@ Any textual content which a user may edit supports a subset of HTML tags which i
 - `tags` - an array of strings each representing a tag which applies to the sheet. 
 - `group` - a string naming the Sefaria group to which a sheet belongs. Only members of a given group may set this field to that group name.
 - `attribution` - [optional] HTML that stands in place of the authorship line of the sheet. Without this field, sheets include the line "Source Sheet by X" where X is the name and a link to the profile of the sheet owner. 
-- `promptedToPublish`- an ISO timestamp representing the date when a user was prompted to publish the sheet. For sheets created external to Sefaria, setting this field to any time in the past will prevent future prompts on non-pubic sheets.  
+- `promptedToPublish`- an ISO timestamp representing the date when a user was prompted to publish the sheet. For sheets created external to Sefaria, setting this field to any time in the past will prevent future prompts on non-public sheets.  
 
 ## Sources
 
