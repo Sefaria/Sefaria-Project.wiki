@@ -12,7 +12,9 @@ And either `titles` or `sharedTitle`:
 * `titles`: a titles block, identical to other title blocks - for Index records or Terms 
 * `sharedTitle`: a string key for an existing `Term` object.
 
-`lastPath` is another required attribute, but is derived from the `path` attribute, and doesn't need to be specified on object creation.
+Derived Attributes:
+* `lastPath` is derived from the `path` attribute, and doesn't need to be specified on object creation.
+* `depth` is derived from the `path` attribute, and doesn't need to be specified on object creation.
 
 Optionally, they can have:
 * `enDesc`: An English language description
