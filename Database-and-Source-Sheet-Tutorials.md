@@ -1,7 +1,9 @@
 #### Database       
 [Overview of the database](#overview-of-the-database)          
 [Creating a free Sefaria account](#creating-a-free-sefaria-account)                
-[Searching for a text](#searching-for-a-text)      
+[Searching for a text](#searching-for-a-text)                             
+[Understanding the search bar](#understanding-the-search-bar)                     
+[Filtering search results](#filtering-search-results)     
 [Finding connections](#finding-connections)        
 [Using the dictionary](#using-the-dictionary)      
 [Table of Contents](#table-of-contents)      
@@ -122,6 +124,50 @@ There are two ways to search for a text on the database.
     ![](http://i.imgur.com/tn5LDIM.png)           
 
 ***
+
+#### Understanding the search bar         
+1. The search bar is bilingual. Begin typing in Hebrew or English and a drop-down menu of suggestions will appear. Or, skip the drop-down menu entirely and click “enter” after typing the word. Clicking on the א opens the Hebrew keyboard.             
+
+     ![](http://i.imgur.com/M86B4W1.png)          
+
+2. Sefaria’s drop-down search menu recognizes variant spellings. Search can handle misspellings and various approaches to transliteration. Begin typing and look for your text in the drop-down menu. 
+           
+     ![](http://i.imgur.com/62cob6M.png)          
+
+3. Search for authors of texts. Enter a name to see an author's page with a biography and linked list of their works in Sefaria's library.      
+
+     ![](http://i.imgur.com/TAhTpo1.png)           
+
+4. Search for  source sheet authors. Enter a name in the search bar and click on “sheets”.  The search will result in a linked list of the author’s public source sheets.                 
+
+     ![](http://i.imgur.com/0aEROFp.png)  
+           
+5. Search by words or concepts. Enter a word or concept that you are looking for in a text or source sheet. Toggle between “Texts” and “Sheets” to see the results.         
+
+     ![](http://i.imgur.com/dZlpGSt.png)              
+
+***
+
+#### Filtering search results                
+1. After a search term has been entered, the results will be divided by “Texts” and “Sheets”. (See above) Click on a text from the list to open the text in the database.              
+
+2. Searches can be filtered. Click on “Filter” and check the boxes that you’re interested in. Only the selected texts will be listed in the search.                 
+
+     ![](http://i.imgur.com/RTPHoqz.png)          
+
+3. Exact search and broad search - Clicking on “Exact search” changes your search from a broad search to an exact search. In both English and Hebrew searches, exact search searches for words in the same order in which you typed them. Broad search will find the words in any order (even not next to each other). In Hebrew searches, broad search will search for word variants (מלא/חסר, with/without prefixes, shorashim) while exact searches find exact matches with whatever words you entered.             
+
+     ![](http://i.imgur.com/Hq75fcB.png)           
+
+4. Searches can be sorted. There are two sorting options, relevance and chronological. Relevance ranks the results by the number of times that the text is mentioned in other texts. Highly mentioned texts, such as Tanakh sources, will be listed higher when you sort by relevance than texts that aren’t quoted often, such as Tanakh commentaries. A chronological sort returns results in an order based on when the book was published.                 
+
+     ![](http://i.imgur.com/7pqhaTx.png)          
+
+5. Click “Sheets” to view all of the public source sheets that match your search.             
+
+     ![](http://i.imgur.com/rxW5BsI.png)           
+
+***             
 
 #### Finding connections       
 To find connections on the Sefaria database, you simply click and read. With each click, a side panel will open with a list of resources from within the database.         
