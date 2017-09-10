@@ -319,7 +319,7 @@ To compare texts:
 ***
 
 #### Adding connections           
-Editors may manually add connections that don't already exist on the database. Please contact us at hello@sefaria.org if you would like to be an editor.          
+You can may manually add connections that don't already exist in the database.          
 
 To add a connection follow these steps:
         
