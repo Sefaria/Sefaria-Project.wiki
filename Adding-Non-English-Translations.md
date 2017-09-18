@@ -2,7 +2,7 @@
 
 For simplicity of design, Sefaria began with only supporting translations in English. Some features of the platform still need to be developed to properly handle a multiplicity of languages.
 
-In practice, however, our users our eager to expand beyond English and we have seen contributors productively adding non-English translations even though the system isn't fully ready for them.
+In practice, however, our users are eager to expand beyond English and we have seen contributors productively adding non-English translations even though the system isn't fully ready for them.
 
 We're now open to receiving translations in any language, but for the time being we have a few special requests for non-English translators:
 
