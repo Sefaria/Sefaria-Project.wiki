@@ -39,5 +39,5 @@ _this is a work in progress_
 1. Use ARIA: If you’re stuck with markup that you can’t change easily or really need to display it differently add the tags in. We’ve now tried to bake as many of these as possible into our existing React Components where we’ve already deployed them, (e.g.: https://github.com/Sefaria/Sefaria-Project/blob/master/static/js/Misc.jsx#L144) and we will be deploying these as we move forward but the general principle is to just tack on a role and and an aria-tag where appropriate. e.g.:
 
    * Headings -- if you can’t use `h1-h6`:
-      * `<p class="heading1" __role="heading"__ __aria-level="1"__>Fake Level Heading 1</p>__`
-      * `<p class="heading2" __role="heading"__ __aria-level="2"__>Fake Level Heading 2</p>__`
+      * `<p class="heading1" _role="heading"_ _aria-level="1"_>Fake Level Heading 1</p>`
+      * `<p class="heading2" _role="heading"_ _aria-level="2"_>Fake Level Heading 2</p>`
