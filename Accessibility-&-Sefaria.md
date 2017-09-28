@@ -1,4 +1,4 @@
-#### The Problem
+## The Problem
 It’s relatively easy to make static web content accessible, so long as you use the right HTML tags, and include the proper alt and title tags to help assistive technology identify elements of the page that were are invisible. Using standard HTML web elements also allows for keyboard navigation to work more or less out of the box, and since early websites were essentially styled with a simple document structure to mirror the printed page, they remained relatively easy to navigate for all users.
 
 But complex web applications require structures (e.g. interactive controls) that go beyond what regular HTML offers. We've crafted Sefaria using many divs and spans wrapped with lots of CSS and Javascript in order to get the site to "look" & function the way we might expect it to. However, doing so without paying attention to accessibility means that users who access the site using assistive technology are unable to access large swaths of the information and interactivity we offer.
@@ -35,15 +35,15 @@ More details: https://www.w3.org/TR/wai-aria/
 ## Suggestions/Best Practices
 _this is a work in progress_ 
 
-### Use html elements other than `<span>` and `<div>` wherever possible
+#### Use html elements other than `<span>` and `<div>` wherever possible
 
 Old standby native HTML elements such as `<button>` `<a>` `<h1>` and newer semantic elements like  `<header>` `<footer>` `<section>` `<aside>` etc. are better for SEO, and out of the box is more easily rendered by accessible technology than `<div>` and `<span>`. Most things will work immediately and without any additional work required (though it may require some additional attention on the CSS side to get the look and feel just right)
 
-### Every click or interaction that changes the url in the browser should be rendered as a link.
+#### Every click or interaction that changes the url in the browser should be rendered as a link.
 
 We now have [component built in for this for react](https://github.com/Sefaria/Sefaria-Project/blob/master/static/js/Misc.jsx#L144) -- otherwise make sure to do it yourself do it yourself.
 
-### Use ARIA
+#### Use ARIA
 
 If you’re stuck with markup that you can’t change easily or really need to display it differently add the tags in. We’ve now tried to bake as many of these as possible into our existing React Components where we’ve already deployed them, and we will be deploying these as we move forward. 
 
@@ -65,8 +65,8 @@ e.g.:
       * `<span tabindex="-1" role="radio" aria-checked="false" class="...">Maybe</span>`
    _[Example](https://github.com/Sefaria/Sefaria-Project/blob/585935056248a536cccc019d96361f201c906c84/templates/account_settings.html#L32)_
 
-### Anything that you click that doesn't have text in it needs an `aria-label` attribute.
-### If the role and aria attributes and text of the element doesn't adequately explain what the element does or how it functions, use `aria-label`.
+#### Anything that you click that doesn't have text in it needs an `aria-label` attribute.
+#### If the role and aria attributes and text of the element doesn't adequately explain what the element does or how it functions, use `aria-label`.
 
 This ARIA attribute effectively tacks on whatever message you assign to it, to whatever element its associated with, and is automagically read immediately after the content is by the screen reader. If you need to give directions or a little more explanation to a user who uses assistive technology, this is the most effective way to do so, even if the rest of the markup isn’t perfect. 
 
@@ -75,19 +75,19 @@ Some places we currently use this include:
    - [Within the search filter box to explain how to navigate it](https://github.com/Sefaria/Sefaria-Project/blob/785da2b25fa6e354eb29d44285df58614328f9a2/static/js/SearchFilters.jsx#L458)
    - [On close buttons whose text is merely "x"] 
 
-###Set the `tabindex` to 0 on all clickable elements that don't already have focus by default (e.g. `<div>` & `<span>`)
+#### Set the `tabindex` to 0 on all clickable elements that don't already have focus by default (e.g. `<div>` & `<span>`)
    - when these elements become disabled be sure to set the `tabindex` to -1
 
-### When a component becomes visible, you probably want to move the focus to that element.
+#### When a component becomes visible, you probably want to move the focus to that element.
 e.g.:
    - [popup modals](https://github.com/Sefaria/Sefaria-Project/blob/c5bc8cefec7ab6ab88cfdf6150a1318d28b73f13/templates/js/linker.js#L306)
    - [New reader panels](https://github.com/Sefaria/Sefaria-Project/blob/f4fbdd4c1033a0ad77ac5d226b5fc17a8ffc7e1a/static/js/ReaderApp.jsx#L708)
    - [search filter box](https://github.com/Sefaria/Sefaria-Project/blob/785da2b25fa6e354eb29d44285df58614328f9a2/static/js/SearchFilters.jsx#L402)
 
-### Clickable elements also need to be triggered on keypress
+#### Clickable elements also need to be triggered on keypress
 Much of this will be done for you automatically if you're following the rules above, but otherwise you'll need to write your own keypress events to listen for code 13 (enter) and then trigger the click accordingly. We use a similar pattern to listen for the escape key to [close panels in multipanel mode](https://github.com/Sefaria/Sefaria-Project/blob/f4fbdd4c1033a0ad77ac5d226b5fc17a8ffc7e1a/static/js/ReaderPanel.jsx#L437)
 
-## Notes on modals, menus and other interactive elements we don't use regularly
+#### Notes on modals, menus and other interactive elements we don't use regularly
 These are often difficult to manage and require a whole host of other javascript trickery including:
    - [tracking keyboard tab keystrokes and forcing them to stay inside an interface until it's closed](https://github.com/Sefaria/Sefaria-Project/blob/785da2b25fa6e354eb29d44285df58614328f9a2/static/js/SearchFilters.jsx#L340)
    - adding keyboard listener events for arrow keys to allow keyboard navigation
