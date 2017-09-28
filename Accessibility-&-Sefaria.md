@@ -34,11 +34,11 @@ More details: https://www.w3.org/TR/wai-aria/
 
 ## Suggestions/Best Practices
 _this is a work in progress_ 
-
+***
 #### Use html elements other than `<span>` and `<div>` wherever possible
 
 Old standby native HTML elements such as `<button>` `<a>` `<h1>` and newer semantic elements like  `<header>` `<footer>` `<section>` `<aside>` etc. are better for SEO, and out of the box is more easily rendered by accessible technology than `<div>` and `<span>`. Most things will work immediately and without any additional work required (though it may require some additional attention on the CSS side to get the look and feel just right)
-
+***
 #### Every click or interaction that changes the url in the browser should be rendered as a link.
 
 We now have [component built in for this for react](https://github.com/Sefaria/Sefaria-Project/blob/master/static/js/Misc.jsx#L144) -- otherwise make sure to do it yourself do it yourself.
