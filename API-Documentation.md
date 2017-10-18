@@ -14,7 +14,7 @@ All API responses are in JSON. If there is an error that doesn't prevent a respo
 ### GET /api/texts/:ref/lang/version
 
 Retrieves the text and other metadata for the text reference string ref (Documentation on [[text references]]).
-##Parameters
+## Parameters
 You can request a particular version of a text by specifying a version title and language, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
 
 **context=0** 
