@@ -21,8 +21,15 @@ Most translations on Sefaria are scholarly, high-quality works like the JPS,1985
 Sefaria strives to offer quality, human-made translations only, discouraging the use of machine translations. 
 
 
-### Can I trust that texts and translations on Sefaria are accurate?
-Sefaria is transparent about sources used to digitize our original texts. For community texts, you can see who was involved in copying, editing or translating - as well as user history and activity.
+### What is Sefaria’s policy on correcting translations? 
+There are two types of translations, each with its own correction policy:
+
+**User/Community translations**: A Sefaria Community Translation, as listed in the text description, is contributed to and edited by one or more registered Sefaria users. Sefaria requires contributors to create an account and sign in before editing a translations. If the error you’ve identified is in a community edition, we encourage you to log in and correct the translation. Once an edit is made, it’s visible to the entire community on the Recent Activity page and recorded publicly on the user’s profile. 
+
+Members of our community watch changes, and may undo any edits that aren’t productive. If any user were to continually make inappropriate or abusive edits, we would ban their account and undo their edits per our [Terms of Use](https://www.sefaria.org/terms).
+
+**Edition translations**: Edition translations are digital copies from printed editions acquired from publishers or in the public domain. Unless otherwise noted in the version notes, Sefaria refrains from introducing editorial changes to these editions. 
+
 
 
 ### What if two people can’t agree on how to translate a text?
