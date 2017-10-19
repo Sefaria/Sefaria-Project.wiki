@@ -30,6 +30,10 @@ Members of our community watch changes, and may undo any edits that aren’t pro
 
 **Edition translations**: Edition translations are digital copies from printed editions acquired from publishers or in the public domain. Unless otherwise noted in the version notes, Sefaria refrains from introducing editorial changes to these editions. 
 
+### What do I do if I spot a mistranslation or a discrepancy in a translation?
+If it is a community translation, you can make the correction yourself by logging in as a registered user. You  also have the option of sending in your correction to corrections@sefaria.org. Sefaria’s content team will review and fix the error. 
+
+If you find a mistake in a printed edition translation, like a typo, please alert corrections@sefaria.org. Click here to learn what information is most helpful in reporting corrections: [How to Report a Mistake](https://github.com/Sefaria/Sefaria-Project/wiki/How-to-Report-a-Mistake).
 
 
 ### What if two people can’t agree on how to translate a text?
