@@ -10,6 +10,8 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 ## GET Methods
 All API responses are in JSON. If there is an error that doesn't prevent a response, an error message is returned in the field error. All API methods support JSONP.
 
+If you are experiencing a [CORS issue](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) with your GET Method, make sure you have set the `dataType` to `jsonp` and that your client side fetch request supports JSONP as a data type.
+
 ### GET /api/texts/:ref
 ### GET /api/texts/:ref/lang/version
 
