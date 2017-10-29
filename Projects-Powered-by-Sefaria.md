@@ -21,7 +21,7 @@
 * [MyJewishLearning](http://www.myjewishlearning.com)
 * [Virtual Beit Midrash](http://etzion.org.il/)
 * [Halachipedia](http://halachipedia.com/)
-* [Torah in Motion](http://http://www.torahinmotion.org//
+* [Torah in Motion](http://http://www.torahinmotion.org/)
 
 Please note: while we make out text, data and code available for others to reuse, the same is not true the name "Sefaria" and our logo, which are under trademark. The reason for this to keep clear to users whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
 
