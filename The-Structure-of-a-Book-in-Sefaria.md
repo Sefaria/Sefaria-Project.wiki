@@ -69,3 +69,4 @@ Link Object:
             'data-order': 1
         }
     }
+Here as well, the `data-commentator` field must match the `collective_title` of the commentator.
