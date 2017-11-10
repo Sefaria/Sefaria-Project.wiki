@@ -741,8 +741,8 @@ To search public source sheets by the name of an author, type the name into any 
 ***
 
 #### Tagging a source sheet          
-Add tags to a source sheet by clicking on "Edit Sheet Tags" in the "File" menu.        
-![](http://i.imgur.com/qoK1O8f.png)           
+Add tags to a source sheet by clicking on "Tags" in the "File" menu and completing the form.        
+![](http://i.imgur.com/iyGMJGo.png)           
 
 ***
 
