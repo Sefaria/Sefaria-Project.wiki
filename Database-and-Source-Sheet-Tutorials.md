@@ -754,7 +754,7 @@ To make your source sheet public, click on "Share" in the top right corner and s
 
 #### Liking a source sheet         
 "Like" a source sheet by clicking "Like" on any source sheet.           
-![](http://i.imgur.com/q7uabjl.png)           
+![](http://i.imgur.com/FToqNOq.png)           
 
 ***
 
