@@ -20,7 +20,8 @@
 #### Creating and building a source sheet
 [Overview of a source sheet](#overview-of-a-source-sheet)     
 [Starting a new source sheet](#starting-a-new-source-sheet)   
-[Saving a source sheet](#saving-a-source-sheet)  
+[Saving a source sheet](#saving-a-source-sheet)         
+[Adding a description, sharing and tagging source sheets](#adding-a-description,-sharing-and-tagging-source-sheets)                      
 [Adding a source from the database](#adding-a-source-from-the-database)    
 [Adding a source from within a source sheet](#adding-a-source-from-within-a-source-sheet)  
 [Adding an image, youtube video or MP3](#adding-an-image-youtube-video-or-mp3)   
@@ -390,7 +391,28 @@ Once you have created a source sheet, click the "save" button to save it.
 
 After the initial save, the source sheet will save automatically.     
 
-***     
+***      
+
+#### Adding a description, sharing and tagging source sheets       
+Source sheet descriptions, tags and sharing options are all entered on one form. The information can be added and edited at any time.           
+
+When creating a new source sheet:           
+1. Create a new source sheet and save it.         
+2. Click “more info”.               
+
+![](http://i.imgur.com/ItDEX9U.png)            
+3. Click “edit”.           
+
+![](http://i.imgur.com/n4LjBoc.png)               
+4. Complete the form and click “save”.                 
+
+![](http://i.imgur.com/Ud068E6.png)              
+
+To add or edit information on an existing source sheet, begin with #2 above.              
+
+***
+
+
 
 #### Adding a source from the database    
   
