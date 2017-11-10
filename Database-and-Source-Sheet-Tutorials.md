@@ -521,7 +521,7 @@ Explanation of privacy settings:
 After you have saved your source sheet once,      
 ![](http://i.imgur.com/Buzn1YR.png)          
 you can set the privacy settings by clicking “share” (1), choosing the setting, and clicking “save” (2).        
-![](http://i.imgur.com/2NU95BU.png)              
+![](http://i.imgur.com/KK2m8Rj.png)              
 
 ***
 
