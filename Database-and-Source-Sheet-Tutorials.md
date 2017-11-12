@@ -769,8 +769,8 @@ Add tags to a source sheet by clicking on "Tags" in the "File" menu and completi
 ***
 
 #### Making your source sheet public        
-To make your source sheet public, click on "Share" in the top right corner and select "Listed for Sefaria Users" and click "Save".         
-![](http://i.imgur.com/GEO1k0N.png)         
+To make your source sheet public, click on "Share" in the top right corner and select "List on Sefaria" and click "Save".         
+![](http://i.imgur.com/TxcI2no.png)         
 
 ***
 
