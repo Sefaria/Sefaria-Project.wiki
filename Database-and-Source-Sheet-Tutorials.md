@@ -805,9 +805,9 @@ To make your source sheet public, click on "Share" in the top right corner and s
 
 2. Select the group that you would like to share the sheet with.       
 
-![](http://i.imgur.com/v0NhVml.png)        
+![](http://i.imgur.com/orxVLQV.png)        
 
-3. You may also set additional privacy choices (add, edit) by using the drop-down menu.       
+3. You may also set additional privacy choices (view, add, edit) by using the "anyone with access can" drop-down menu.       
 
 ***
 
