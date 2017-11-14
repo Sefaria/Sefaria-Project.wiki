@@ -28,7 +28,7 @@ If you are experiencing a [CORS issue](https://developer.mozilla.org/en-US/docs/
 ### GET /api/texts/:ref/lang/version
 
 Retrieves the text and other metadata for the text reference string ref (Documentation on [[text references]]).
-## Parameters
+### Parameters
 You can request a particular version of a text by specifying a version title and language, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
 
 **context=0** 
@@ -40,7 +40,7 @@ include a list of known connections to other texts along with the requested text
 **pad=0**
 will prevent default behavior of padding a ref down to a section level. Without `pad=0` requests for `Genesis` will be resolved to `Genesis 1`. With, it a request for `Genesis` returns the entire book. 
 
-## Result fields of GET /api/texts/
+### Result fields of GET /api/texts/
 **book**
 The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
 
@@ -107,7 +107,7 @@ The title of the version of the text that was returned in text.
 **versions**
 Only present if multiple English versions of this text are available, this field contains an array of objects containing the versionTitle of each available version.
 
-## /api/texts Example request/response
+### /api/texts Example request/response
 **GET http://www.sefaria.org/api/texts/Kohelet.5**
 
 200 OK
@@ -155,19 +155,21 @@ Only present if multiple English versions of this text are available, this field
 }
 ```
 
+## Index API
+A text index in Sefaria is a schema describing the names and structure of a text. 
 
-## GET /api/index/
+### GET /api/index/
 Returns an object representing the table of contents of all texts currently known. Texts are grouped by their categories and ordered along with basic metadata for each. Useful for building a table of contents.
 
-## GET /api/index/titles/
+### GET /api/index/titles/
 Returns a list of all known text titles, including title variants and abbreviations. Useful for checking citations or user input of text names.
 
-## GET /api/index/:title
+### GET /api/index/:title
 Returns metadata about the requested text, including section names, title variants, categories, and orders.
 
 The data is returned in a legacy form that only supports simple texts.  See the two endpoints below. 
 
-## GET /api/v2/index/:title
+### GET /api/v2/index/:title
 Returns an index record, whether simple or complex, in the new format.
 The index record will be padded with related information:
 * references to shared titles are expanded
@@ -175,12 +177,12 @@ The index record will be padded with related information:
 
 To get the raw, unmodified record, use the method below. 
 
-## GET /api/v2/raw/index/:title
+### GET /api/v2/raw/index/:title
 Returns the raw index record, as it is stored in the db
 
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
-## GET /api/links/:ref
+### GET /api/links/:ref
 Returns a list of connections known for the given segment of text.
 
 e.g. `http://www.sefaria.org/api/links/Exodus.1.12`
