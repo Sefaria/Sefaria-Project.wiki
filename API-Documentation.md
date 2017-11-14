@@ -1,16 +1,28 @@
 # Sefaria Torah Texts API
 The Torah Texts API allows live access to Sefaria's structured database of Jewish texts and their interconnections. It is designed to make getting up and running with a new web or mobile app as simple as possible. If you want to run your own database, please don't use this API to grab our data; instead you can download a complete dump of our data on GitHub.
 
-### What texts are included?
-You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaria.org/texts).
-
 ### Text References
 A number of API calls depend on creating valid [[text references]] (a.k.a citations) which are generally called "refs" in our code.
+
+### APIs
+* Text
+* Index
+* Links
+* Search
+* Sheets
+* Topics
+* Lexicon
+* Terms
+
+### What texts are included?
+You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaria.org/texts).
 
 ## GET Methods
 All API responses are in JSON. If there is an error that doesn't prevent a response, an error message is returned in the field error. All API methods support JSONP.
 
 If you are experiencing a [CORS issue](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) with your GET Method, make sure you have set the `dataType` to `jsonp` and that your client side fetch request supports JSONP as a data type.
+
+## Texts API
 
 ### GET /api/texts/:ref
 ### GET /api/texts/:ref/lang/version
