@@ -31,8 +31,8 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [The Structure of a Book in Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/The-Structure-of-a-Book-in-Sefaria)
 * [[Index Records for Simple and Complex Texts]]
 * The [[Command Line Interface]]
+* [[Sefaria.js]]
 * [Python Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
-* A bit about [[testing]]
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
 * [[Datamining Mesorat HaShas]]
@@ -40,6 +40,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Source Sheets Document Format]]
 * [[Commentaries in Sefaria]]
 * [[Categories as first class objects]]
+* A bit about [[testing]]
 * [Accessibility & Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/Accessibility-&-Sefaria)
 
 ### Projects for Volunteer Developers
