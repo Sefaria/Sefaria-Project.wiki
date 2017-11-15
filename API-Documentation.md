@@ -9,6 +9,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * Index
 * Links
 * Search
+* Names
 * Sheets
 * Topics
 * Lexicon
