@@ -24,10 +24,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * Current [[Textual Projects]]
 * [[Workflowy Text Outline Tool]]
 
-### Development Plans
-* [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - user reported bugs and feature requests plus small projects that are appropriate for new contributors.
-* [[Draft Spec: Gardens]]
-
 ### Developers
 * [[Getting Started as a Sefaria Developer]]
 * [[API Documentation]]
@@ -49,6 +45,10 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 ### Projects for Volunteer Developers
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - small projects and bugs in need of work, those marked "Starter Project" may be easiest to get going.
 * [[Parsing Projects]]
+
+### Development Plans
+* [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - user reported bugs and feature requests plus small projects that are appropriate for new contributors.
+* [[Draft Spec: Gardens]]
 
 ### Community
 * [[Projects Powered by Sefaria]]
