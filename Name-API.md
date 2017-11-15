@@ -92,7 +92,7 @@ It is possible to query any string against the name api. In this case, the name 
 
 <https://www.sefaria.org/api/name/foo>
 
-{
+    {
       "lang": "en",
       "is_ref": false,
       "completions": Array[16][
@@ -114,6 +114,7 @@ It is possible to query any string against the name api. In this case, the name 
         "Footnotes on Orot, The Process of Ideals in Israel, Unification of Ideals"
       ]
     }
+
 <https://www.sefaria.org/api/name/Yom>
 
     {
