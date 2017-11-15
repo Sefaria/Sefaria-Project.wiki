@@ -1,19 +1,19 @@
-# Sefaria Torah Texts API
-The Torah Texts API allows live access to Sefaria's structured database of Jewish texts and their interconnections. It is designed to make getting up and running with a new web or mobile app as simple as possible. If you want to run your own database, please don't use this API to grab our data; instead you can download a complete dump of our data on GitHub.
+# Sefaria APIs
+The Sefaria APIs allows live access to Sefaria's structured database of Jewish texts and their interconnections. It is designed to make getting up and running with a new web or mobile app as simple as possible. If you want to run your own database, please don't use this API to grab our data; instead you can download a complete dump of our data on GitHub.
 
 ### Text References
 A number of API calls depend on creating valid [[text references]] (a.k.a citations) which are generally called "refs" in our code.
 
 ### APIs
-* Text
-* Index
-* Links
-* Search
-* Names
-* Sheets
-* Topics
-* Lexicon
-* Terms
+* [Text API](#text-api)
+* [Index API](#index-api)
+* [Links API](#links-api
+* [[Search API]]
+* [[Names API]]
+* [[Sheets API]]
+* [[Topics API]]
+* [[Lexicon API]]
+* [[Terms API]]
 
 ### What texts are included?
 You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaria.org/texts).
@@ -23,7 +23,7 @@ All API responses are in JSON. If there is an error that doesn't prevent a respo
 
 If you are experiencing a [CORS issue](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) with your GET Method, make sure you have set the `dataType` to `jsonp` and that your client side fetch request supports JSONP as a data type.
 
-## Texts API
+## <a name="text-api"></a>Texts API
 
 ### GET /api/texts/:ref
 ### GET /api/texts/:ref/lang/version
@@ -156,7 +156,7 @@ Only present if multiple English versions of this text are available, this field
 }
 ```
 
-## Index API
+## <a name="index-api"></a>Index API
 A text index in Sefaria is a schema describing the names and structure of a text. 
 
 ### GET /api/index/
@@ -183,7 +183,7 @@ Returns the raw index record, as it is stored in the db
 
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
-### GET /api/links/:ref
+### <a name="links-api"></a>GET /api/links/:ref
 Returns a list of connections known for the given segment of text.
 
 e.g. `http://www.sefaria.org/api/links/Exodus.1.12`
