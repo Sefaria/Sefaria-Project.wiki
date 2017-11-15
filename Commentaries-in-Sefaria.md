@@ -2,7 +2,7 @@
 
 # Changes in Commentary Refactor:
 
-The Sefaria code and database now treat commentaries the same as regular texts. This means that commentary texts have their own individual Index and Version records. 
+The Sefaria code and database generally treats commentaries the same as regular texts. This means that commentary texts have their own individual Index and Version records. 
 Previously, Sefaria had treated commentaries as subordinates to their base text. For example, the text `Rashi on Genesis` did not have it's own records in the system. This was done to offer some benefits (automatic linking to base texts, ability to generate new `Index` records on the fly).
 
 This design began to show it's limitations, so the decision was made to support commentaries just like regular texts, while adding in the convenience features on an optional basis. 
