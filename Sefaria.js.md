@@ -14,7 +14,7 @@ This will give you a `Sefaria` object in the global namespace.
 
 ## Useful data already on the Sefaria object
 
-'Sefaria.toc` - a tree organizing all texts on Sefaria into categories. Each terminal object contains some basic information about each such as titles in Hebrew and English. More detailed information is available by calling `Sefaria.index` or `Sefaria.indexDetails`.
+`Sefaria.toc` - a tree organizing all texts on Sefaria into categories. Each terminal object contains some basic information about each such as titles in Hebrew and English. More detailed information is available by calling `Sefaria.index` or `Sefaria.indexDetails`.
 
 `Sefaria.books` - an array of strings representing every text title known to Sefaria, including named sections of complex texts.
 
