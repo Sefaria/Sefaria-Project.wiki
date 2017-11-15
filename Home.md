@@ -29,7 +29,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[API Documentation]]
 * [[Text References]]
 * [The Structure of a Book in Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/The-Structure-of-a-Book-in-Sefaria)
-* [[Index Records for Simple & Complex Texts]]
+* [[Index Records for Simple and Complex Texts]]
 * The [[Command Line Interface]]
 * [Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * A bit about [[testing]]
