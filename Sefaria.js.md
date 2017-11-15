@@ -1,4 +1,4 @@
-# Sefaria.js - a wrapper for Sefaria APIs in Javascript
+# Javascript Wrapper for Sefaria
 
 Sefaria offers an hosted Javascript bundle (npm packaging will be a good next step) which gives Javascript access to:
 
