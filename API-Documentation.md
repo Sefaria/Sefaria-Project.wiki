@@ -7,7 +7,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 ### APIs
 * [Text API](#text-api)
 * [Index API](#index-api)
-* [Links API](#links-api
+* [Links API](#links-api)
 * [[Search API]]
 * [[Names API]]
 * [[Sheets API]]
