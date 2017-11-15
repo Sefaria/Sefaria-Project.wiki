@@ -58,4 +58,8 @@ Searches the Sefaria library by keyword. `args` requires the string field `query
          success: callback on success
          error: callback on error
 
+### Sefaria.shape(title, callback)
+
+Returns information about the shape of the text with `title` (how many sections and segments it has). See [[Shape API]].
+
 ## Utility Functions
