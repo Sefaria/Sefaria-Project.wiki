@@ -43,47 +43,47 @@ Below is a description of some of the fields
 
 * Simple query for exact text results 
 
-    {
-       "from": 0,  // document offset
-       "size": 100, //number of documents to return
-       "highlight":{  
-          "pre_tags":[ // tags to wrap terms that were found
-             "<b>"
-          ],
-          "post_tags":[
-             "</b>"
-          ],
-          "fields":{ // size of the text returned, in characters
-             "exact":{
-                "fragment_size":200
-             }
-          }
-       },
-       "sort":[ // fields of the document to use when sorting results. sorts are applied sequentially.
-          {
-             "comp_date":{}
-          },
-          {
-             "order":{}
-          }
-       ],
-       "query":{
-          "filtered":{
-             "query":{
-                "match_phrase":{
-                   "exact":{
-                      "query":"משה"
-                   }
-                }
-             },
-             "filter":{ 
-                "type":{ 
-                   "value":"text"  
-                }
-             }
-          }
-       }
-    }
+      {
+         "from": 0,  // document offset
+         "size": 100, //number of documents to return
+         "highlight":{  
+            "pre_tags":[ // tags to wrap terms that were found
+               "<b>"
+            ],
+            "post_tags":[
+               "</b>"
+            ],
+            "fields":{ // size of the text returned, in characters
+               "exact":{
+                  "fragment_size":200
+               }
+            }
+         },
+         "sort":[ // fields of the document to use when sorting results. sorts are applied sequentially.
+            {
+               "comp_date":{}
+            },
+            {
+               "order":{}
+            }
+         ],
+         "query":{
+            "filtered":{
+               "query":{
+                  "match_phrase":{
+                     "exact":{
+                        "query":"משה"
+                     }
+                  }
+               },
+               "filter":{ 
+                  "type":{ 
+                     "value":"text"  
+                  }
+               }
+            }
+         }
+      }
 
 Note the query above is filtered to `"_type" = "text"`. There are two `type`s in our search database: `text` and `sheet`. `text` contains all of the contents of our text library. `sheet` contains the contents of our source sheets library. Read more about Types [here](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/_basic_concepts.html#_type)
 
