@@ -58,6 +58,10 @@ Searches the Sefaria library by keyword. `args` requires the string field `query
          success: callback on success
          error: callback on error
 
+### Sefaria.lexicon(words, ref, callback)
+
+Returns definitions available for the string `words`. Optionally include `ref` to narrow definitions to those that are associated with a specific verse in Tanakh. See [[Lexicon API]].
+
 ### Sefaria.shape(title, callback)
 
 Returns information about the shape of the text with `title` (how many sections and segments it has). See [[Shape API]].
