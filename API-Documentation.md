@@ -13,7 +13,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [[Sheets API]]
 * [[Topics API]]
 * [[Lexicon API]]
-* [[Terms API]]
+* [Terms API](#term-api)
 
 ### What texts are included?
 You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaria.org/texts).
@@ -416,23 +416,25 @@ GET https://www.sefaria.org/api/terms/Maimonides,
 GET https://www.sefaria.org/api/terms/רמב"ם,
 GET https://www.sefaria.org/api/terms/Rambam
 all return
+```
 {
-  "scheme": "commentary_works",
-  "titles": [
-    {
-      "lang": "en",
-      "text": "Rambam",
-      "primary": true
-    },
-    {
-      "lang": "he",
-      "text": "רמב\"ם",
-      "primary": true
-    },
-    {
-      "lang": "en",
-      "text": "Maimonides"
-    }
-  ],
-  "name": "Rambam"
-}
+	  "scheme": "commentary_works",
+	  "titles": [
+	    {
+	      "lang": "en",
+	      "text": "Rambam",
+	      "primary": true
+	    },
+	    {
+	      "lang": "he",
+	      "text": "רמב\"ם",
+	      "primary": true
+	    },
+	    {
+	      "lang": "en",
+	      "text": "Maimonides"
+	    }
+	  ],
+	  "name": "Rambam"
+	}
+```
