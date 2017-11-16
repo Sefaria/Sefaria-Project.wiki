@@ -89,207 +89,218 @@ Note the query above is filtered to `"_type" = "text"`. There are two `type`s in
 
 * Simple query for sheets 
 
-    {
-       "size":100,
-       "highlight":{
-          "pre_tags":[
-             "<b>"
-          ],
-          "post_tags":[
-             "</b>"
-          ],
-          "fields":{
-             "content":{
-                "fragment_size":200
-             }
-          }
-       },
-       "sort":[
-          {
-             "comp_date":{}
-          },
-          {
-             "order":{}
-          }
-       ],
-       "query":{
-          "filtered":{
-             "query":{
-                "match_phrase":{
-                   "content":{
-                      "query":"משה"
-                   }
-                }
-             },
-             "filter":{
-                "type":{
-                   "value":"sheet"
-                }
-             }
-          }
-       }
-    }
+      {
+         "from": 0,
+         "size":100,
+         "highlight":{
+            "pre_tags":[
+               "<b>"
+            ],
+            "post_tags":[
+               "</b>"
+            ],
+            "fields":{
+               "content":{
+                  "fragment_size":200
+               }
+            }
+         },
+         "sort":[
+            {
+               "comp_date":{}
+            },
+            {
+               "order":{}
+            }
+         ],
+         "query":{
+            "filtered":{
+               "query":{
+                  "match_phrase":{
+                     "content":{
+                        "query":"משה"
+                     }
+                  }
+               },
+               "filter":{
+                  "type":{
+                     "value":"sheet"
+                  }
+               }
+            }
+         }
+      }
 
 * Query text using broad analyzer (`sefaria-naive-lemmatizer`) which parses Hebrew queries using heuristics. This involves converting plural to singular, removing prefixes and dealing with מלא and חסר spellings.
 
-    {
-       "from":0,
-       "size":1000,
-       "highlight":{
-          "pre_tags":[
-             "<b>"
-          ],
-          "post_tags":[
-             "</b>"
-          ],
-          "fields":{
-             "naive_lemmatizer":{
-                "fragment_size":200
-             }
-          }
-       },
-       "sort":[
-          {
-             "comp_date":{}
-          },
-          {
-             "order":{}
-          }
-       ],
-       "query":{
-          "filtered":{
-             "query":{
-                "match_phrase":{
-                   "naive_lemmatizer":{ //querying the naive_lemmatizer field
-                      "query":"משה",
-                      "slop":10 // maximum distance between terms, in words
-                   }
+       {
+          "from":0,
+          "size":100,
+          "highlight":{
+             "pre_tags":[
+                "<b>"
+             ],
+             "post_tags":[
+                "</b>"
+             ],
+             "fields":{
+                "naive_lemmatizer":{
+                   "fragment_size":200
                 }
+             }
+          },
+          "sort":[
+             {
+                "comp_date":{}
              },
-             "filter":{
-                "type":{
-                   "value":"text"
+             {
+                "order":{}
+             }
+          ],
+          "query":{
+             "filtered":{
+                "query":{
+                   "match_phrase":{
+                      "naive_lemmatizer":{ //querying the naive_lemmatizer field
+                         "query":"משה",
+                         "slop":10 // maximum distance between terms, in words
+                      }
+                   }
+                },
+                "filter":{
+                   "type":{
+                      "value":"text"
+                   }
                 }
              }
           }
        }
-    }
 
 * Query text using relevance ranking. Ranking is based on a variation of the [PageRank](https://en.wikipedia.org/wiki/PageRank) algorithm using our link set plus references cited in source sheets.
 
-    {
-       "from":5100,
-       "size":1000,
-       "highlight":{
-          "pre_tags":[
-             "<b>"
-          ],
-          "post_tags":[
-             "</b>"
-          ],
-          "fields":{
-             "naive_lemmatizer":{
-                "fragment_size":200
-             }
-          }
-       },
-       "query":{
-          "function_score":{
-             "field_value_factor":{
-                "field":"pagesheetrank", // sort using pre calculated pagesheetrank values
-                "missing":0.04
-             },
-             "query":{
-                "filtered":{
-                   "query":{
-                      "match_phrase":{
-                         "naive_lemmatizer":{
-                            "query":"משה",
-                            "slop":10
-                         }
-                      }
-                   },
-                   "filter":{
-                      "type":{
-                         "value":"text"
-                      }
-                   }
-                }
-             }
-          }
-       }
-    }
+      {
+         "from":0,
+         "size":100,
+         "highlight":{
+            "pre_tags":[
+               "<b>"
+            ],
+            "post_tags":[
+               "</b>"
+            ],
+            "fields":{
+               "naive_lemmatizer":{
+                  "fragment_size":200
+               }
+            }
+         },
+         "query":{
+            "function_score":{
+               "field_value_factor":{
+                  "field":"pagesheetrank", // sort using pre calculated pagesheetrank values
+                  "missing":0.04
+               },
+               "query":{
+                  "filtered":{
+                     "query":{
+                        "match_phrase":{
+                           "naive_lemmatizer":{
+                              "query":"משה",
+                              "slop":10
+                           }
+                        }
+                     },
+                     "filter":{
+                        "type":{
+                           "value":"text"
+                        }
+                     }
+                  }
+               }
+            }
+         }
+      }
 
 * Query filtered to a specific book in our library
 
-    {
-       "from":100,
-       "size":1000,
-       "highlight":{
-          "pre_tags":[
-             "<b>"
-          ],
-          "post_tags":[
-             "</b>"
-          ],
-          "fields":{
-             "exact":{
-                "fragment_size":200
-             }
-          }
-       },
-       "sort":[
-          {
-             "comp_date":{
+      {
+         "from":0,
+         "size":100,
+         "highlight":{
+            "pre_tags":[
+               "<b>"
+            ],
+            "post_tags":[
+               "</b>"
+            ],
+            "fields":{
+               "exact":{
+                  "fragment_size":200
+               }
+            }
+         },
+         "sort":[
+            {
+               "comp_date":{
 
-             }
-          },
-          {
-             "order":{
+               }
+            },
+            {
+               "order":{
 
-             }
-          }
-       ],
-       "aggs":{
-          "type":{
-             "terms":{
-                "field":"_type",
-                "size":0
-             }
-          }
-       },
-       "query":{
-          "filtered":{
-             "query":{
-                "match_phrase":{
-                   "exact":{
-                      "query":"משה"
-                   }
-                }
-             },
-             "filter":{
-                "bool":{
-                   "must":[
-                      {
-                         "or":[
-                            {
-                               "regexp":{
-                                  "path":"Tanakh\\/Torah\\/Exodus.*"
-                               }
-                            }
-                         ]
-                      },
-                      {
-                         "type":{
-                            "value":"text"
-                         }
-                      }
-                   ]
-                }
-             }
-          }
-       }
-    }
+               }
+            }
+         ],
+         "aggs":{
+            "type":{
+               "terms":{
+                  "field":"_type",
+                  "size":0
+               }
+            }
+         },
+         "query":{
+            "filtered":{
+               "query":{
+                  "match_phrase":{
+                     "exact":{
+                        "query":"משה"
+                     }
+                  }
+               },
+               "filter":{
+                  "bool":{
+                     "must":[
+                        {
+                           "or":[
+                              {
+                                 "regexp":{
+                                    "path":"Tanakh\\/Torah\\/Exodus.*"
+                                 }
+                              }
+                           ]
+                        },
+                        {
+                           "type":{
+                              "value":"text"
+                           }
+                        }
+                     ]
+                  }
+               }
+            }
+         }
+      }
 
-2. `GET _analyze`: See how a query will be analyzed by ElasticSearch [Full Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/indices-analyze.html)
+2. `POST _analyze`: See how a query will be analyzed by ElasticSearch [Full Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/indices-analyze.html)
+
+The JSON object included in the request should include the following fields:
+
+`analyzer`: Name of analyzer you want to use. Currently Sefaria uses the `standard` analyzer for exact searches and the `sefaria-naive-lemmatizer` analyzer for broad searches
+
+`text`: Text you want to analyze
+
+Below is a sample query 
+
+
 
