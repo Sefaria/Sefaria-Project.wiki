@@ -403,3 +403,36 @@ Example payload of an automated process:
                 "generated_by": "connect_mishnah",
             }
 ```
+
+## <a name="term-api"></a>Term API
+
+### GET /api/terms/:term
+:term can be the name of the term or any of the English or Hebrew titles associated with the term.
+
+Returns an object representing a particular Sefaria term and all title groups associated with it, as well as the scheme that indicates the type of the term.  Various "scheme" values are 'Holidays', 'Parasha', 'commentary_works', 'he-month', 'pseudo_toc_categories', 'search_filter_categories', 'section_names', 'targum_titles', and 'toc_categories'.
+
+For example, 
+GET https://www.sefaria.org/api/terms/Maimonides,
+GET https://www.sefaria.org/api/terms/רמב"ם,
+GET https://www.sefaria.org/api/terms/Rambam
+all return
+{
+  "scheme": "commentary_works",
+  "titles": [
+    {
+      "lang": "en",
+      "text": "Rambam",
+      "primary": true
+    },
+    {
+      "lang": "he",
+      "text": "רמב\"ם",
+      "primary": true
+    },
+    {
+      "lang": "en",
+      "text": "Maimonides"
+    }
+  ],
+  "name": "Rambam"
+}
