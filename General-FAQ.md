@@ -62,7 +62,7 @@ Both the iOS and Android apps update automatically whenever we push an update.
 You can update manually through the settings page. You will receive a prompt within a few days after we update.
 
 ### Can I get Sefaria offline on my computer?         
-Although not officially supported, we recommend you use an Android emulator such as http://www.bluestacks.com . This will allow you to use your computer as an Android tablet and then you can download the offline library.  (And you can create a new Gmail account if you would like to keep it separate from your other devices).       
+Although not officially supported, we recommend you use an Android emulator such as https://www.bluestacks.com . This will allow you to use your computer as an Android tablet and then you can download the offline library.  (And you can create a new Gmail account if you would like to keep it separate from your other devices).       
 
 ### How can I get Android on my Amazon Fire device?        
 You can download the app-release.apk from https://github.com/Sefaria/Sefaria-Android/releases. After downloading, you can install by clicking on the download and allowing the app to install. Please note that because you're not getting it through a store the app wouldn't update automatically, so please check back every once in awhile to get the latest version.
