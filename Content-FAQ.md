@@ -17,7 +17,7 @@ The current list of what Sefaria has digitized in-house is [here](http://www.sef
 We would love to talk to you - we've had several people donate books and translations and we would love to have more. When you contribute to Sefaria, you're not really contributing to Sefaria, you're donating the work to the public domain for everyone to use. Sefaria will simply digitize the work (if necessary), host it, and make it accessible for the world to see. For more details, please email hello@sefaria.org.
 
 ### Can you add _____ text to the library? 
-We appreciate all of your suggestions — they help us prioritize which texts to work on acquiring next. Our goal is to make all Jewish texts available in Sefaria’s library, however, it does take time. If you have ideas, please email us at hello@sefaria.org.
+We appreciate all of your suggestions — they help us prioritize which texts to work on acquiring next. Our goal is to make all Jewish texts available in Sefaria’s library, however, it does take time. Is there a text you'd love to see in the library? [Tell us about it!](https://goo.gl/forms/86DgKsWTZV6SD5Bo1)
 
 ### Who prepares the translations?
 Our translations come from a few different sources. We import public domain translations, work with publishers to release existing translations into the commons, support crowdsourced translations, and in some cases commission translations from professionals. On the table of contents for any text, the source of each of the different versions is specified. 
