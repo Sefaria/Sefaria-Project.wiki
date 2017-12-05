@@ -30,7 +30,7 @@ If you are experiencing a [CORS issue](https://developer.mozilla.org/en-US/docs/
 
 Retrieves the text and other metadata for the text reference string ref (Documentation on [[text references]]).
 ### Parameters
-You can request a particular version of a text by specifying a version title and language, to the parameters lang and version. lang should be a two character language code. Spaces in version may be replaced with "_".
+You can request a particular version of a text by specifying a version title and language, to the parameters `lang` and `version`. `lang` should be a two character language code. Spaces in version may be replaced with underscores ("_").
 
 **context=0** 
 may be used to suppress the default behavior of returning surrounding texts when only a single segment is requested. 
@@ -46,13 +46,13 @@ will prevent default behavior of padding a ref down to a section level. Without 
 The name of the requested text, normalized to the name considered primary. Hence "Kohelet" becomes "Eccelesiates".
 
 **categories**
-A hierarchal array of categories to which this text belongs, beginning with the highest level.
+A hierarchical array of categories to which this text belongs, beginning with the highest level.
 
 **commentary**
-An array of connections to this text including the connected text and information about it. Looking up connections can be slower and create larger response size. If you're only interested in the text you requested use the ?commentary=0 parameter.
+An array of connections to this text including the connected text and information about it. Looking up connections can be slower and create larger response size. If you're only interested in the text you requested use the `?commentary=0` parameter.
 
 **he**
-The Hebrew (or Aramaic) text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you request, you can add the parameter ?context=0 in which case this field will be a string. If no Hebrew text exists for this ref, the value will be []. Note, Aramaic is not currently distinguished from Hebrew.
+The Hebrew (or Aramaic) text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you request, you can add the parameter `?context=0` in which case this field will be a string. If no Hebrew text exists for this ref, the value will be `[]`. Note, Aramaic is not currently distinguished from Hebrew.
 
 **heVersions**
 Only present if multiple Hebrew versions of this text are available, this field contains an array of objects containing the versionTitle of each available version.
@@ -82,19 +82,19 @@ A ref of the previous section of this text, if any.
 A normalized version of the requested reference.
 
 **sectionNames**
-An array containing the type names of the sections of this text. The length of sectionNames gives the depth of the structure of this text. For example, Kohelet (["Chapter", "Verse"]) has depth 2, while Mishneh Torah (["Book", "Topic", "Section", "Law"]) has depth 4. Comparing this depth to the depth of sections will show if the request was for the lowest level, or a higher level, of the text.
+An array containing the type names of the sections of this text. The length of sectionNames gives the depth of the structure of this text. For example, Kohelet (`["Chapter", "Verse"]`) has depth 2, while Mishneh Torah (`["Book", "Topic", "Section", "Law"]`) has depth 4. Comparing this depth to the depth of sections will show if the request was for the lowest level, or a higher level, of the text.
 
 **sections**
-An array of ints which corresponds to sectionNames and represents the sections of the text requested. When sectionNames is ['Chatper', 'Verse'] a request for chapter 4 looks like [4] while a request for chapter 4, verse 7 would look like [4, 7]. Note, for Talmud, Dafs are represented by a string like '42a' or '12b'.
+An array of ints which corresponds to sectionNames and represents the sections of the text requested. When sectionNames is `["Chapter", "Verse"]` a request for chapter 4 looks like `[4]` while a request for chapter 4, verse 7 would look like `[4, 7]`. Note, for Talmud, Dafs are represented by a string like `"42a"` or `"12b"`.
 
 **text**
-The English text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you requested, you can add the parameter ?context=0 in which case this field will be a string. If no English text exists for this ref, the value will be [].
+The English text requested, as an array of strings. If only a single segment is requested (e.g. "Kohelet 5.3"), the surrounding text is still returned by default. If you only need the segment you requested, you can add the parameter `?context=0` in which case this field will be a string. If no English text exists for this ref, the value will be `[]`.
 
 **titleVariants**
 An array of alternate titles for this text, including titles in other language, spelling variants and abbreviations.
 
 **toSections**
-An array parallel to sections which specifies the end range of the requested text For "Kohelet 3:1-4", this would be [3, 4] for chapter, 3, verse 4.
+An array parallel to sections which specifies the end range of the requested text For "Kohelet 3:1-4", this would be `[3, 4]` for chapter, 3, verse 4.
 
 **type**
 A convenience for categories[0], the highest level category of the text.
@@ -114,45 +114,45 @@ Only present if multiple English versions of this text are available, this field
 200 OK
 ```
 {
-	'book': 'Ecclesiastes',
-	'categories': ['Tanach', 'Writings'],
-	'commentary': [{'_id': '4f1e04321c81c4cf8a4149c8',
-	             'anchorRef': 'Ecclesiastes 5:9',
-	             'anchorText': '',
-	             'anchorVerse': 9,
-	             'category': 'Halacha',
-	             'commentaryNum': 0,
-	             'commentator': 'Mishneh Torah',
-	             'he': '',
-	             'ref': 'Mishneh Torah 1:2:1:2',
-	             'sourceRef': 'Mishneh Torah 1:2:1:2',
-	             'text': 'A person may be very greedy, not satisfied by all the wealth in the world, as it says, "A lover of silver never has his fill of silver" (Ecclesiastes 5:9)...',
-	             'type': 'quotation'}],
-	'he': ["אַל תְּבַהֵל עַל פִּיךָ וְלִבְּךָ אַל יְמַהֵר לְהוֹצִיא דָבָר לִפְנֵי הָאֱלֹהִים כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל הָאָרֶץ עַל כֵּן יִהְיוּ דְבָרֶיךָ 	מְעַטִּים.",
+	"book": "Ecclesiastes",
+	"categories": ["Tanach", "Writings"],
+	"commentary": [{"_id": "4f1e04321c81c4cf8a4149c8",
+	             "anchorRef": "Ecclesiastes 5:9",
+	             "anchorText": "",
+	             "anchorVerse": 9,
+	             "category": "Halacha",
+	             "commentaryNum": 0,
+	             "commentator": "Mishneh Torah",
+	             "he": "",
+	             "ref": "Mishneh Torah 1:2:1:2",
+	             "sourceRef": "Mishneh Torah 1:2:1:2",
+	             "text": "A person may be very greedy, not satisfied by all the wealth in the world, as it says, "A lover of silver never has his fill of silver" (Ecclesiastes 5:9)...",
+	             "type": "quotation"}],
+	"he": ["אַל תְּבַהֵל עַל פִּיךָ וְלִבְּךָ אַל יְמַהֵר לְהוֹצִיא דָבָר לִפְנֵי הָאֱלֹהִים כִּי הָאֱלֹהִים בַּשָּׁמַיִם וְאַתָּה עַל הָאָרֶץ עַל כֵּן יִהְיוּ דְבָרֶיךָ 	מְעַטִּים.",
 		   "כִּי בָּא הַחֲלוֹם בְּרֹב עִנְיָן וְקוֹל כְּסִיל בְּרֹב דְּבָרִים.",
 		   "כַּאֲשֶׁר תִּדֹּר נֶדֶר לֵאלֹהִים אַל תְּאַחֵר לְשַׁלְּמוֹ כִּי אֵין חֵפֶץ בַּכְּסִילִים אֵת אֲשֶׁר תִּדֹּר שַׁלֵּם.",
 		   ...],
-	'heVersionSource': 'http://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90',
-	'heVersionTitle': 'Wikisource Tanach',
-	'length': 12,
-	'maps': [],
-	'next': 'Ecclesiastes 6',
-	'order': [33, 7],
-	'prev': 'Ecclesiastes 4',
-	'ref': 'Ecclesiastes 5',
-	'sectionNames': ['Chapter', 'Verse'],
-	'sections': [5],
-	'text': ['Be not rash with thy mouth, and let not thy heart be hasty to utter a word before God; for God is in heaven, and thou upon earth; therefore let thy words be few.',
+	"heVersionSource": "http://he.wikisource.org/wiki/%D7%9E%D7%A7%D7%A8%D7%90",
+	"heVersionTitle": "Wikisource Tanach",
+	"length": 12,
+	"maps": [],
+	"next": "Ecclesiastes 6",
+	"order": [33, 7],
+	"prev": "Ecclesiastes 4",
+	"ref": "Ecclesiastes 5",
+	"sectionNames": ["Chapter", "Verse"],
+	"sections": [5],
+	"text": ["Be not rash with thy mouth, and let not thy heart be hasty to utter a word before God; for God is in heaven, and thou upon earth; therefore let thy words be few.",
 	         "For a dream cometh through a multitude of business; and a fool's voice through a multitude of words.",
-	         'When thou vowest a vow unto God, defer not to pay it; for He hath no pleasure in fools; pay that which thou vowest.',
+	         "When thou vowest a vow unto God, defer not to pay it; for He hath no pleasure in fools; pay that which thou vowest.",
 	         ...],
-	'titleVariants': ['Ecclesiastes', 'Kohelet', 'Ecc', 'Ecc.'],
-	'toSections': [5],
-	'type': 'Tanach',
-	'versionSource': 'http://opensiddur.org/2010/08/the-holy-scriptures-a-new-translation-jps-1917/',
-	'versionTitle': 'The Hebrew Bible in English according to the JPS 1917 Edition',
-	'versions': [{'language': 'en', 'versionTitle': 'The Hebrew Bible in English according to the JPS 1917 Edition'},
-	             {'language': 'he', 'versionTitle': 'Wikisource Tanach'}]
+	"titleVariants": ["Ecclesiastes", "Kohelet", "Ecc", "Ecc."],
+	"toSections": [5],
+	"type": "Tanach",
+	"versionSource": "http://opensiddur.org/2010/08/the-holy-scriptures-a-new-translation-jps-1917/",
+	"versionTitle": "The Hebrew Bible in English according to the JPS 1917 Edition",
+	"versions": [{"language": "en", "versionTitle": "The Hebrew Bible in English according to the JPS 1917 Edition"},
+	             {"language": "he", "versionTitle": "Wikisource Tanach"}]
 }
 ```
 
@@ -179,7 +179,7 @@ The index record will be padded with related information:
 To get the raw, unmodified record, use the method below. 
 
 ### GET /api/v2/raw/index/:title
-Returns the raw index record, as it is stored in the db
+Returns the raw index record, as it is stored in the db.
 
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
@@ -215,7 +215,7 @@ Building custom parsers for available digital texts is the fastest way to help S
 
 All POST methods require an API Key attached on the post parameter apikey. To obtain an API Key, please introduce yourself on the Sefaria developers mailing list.
 
-Before posting large datasets to www.sefaria.org, you may want to run a test on a different enviornment. dev.sefaria.org is availble for such testing and other environments can be brought up as needed.
+Before posting large datasets to www.sefaria.org, you may want to run a test on a different enviornment. dev.sefaria.org is available for such testing and other environments can be brought up as needed.
 
 ## POST /api/index/:title
 Creates a new index record for the text named title. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
@@ -227,7 +227,7 @@ The primary title of this text (for now, this should be in Roman characters).
 An array of strings of title variants (alternate spellings, abbreviations) for this text. This must include the primary title, and each title variant must be unique among all text title variants and maps known to Sefaria.
 
 **sectionNames**
-An array listing the names of the different levels of structure within this text. For a text like Bereishit, this would be ['Chapter', 'Verse']. For a larger text like Mishneh Torah this would be ['Book', 'Topic', 'Chapter', 'Halacha'].
+An array listing the names of the different levels of structure within this text. For a text like Bereishit, this would be `["Chapter", "Verse"]`. For a larger text like Mishneh Torah this would be `["Book", "Topic", "Chapter", "Halacha"]`.
 
 **categories**
 A hierachal array of category names that apply to this text.
@@ -265,7 +265,7 @@ post_index(index)
 ```
 
 ## POST /api/v2/raw/index/:title
-Posts an index record in the new format.  See [[Index Records for Simple & Complex Texts]] for details on the structure of index records. 
+Posts an index record in the new format.  See [[Index Records for Simple and Complex Texts]] for details on the structure of index records. 
 
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
