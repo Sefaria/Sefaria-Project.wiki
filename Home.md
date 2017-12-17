@@ -40,7 +40,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Source Sheets Document Format]]
 * [[Commentaries in Sefaria]]
 * [[Categories as first class objects]]
-* A bit about [[testing]]
+* [[Testing]]
 * [Accessibility & Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/Accessibility-&-Sefaria)
 
 ### Projects for Volunteer Developers
