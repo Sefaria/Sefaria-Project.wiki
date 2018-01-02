@@ -25,13 +25,14 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Workflowy Text Outline Tool]]
 
 ### Developers
-* [[Getting Started as a Sefaria Developer]]
 * [[API Documentation]]
 * [[Text References]]
 * [The Structure of a Book in Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/The-Structure-of-a-Book-in-Sefaria)
 * [[Index Records for Simple and Complex Texts]]
 * The [[Command Line Interface]]
 * [[Sefaria.js]]
+* [[Projects for Volunteer Developers]]
+* [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
 * [Python Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
