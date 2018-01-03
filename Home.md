@@ -24,29 +24,31 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * Current [[Textual Projects]]
 * [[Workflowy Text Outline Tool]]
 
-### Developers
+### Technical Documentation
 * [[API Documentation]]
 * [[Text References]]
 * [The Structure of a Book in Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/The-Structure-of-a-Book-in-Sefaria)
 * [[Index Records for Simple and Complex Texts]]
+* [[Commentaries in Sefaria]]
+* [[Categories as first class objects]]
 * The [[Command Line Interface]]
+* [[Source Sheets Document Format]]
+* [Python Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * [[Sefaria.js]]
 * [[Projects for Volunteer Developers]]
+* [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) for Sefaria-Project
 * [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
-* [Python Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
+
+### Tools & Tech
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
 * [[Datamining Mesorat HaShas]]
 * [[Commentary Matcher (aka Dibur Hamatchil Matcher)]]
-* [[Source Sheets Document Format]]
-* [[Commentaries in Sefaria]]
-* [[Categories as first class objects]]
-* [[Testing]]
-* [Accessibility & Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/Accessibility-&-Sefaria)
 
-### Projects for Volunteer Developers
-* [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - small projects and bugs in need of work, those marked "Starter Project" may be easiest to get going.
-* [[Parsing Projects]]
+### Sefaria Coding Practice
+* [[Testing]]
+* [[Accessibility & Sefaria]]
+
 
 ### Development Plans
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - user reported bugs and feature requests plus small projects that are appropriate for new contributors.
