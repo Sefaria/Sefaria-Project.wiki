@@ -80,7 +80,7 @@ Going into a bit more detail:
 
 * Dash has special meaning - it indicates a range (see the examples, below.)  Any extra dash will trip us up.  
 
-* For each text, we recognize a number of common spelling variants.  For example, for "2 Kings", we'll recognize the titles: Melachim Bet, Melachim II, Second Kings, 2 Kings, II Melachim, Kings II, II Melakhim, and II Kings.  For each work, the text table of contents on Sefaria will list the recognized titles, at the bottom of the page - e.g. [http://www.sefaria.org/II_Kings](http://www.sefaria.org/II_Kings)
+* For each text, we recognize a number of common spelling variants.  For example, for "2 Kings", we'll recognize the titles: Melachim Bet, Melachim II, Second Kings, 2 Kings, II Melachim, Kings II, II Melakhim, and II Kings.  
 
 * We'll recognize chapter level and verse level references, as well as ranges, so all of these are valid:
 
