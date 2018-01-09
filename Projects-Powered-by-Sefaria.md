@@ -3,6 +3,7 @@
 * [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin).
 * [Alexa Torah Scholar](https://github.com/pzp1997/alexa-torah-scholar) - Ask Amazon Alexa to recite verses and commentary from Tanakh!
 * [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
+* [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.
 * [TorahSummary](http://www.torahsummary.com/)
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
 * [Quantified Cantillation](https://quantifiedcantillation.nl/)
