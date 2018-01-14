@@ -47,7 +47,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 
 ### Sefaria Coding Practice
 * [[Testing]]
-* [[Accessibility & Sefaria]]
+* [[Accessibility and Sefaria]]
 
 
 ### Development Plans
