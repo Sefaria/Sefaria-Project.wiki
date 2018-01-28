@@ -204,8 +204,27 @@ Navigation of the text is easy from the TOC. Simply click on the chapter number.
 ***
 
 #### Using various versions        
-For many texts, Sefaria hosts various versions. Information about the versions is located on the Table of Contents (TOC). Users may also select their desired version from the TOC.        
-Click on "versions" from the TOC and a list of all of the versions will appear. Click on the version that you would like to use. Clicking on "version history" will provide you with additional information about the text. 
+For many texts, Sefaria hosts various versions. Information about the versions is located in the resource panel and on the Table of Contents (TOC). Users may select their desired version from either location.
+
+To select from the resource panel:
+
+1. Click a verse in the text to open the resource panel.
+
+2. Select “Versions”.
+      ![](http://i.imgur.com/iWdNqpR.png)
+
+3. Choose the Hebrew and English version that you would like to use.
+      
+     ![](http://i.imgur.com/g6rXJK8.png)
+
+
+
+
+To select from the TOC:       
+
+1. Click on "versions" from the TOC and a list of all of the versions will appear. 
+2. Click on the version that you would like to use. 
+3. Clicking on "version history" will provide you with additional information about the text. 
      
 ![](http://i.imgur.com/9vz0XbT.png)       
 
