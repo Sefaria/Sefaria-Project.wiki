@@ -6,6 +6,8 @@ Source sheets include a number of top level fields setting the title, publicatio
 
 Any textual content which a user may edit supports a subset of HTML tags which include: `a`, `b`, `i`, `u`, `em`, `strong`, `small`, `p`, `br`, `div`, `span` and `img`. 
 
+At a minimum sheets must contain a `title` a `status` and sheet level `options`
+
 ## Top Level Fields
 - `title` - HTML of the sheet title. HTML is allowed to format the sheet header, but in UI contexts on the site the title is shown stripped of HTML.
 - `status` - either `unlisted` or `public`, whether or not the sheet is listed among public sheets for all Sefaria users.
