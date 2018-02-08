@@ -83,3 +83,44 @@ A number of fields are set only internal to Sefaria's database and cannot be set
 - `lastModified` - ISO timestamp of the previous modification time, used to check if a sheet has been updated since the client last received its data.
 - `nextNode` - integer used to track the next node ID to assign to a new source. Node IDs are used only for real time collaborative editing. 
 - [on a source] `node` - integer ID of the source used in real time collaborative editing.
+
+## Example Script
+```
+# -*- coding: utf-8 -*-
+"""
+Post sheets to Sefaria using an API Key.
+"""
+import sys
+import json
+import urllib
+import urllib2
+
+sheets = [
+   {"title": "Source Sheet 1 Title" ...},
+   {"title": "Source Sheet 2 Title" ...},
+   ...
+]
+
+for sheet in sheets:
+
+   sheet_json = {}
+   sheet_json["status"] = "public"
+   sheet_json["title"] = sheet["title"]
+   sheet_json["sources"] = []
+   sheet_json["options"] = {"numbered": 0,"assignable": 0,"layout": "sideBySide","boxed": 0,"language": "bilingual","divineNames": "noSub","collaboration": "none", "highlightMode": 0, "bsd": 0,"langLayout": "heRight"}
+
+
+   values = {'json': sheet_json, 'apikey': 'API_KEY'}
+   post = urllib.urlencode(values)  
+
+   req = urllib2.Request("https://www.sefaria.org/api/sheets", post)  
+
+
+   try:
+     response = urllib2.urlopen(req)
+     print "Sheet posted."
+   except urllib2.HTTPError as e:
+     error_message = e.read()
+     print error_message
+
+```
