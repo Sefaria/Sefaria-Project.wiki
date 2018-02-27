@@ -14,7 +14,7 @@
 [Comparing texts](#comparing-texts)           
 [Adding connections](#adding-connections)            
 [Library calendar](#library-calendar)         
-[Changing the language](#changing-the-language)           
+[Viewing options](#viewing-options)           
        
 
 #### Creating and building a source sheet
@@ -374,10 +374,12 @@ For easy access to daily and weekly texts, the library posts the weekly Torah po
 
 ***
 
-#### Changing the language     
-To change the language on any page on the site, toggle between "A" or ״א״ .       
+#### Viewing options     
+There are many options for viewing the texts in the database.
+To make the changes, click on Aא.       
+Select the language, layout, font size, aliyot and vocalization.
 
-![](http://i.imgur.com/pbDQ7gb.png)       
+![](http://i.imgur.com/g1qERQj.png)       
 
 ***
  
