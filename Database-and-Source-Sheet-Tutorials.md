@@ -491,7 +491,7 @@ To add an image, media or MP3 to a source sheet:
     ![](http://i.imgur.com/v3osATJ.png)        
 2. Click on “connection” and all of the connections will appear.      
     ![](http://i.imgur.com/D74EheR.png)       
-3. Select the connection that you want and click “Add to Sheet”.        
+3. Select the connections that you want and click “Add to Sheet”. Multiple connections can be added at one time.       
     ![](http://i.imgur.com/L6sequu.png)      
 
 ***
