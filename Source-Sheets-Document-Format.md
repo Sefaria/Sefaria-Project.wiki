@@ -44,7 +44,7 @@ Determined by the presence of `ref` field. A source that comes from inside the S
 Determined by the presence of either `outsideText` or `outsideBiText` field. This type supports including sources as free HTML which do not appear in the Sefaria library. It may be either a single language or have a bilingual content to mirrors a source. Single language outside texts can be used to insert any need free form HTML into a sheet.
 
 - `outsideText` - HTML of the text for a single language case.
-- `outsideBiText` - objecting consisting of the fields `en` and `he` which contain HTML of the English and Hebrew of the text respectively. Only one of the two fields `outsideText` and `outsideBiText` should be used, not both.
+- `outsideBiText` - an object consisting of the fields `en` and `he` which contain HTML of the English and Hebrew of the text respectively.
 
 ### Comment
 
