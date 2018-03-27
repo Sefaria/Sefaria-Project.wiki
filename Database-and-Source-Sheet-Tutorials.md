@@ -15,7 +15,7 @@
 [Adding connections](#adding-connections)            
 [Library calendar](#library-calendar)         
 [Viewing options](#viewing-options)       
-[Downloading text](#downloading-test)          
+[Downloading text](#downloading-text)          
        
 
 #### Creating and building a source sheet
