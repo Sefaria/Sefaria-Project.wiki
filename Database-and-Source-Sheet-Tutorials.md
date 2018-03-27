@@ -14,7 +14,8 @@
 [Comparing texts](#comparing-texts)           
 [Adding connections](#adding-connections)            
 [Library calendar](#library-calendar)         
-[Viewing options](#viewing-options)           
+[Viewing options](#viewing-options)       
+[Downloading text](#downloading-test)          
        
 
 #### Creating and building a source sheet
@@ -382,7 +383,18 @@ Select the language, layout, font size, aliyot and vocalization.
 ![](http://i.imgur.com/g1qERQj.png)       
 
 ***
- 
+
+#### Downloading text         
+1. Open the book that you would like to download.         
+2. Open the Table of Contents (TOC) by clicking on the name of the book at the top of the page.      
+
+   ![](http://i.imgur.com/IGIdPXa.png)           
+3. Scroll down to the "Download Text" section. Make your selections and download.      
+
+    ![](http://i.imgur.com/g8wwJ5D.png)             
+
+***
+
 #### Overview of a source sheet
 Making source sheets on Sefaria is easy and allows creators to draw together a wide variety of sources, across media, and create a shareable digital product.  
    
