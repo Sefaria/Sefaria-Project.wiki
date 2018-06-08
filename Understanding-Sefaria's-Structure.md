@@ -10,8 +10,8 @@ In Sefaria, texts are structured in a particular fashion. This page is a descrip
 
     * **Language** - the language should be either English or Hebrew. For now, Aramaic should use the Hebrew language setting because it uses the same characters. Most of the time the system will pick up the language automatically, but if it doesn't you can override the default setting.
 
-    * **Version Notes** - some versions (for example, the [JPS 1917 on Genesis](http://www.sefaria.org/Genesis)) will include special notes describing where they came from. These notes can currently only be set by Sefaria personnel, but feel free to [let us know](mailto://hello@sefaria.org) if you think a versions deserves a special note.
+    * **Version Notes** - some versions (for example, the [JPS 1917 on Genesis](http://www.sefaria.org/Genesis)) will include special notes describing where they came from. These notes can currently be set only by Sefaria personnel, but feel free to [let us know](mailto://hello@sefaria.org) if you think a version deserves a special note.
 
-    * **Additional Flags** - Most of the special flags can currently only be set by Sefaria personnel, but some of these flags include the ability to set a license, mark a text as digitized by Sefaria, or lock a text to prevent it from being edited.
+    * **Additional Flags** - Most of the special flags can currently be set only by Sefaria personnel, but some of these flags include the ability to set a license, mark a text as digitized by Sefaria, or lock a text to prevent it from being edited.
 
 * A note on commentaries: commentaries generally mimic the structure of the text they comment on. If each volume of Talmud is its own book ([Berakhot](http://www.sefaria.org/Berakhot), [Shabbat](http://www.sefaria.org/Shabbat), etc.) with its own text name, then the commentaries on the Talmud will be structured the same way ([Tosafot on Berakhot](http://www.sefaria.org/Tosafot_on_Berakhot) and [Tosafot on Shabbat](http://www.sefaria.org/Tosafot_on_Shabbat)). 
