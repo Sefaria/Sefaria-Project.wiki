@@ -1,16 +1,15 @@
-* [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
-* [Shnayim Mikra](http://www.shnayim.com/) 
-* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin).
+* [Sefaria AddOn for Google Docs](https://github.com/shman/SefariaAddOn-Google) - Insert any source from Sefaria directly into your Google docs with beautiful bilingual formatting.
+* [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.* [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
 * [Alexa Torah Scholar](https://github.com/pzp1997/alexa-torah-scholar) - Ask Amazon Alexa to recite verses and commentary from Tanakh!
-* [Sefaria Google AddOn, for Google Docs](https://github.com/shman/SefariaAddOn-Google)
-* [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.
-* [TorahSummary](http://www.torahsummary.com/)
+* [Shnayim Mikra](http://www.shnayim.com/) - Great app and interface for learning Torah and Rashi.
+* [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - Convert an image and Judaic text source into a computer generated micrograph.
+* [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin).
+* [TorahSummary](http://www.torahsummary.com/) - Short summaries of all of Torah with links to the sources.
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
 * [Quantified Cantillation](https://quantifiedcantillation.nl/)
 * [Liz Shayne's Visualizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
 * [Sefaria Networks](https://github.com/DanyaLagos/SefariaNetworksPython) - Project Studying Networks in Python using Sefaria.
 * [Markov Torah](https://sapir.me/markovtorah) - Markov Chain text generation of Hebrew verses using the Tanakh as training data.  
-* [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - convert an image and Judaic text source into a computer generated micrograph.
 (http://www.sefaria.org/linker)
 * [Jewish Interactive](http://jewishinteractive.net/)
 * [Parasha Bytes](https://parashabytes.zemon.name/bytes/) - Explore the foods of the Torah.
