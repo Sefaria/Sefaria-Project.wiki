@@ -3,6 +3,7 @@
 * [Alexa Torah Scholar](https://github.com/pzp1997/alexa-torah-scholar) - Ask Amazon Alexa to recite verses and commentary from Tanakh!
 * [Shnayim Mikra](http://www.shnayim.com/) - Great app and interface for learning Torah and Rashi.
 * [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - Convert an image and Judaic text source into a computer generated micrograph.
+* [TorahBot for Mi Yodea](https://www.reddit.com/r/Judaism/comments/53wa47/introducing_torahbot/) - Cite sources and bring texts automatically into Mi Yodea.
 * [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin).
 * [TorahSummary](http://www.torahsummary.com/) - Short summaries of all of Torah with links to the sources.
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
