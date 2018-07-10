@@ -16,6 +16,9 @@ Place this code on your web page, just before the `</body>` tag.
 ```
 You'll want to use https://www.sefaria.org/linker.js on your https pages.
 
+## Versions
+Now and again we may update the linker to provide additional functionality or modify the interface. If you plan on injecting custom styles, you may prefer to use a specific version of the linker. To do so, just simply append the version number to the base file name of the linker. e.g. `linker.v2.js`. the unversioned `linker.js` file will always be the most up to date. 
+
 ## Options for embed code
 Options can be passed to the call to `sefaria.link()` that will change the behavior of the plugin
 ### `selector`
