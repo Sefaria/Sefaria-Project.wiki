@@ -24,11 +24,9 @@ The `selector` option is used to specify which elements should be checked for re
 If it is not specified, all of the textual content within the `<body>` tag is checked for links. 
 
 ### `mode`
-The `mode` option affects how the found references behave.  If not specified, the default is "popup-hover" mode.
+The `mode` option affects how the found references behave.  If not specified, the default is "popup-click" mode.
 
 The value of `mode` is one of the following strings:
-* "popup-hover" - when the user's mouse hovers over a reference, a popup with the textual content is displayed.  A click on the reference goes to the content in Sefaria. 
-
 * "popup-click" - when the the user clicks on a reference, a popup is displayed with the textual content.  Within the popup is a link to Sefaria.  
 
 * "link" - The references are turned into links, which open in a new browser tab when clicked.  There is no popup with textual content. 
