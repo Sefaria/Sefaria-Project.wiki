@@ -109,8 +109,9 @@ for sheet in sheets:
    sheet_json["sources"] = []
    sheet_json["options"] = {"numbered": 0,"assignable": 0,"layout": "sideBySide","boxed": 0,"language": "bilingual","divineNames": "noSub","collaboration": "none", "highlightMode": 0, "bsd": 0,"langLayout": "heRight"}
 
+   sheet_content = json.dumps(sheet_json)
 
-   values = {'json': sheet_json, 'apikey': 'API_KEY'}
+   values = {'json': sheet_content, 'apikey': 'API_KEY'}
    post = urllib.urlencode(values)  
 
    req = urllib2.Request("https://www.sefaria.org/api/sheets", post)  
