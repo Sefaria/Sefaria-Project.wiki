@@ -14,6 +14,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [[Topics API]]
 * [[Lexicon API]]
 * [Terms API](#term-api)
+* [Calendar API](#calendar-api)
 
 ### What texts are included?
 You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaria.org/texts).
@@ -434,4 +435,97 @@ GET https://www.sefaria.org/api/terms/Maimonides, https://www.sefaria.org/api/te
 	  ],
 	  "name": "Rambam"
 	}
+```
+
+## <a name="calendar-api"></a>Calendar API
+
+### GET /api/calendars
+Returns an array of objects, each representing one of the daily learning sections for the current date. 
+Some calendar items may span several of the array items. For example, if the Haftarah for that week has several parts, each part will be it's own item in the list. 
+
+```
+{
+    "date": "2018-09-20",
+    "calendar_items": [
+        {
+            "order": 1,
+            "displayValue": {
+                "en": "Ha'Azinu",
+                "he": "האזינו"
+            },
+            "url": "Deuteronomy.32.1-52",
+            "category": "Tanakh",
+            "title": {
+                "en": "Parashat Hashavua",
+                "he": "פרשת השבוע"
+            }
+        },
+        {
+            "order": 2,
+            "displayValue": {
+                "en": "II Samuel 22:1-51",
+                "he": "שמואל ב כ״ב:א׳-נ״א"
+            },
+            "url": "II_Samuel.22.1-51",
+            "category": "Tanakh",
+            "title": {
+                "en": "Haftarah",
+                "he": "הפטרה"
+            }
+        },
+        {
+            "order": 3,
+            "displayValue": {
+                "en": "Menachot 41",
+                "he": "מנחות מ״א"
+            },
+            "url": "Menachot.41a",
+            "category": "Talmud",
+            "title": {
+                "en": "Daf Yomi",
+                "he": "דף יומי"
+            }
+        },
+        {
+            "order": 4,
+            "displayValue": {
+                "en": "Genesis 50 (50)",
+                "he": "בראשית נ׳ (50)"
+            },
+            "url": "Genesis.50",
+            "category": "Tanakh",
+            "title": {
+                "en": "929",
+                "he": "929"
+            }
+        },
+        {
+            "order": 5,
+            "displayValue": {
+                "en": "Mishnah Gittin 3:4-5",
+                "he": "משנה גיטין ג׳:ד׳-ה׳"
+            },
+            "url": "Mishnah_Gittin.3.4-5",
+            "category": "Mishnah",
+            "title": {
+                "en": "Daily Mishnah",
+                "he": "משנה יומית"
+            }
+        },
+        {
+            "order": 6,
+            "displayValue": {
+                "en": "Diverse Species 4",
+                "he": "הלכות כלאים ד׳"
+            },
+            "url": "Mishneh_Torah,_Diverse_Species.4",
+            "category": "Halakhah",
+            "title": {
+                "en": "Daily Rambam",
+                "he": "הרמב\"ם היומי"
+            }
+        }
+    ],
+    "timezone": "Asia/Jerusalem"
+}
 ```
