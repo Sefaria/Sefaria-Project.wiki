@@ -3,7 +3,7 @@ Most of the time yes, but you'll need to check the particular text's license or 
 
 Below each version's name there will always be a link to the source where Sefaria acquired this text. For most texts, you'll also see a Creative Commons license, a notice that the text is "Public Domain", or a copyright notice.
 
-Public domain texts can be reused without restriction. Texts with a Creative Commons license may carry requirements to give attribution, share derived work or limit usage in commercial contexts. Click on the CC license you see to learn about its requirements or restrictions. Please note that most of the time, if a text requires attribution, this means giving credit to the original source of the text, not to Sefaria. 
+Public domain texts can be reused without restriction. Texts with a Creative Commons license may carry requirements to give attribution, share derived work or limit usage in commercial contexts. Click on the CC license you see to learn about its requirements or restrictions. Please note that most of the time, if a text requires attribution, this means giving credit to the original source of the text, not to Sefaria.  Texts with an attribution ("BY") clause require attribution if used.  Texts with a non-commercial ("NC") clause can not be legally used for commercial purposes. 
 
 If a text includes a copyright notice, you may not reuse the text without permission from the copyright holder.
 
