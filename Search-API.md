@@ -5,7 +5,7 @@ Makes a query to Sefaria's search engine and returns results. Note our search en
 We expose two endpoints of the ElasticSearch API
 * 
 ### POST /api/search/:index/_search
-#### Make a query to the search database. [Full search documentation here](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/search.html)
+#### Make a query to the search database. [Full search documentation here](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/search.html)
 
 `index`: can be either `text` or `sheet`
 #### `text`
