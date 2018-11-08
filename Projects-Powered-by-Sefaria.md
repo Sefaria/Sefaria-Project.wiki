@@ -21,6 +21,7 @@
 * [Yolaroo Library of Jewish Texts, iOS app](https://itunes.apple.com/us/app/library-of-jewish-texts/id922657343?mt=8) ([code on GitHub](https://github.com/yolaroo/SefariaiOSv0.1))
 * [Tanach Study](https://tanachstudy.com/)
 * [Psheeta](https://psheeta.com) - Personalized learning routines.
+* [Bible Commentary app](https://thebiblecommentary.com/) - an app featuring Sefaria's texts, translations and commentaries.
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
