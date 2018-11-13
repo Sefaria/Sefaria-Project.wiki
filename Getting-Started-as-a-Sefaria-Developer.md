@@ -7,7 +7,7 @@ With the API, you can request data with GET requests, and change data with POST 
 A common use of the write API for a developer is to post a new text.  This involves posting a new [Index record](https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Complex-Texts) using the `/api/v2/raw/index` endpoint, and then a new text record using the `api/texts` endpoint.  
 
 ## Python Code
-The other way to interact with Sefaria is through Python code. Using Python code is always faster than using the API, but can only be done with shell access to the server that you're working on.  It recommended to utilize a hybrid approach, where data is read from a local installation of Sefaria, while changes to the site are uploaded via API.
+The other way to interact with Sefaria is through Python code. Using Python code is always faster than using the API, but can only be done with shell access to the server that you're working on.  We recommend utilizing a hybrid approach, where data is read from a local installation of Sefaria, while changes to the site are uploaded via API.
 
 ### Scripts
 Python scripts generally load the Sefaria code base with `from sefaria.model import *`.  That loads the most commonly used classes and methods.  See [the sefaria.model init.py](https://github.com/Sefaria/Sefaria-Project/blob/master/sefaria/model/__init__.py) for exactly what symbols become available with that import. The most commonly used classes of the code base are [documented here](http://sefaria-project.readthedocs.org/en/latest/).
@@ -18,12 +18,12 @@ For convenience, there is a [[Command Line Interface]] script, which sets the ap
 # Using utilities from Sefaria-Data
 Sefaria-Data is the repository in which we store parsing scripts and source files. For a new parsing project, open up a new folder within Sefaria-Data/sources. Within Sefaria-Data are several utilities which can be very helpful for parsing projects.
 
-One of the most useful modules is Sefaria-Data/sources/functions. This module is currently being refactored, but it still has several useful functions - particularly post_index post_text and post_link. It is important to note that using these functions requires a current API key as well as the destination server outlined in the local_settings file within Sefaria-Data. This file can be viewed on github here:
+One of the most useful modules is Sefaria-Data/sources/functions. This module is currently being refactored, but it still has several useful functions - particularly _post_index_, _post_text_, and _post_link_. It is important to note that using these functions requires a current API key as well as the destination server outlined in the local_settings file within Sefaria-Data. This file can be viewed on github here:
 https://github.com/Sefaria/Sefaria-Data/blob/master/sources/functions.py.
 
 We are currently building a package of reusable functions and classes to help simplify parsing projects. This is located in Sefaria-Data/data-utilities. Several notable functions:
 * getGematria(txt) which will calculate the Gematria of a hebrew text
-* ja_to_xml(ja, section_names, filename='output.xml') will create a representation of a jagged array (nested list of any depth with text at the lowest level) as an xml file. This function takes a jagged array as the first parameter, and a list of strings as the second. These stings should represent the names of each section (i.e. 'chapter', 'verse').
+* ja_to_xml(ja, section_names, filename='output.xml') will create a representation of a jagged array (nested list of any depth with text at the lowest level) as an xml file. This function takes a jagged array as the first parameter, and a list of strings as the second. These strings should represent the names of each section (i.e. 'chapter', 'verse').
 * file_to_ja(...) This function is designed to format a text file into a jagged array structure. Documentation for this function can be found here:
 https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/util.py#L454
 
