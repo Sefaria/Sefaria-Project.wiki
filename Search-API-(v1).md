@@ -1,4 +1,4 @@
-For the simpler version of this API, see LINK. This API is simply a proxy for the ElasticSearch API which can be fairly complicated.
+For the simpler version of this API, see [[Search API (v2)]]. This API is simply a proxy for the ElasticSearch API which can be fairly complicated.
 
 Makes a query to Sefaria's search engine and returns results. Note our search engine is built on ElasticSearch. The current version of ElasticSearch we're using is 6.2.3. To read the complete documentation of their API, see their [full documentation](https://www.elastic.co/guide/en/elasticsearch/reference/6.2/index.html). 
 
