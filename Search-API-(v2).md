@@ -30,7 +30,7 @@ In the POST body, you can include the following keys:
 
 **sort_reverse** `bool` (default=`False`): whether or not to reverse the sort applied on `sort_fields`
 
-**sort_score_missing* `float` (default=`0`): the number used in case there is a value missing in your `sort_field`
+**sort_score_missing** `float` (default=`0`): the number used in case there is a value missing in your `sort_field`
 
 
 ### Return value
