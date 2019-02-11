@@ -69,6 +69,9 @@ Each source object may optionally include an `options` field with a object stori
 - `sourceLayout` - for bilingual sources, whether the layout should be `stacked` or `sideBySide`.
 - `sourceLangLayout` - for side by side bilingual sources, on which side the Hebrew text should display. Either `heLeft` for Hebrew on the left, of `heRight` for Hebrew on the right.
 - `indented` - sets an indentation level for a source. Three levels of indentation are supported with the three values `indented-1`, `indented-2` and `indented-3`. 
+- `sourcePrefix` - a string that contains content that can be displayed as marginalia
+- `PrependRefWithEn` - a string that contains content to prepend before the english reference of a source — 
+- `PrependRefWithHe` - a string that contains content to prepend before the hebrew reference of a 
 
 ## Fields Set only by the Server
 
