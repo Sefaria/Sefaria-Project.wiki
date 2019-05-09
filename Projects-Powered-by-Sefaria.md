@@ -26,7 +26,7 @@
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
-* [Lord Rabbi Jonathan Sacks website](https://rabbisacks.org/)
+* [Lord Rabbi Jonathan Sacks' website](https://rabbisacks.org/)
 * [Orthodox Union](https://www.ou.org/torah/)
 * [Virtual Beit Midrash](http://etzion.org.il/)
 * [Halachipedia](http://halachipedia.com/)
