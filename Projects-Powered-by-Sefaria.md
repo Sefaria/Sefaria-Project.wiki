@@ -13,7 +13,6 @@
 * [Liz Shayne's Visualizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
 * [Sefaria Networks](https://github.com/DanyaLagos/SefariaNetworksPython) - Project Studying Networks in Python using Sefaria.
 * [Markov Torah](https://sapir.me/markovtorah) - Markov Chain text generation of Hebrew verses using the Tanakh as training data.  
-(http://www.sefaria.org/linker)
 * [Jewish Interactive](http://jewishinteractive.net/)
 * [Parasha Bytes](https://parashabytes.zemon.name/bytes/) - Explore the foods of the Torah.
 * [Sefaria .NET Framework](https://github.com/orenfromberg/sefariadotnet)
