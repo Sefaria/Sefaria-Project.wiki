@@ -1,7 +1,7 @@
 * [Sefaria AddOn for Google Docs](https://github.com/shman/SefariaAddOn-Google) - Insert any source from Sefaria directly into your Google docs with beautiful bilingual formatting.
 * [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
-* [AlHaTorah] (https://alhatorah.org/) - Tools for studying Tanakh. Includes biblical commentaries reused from Sefaria.
+* [AlHaTorah](https://alhatorah.org/) - Tools for studying Tanakh. Includes biblical commentaries reused from Sefaria.
 * [Alexa Torah Scholar](https://github.com/pzp1997/alexa-torah-scholar) - Ask Amazon Alexa to recite verses and commentary from Tanakh!
 * [Shnayim Mikra](http://www.shnayim.com/) - Great app and interface for learning Torah and Rashi.
 * [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - Convert an image and Judaic text source into a computer generated micrograph.
