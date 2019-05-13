@@ -32,6 +32,62 @@ In the POST body, you can include the following keys:
 
 **sort_score_missing** `float` (default=`0`): the number used in case there is a value missing in your `sort_field`
 
+### Examples
+
+## Search for 'Moshe' in any text. 
+
+    POST /api/search-wrapper
+    {
+      "query": "Moshe",
+      "type": "text"
+    }
+
+In cURL:
+
+    curl -X POST "https://www.sefaria.org/api/search-wrapper" -d '{"query": "Moshe","type": "text"}'
+
+## Search for 'Moshe' in any source sheet.
+
+    POST /api/search-wrapper
+    {
+      "query": "Moshe",
+      "type": "sheet",
+      "field": "content"  // NOTE: must specify field as 'content' when querying sheets
+    }
+
+In cURL:
+
+    curl -X POST "https://www.sefaria.org/api/search-wrapper" -d '{"query": "Moshe","type": "sheet", "field": "content"}'
+
+## Inexact search for משה רבנו in any text.
+
+Results can have a separation of maximum 10 words between search terms. Also, search terms can have prefixes and can be spelled in מלא/חסר. Inexact search only works for Hebrew queries.
+
+    POST /api/search-wrapper
+    {
+      "query": "משה רבנו",
+      "type": "text",
+      "field": "naive_lemmatizer",
+      "slop": 10  // Maximum distance b/w search terms is 10 words
+    }
+
+In cURL:
+
+    curl -X POST "https://www.sefaria.org/api/search-wrapper" -d '{"query": "משה רבנו","type": "text", "field": "naive_lemmatizer", "slop": 10}'
+
+## Search for 'Moshe' in Talmud Bavli, Mesekhet Berakhot OR anywhere in Midrash
+
+    POST /api/search-wrapper
+    {
+      "query": "Moshe",
+      "type": "text",
+      "filters": ["Talmud/Bavli/Berakhot", "Midrash/*"],
+      "filter_fields": ["path", "path"]
+    }
+
+In cURL:
+
+    curl -X POST "https://www.sefaria.org/api/search-wrapper" -d '{"query": "Moshe","type": "text", "filters": ["Talmud/Bavli/Seder Zeraim/Berakhot", "Midrash"], "filter_fields": ["path", "path"]}'
 
 ### Return value
 
