@@ -36,6 +36,12 @@ The `popupStyles` option allows for custom styling of the popup box - colors, bo
 If present, it must be a dictionary of JavaScript style attributes and their values. 
 See examples below. 
 
+### `contentLang`
+Sets the language used to display the textual content in the popup. Options are `bilingual`, `english`, and `hebrew`. The default value is `bilingual`.
+
+### `interfaceLang`
+Sets the language of the popup interface which controls the text in the bottom bar as well as the orientation from left to right or right to left. Options are `english` or `hebrew`. The default value is `english`.
+
 ## Examples of calling the plugin with options
 Only look for references in paragraphs with a "Torah" class.
 ```
@@ -66,6 +72,13 @@ Do all of the above, together
 			color: "#e3fc11",
                 	border: '4em solid black' 
 		}
+	});
+```
+Use only Hebrew for the interface and content
+```
+	sefaria.link({
+		contentLang: "hebrew",
+		interfaceLang: "hebrew"
 	});
 ```
 
