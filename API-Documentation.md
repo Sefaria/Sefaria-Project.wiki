@@ -159,7 +159,10 @@ Only present if multiple English versions of this text are available, this field
 ```
 
 ## <a name="index-api"></a>Index API
-A text index in Sefaria is a schema describing the names and structure of a text. 
+A text index in Sefaria is a schema describing the names and structure of a text. All of the following APIs can use these URL parameters:
+
+**with_content_counts**
+boolean, if `1` will return the exact length for each JaggedArrayNode in the index
 
 ### GET /api/index/
 Returns an object representing the table of contents of all texts currently known. Texts are grouped by their categories and ordered along with basic metadata for each. Useful for building a table of contents.
