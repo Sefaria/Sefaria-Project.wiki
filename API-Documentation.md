@@ -447,6 +447,18 @@ GET https://www.sefaria.org/api/terms/Maimonides, https://www.sefaria.org/api/te
 Returns an array of objects, each representing one of the daily learning sections for the current date. 
 Some calendar items may span several of the array items. For example, if the Haftarah for that week has several parts, each part will be it's own item in the list. 
 
+#### Parameters
+You can request a particular version of a text by specifying a version title and language, to the parameters `lang` and `version`. `lang` should be a two character language code. Spaces in version may be replaced with underscores ("_").
+
+**day** , **month**, **year**
+Used to specify which day you want the calendars for. Each parameter should be an 1-based int. If left out, the calendars for today will be returned
+
+**diaspora=1**
+Used to specify if you want the parasha according to the diaspora calendar or according to the Israel calendar. Default is `diaspora=0`
+
+**custom**
+Controls whether Haftara is returned according to `ashkenazi` or `sephardi` custom. Default is `sephardi`.
+
 ```
 {
     "date": "2018-09-20",
