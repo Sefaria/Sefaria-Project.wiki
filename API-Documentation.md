@@ -68,9 +68,6 @@ The name of the version of the Hebrew text.
 **length**
 The length of the text in its highest level section, in this case Kohelet has 12 chapters.
 
-**maps**
-An array of maps between strings and deeper sections of the text (currently called "Shorthands" in the Sefaria interface). Used to give names to segments of text. E.g, "Rambam Laws of Human Dispositions" maps to "Mishneh Torah 1:2".
-
 **next**
 A ref of the next section of text, if any.
 
