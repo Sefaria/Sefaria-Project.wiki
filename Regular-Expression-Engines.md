@@ -21,7 +21,7 @@ make testinstall
 ``` 
 
 ### Pthread Errors
-Some systems see pthread errors during compilation. (See: https://code.google.com/p/re2/issues/detail?id=100) 
+Some systems see pthread errors during compilation. 
 If you see this error, change the following in Makefile:
 `LDFLAGS?=-lpthread`
 In this case, you can ignore the errors in `make testinstall`
