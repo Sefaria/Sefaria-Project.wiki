@@ -13,7 +13,7 @@ To install the python re2 engine, you will need to install the Python developmen
 Compile and install Google's re2 code (https://github.com/google/re2/wiki/Install) with the following:
 
 ```
-git clone https://code.googlesource.com/re2
+git clone https://github.com/google/re2.git
 cd re2
 make test
 make install
