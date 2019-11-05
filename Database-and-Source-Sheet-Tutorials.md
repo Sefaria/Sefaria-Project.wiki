@@ -340,7 +340,7 @@ To compare texts:
 ***
 
 #### Adding connections           
-You can may manually add connections that don't already exist in the database.          
+You can manually add connections that don't already exist in the database.          
 
 To add a connection follow these steps:
         
