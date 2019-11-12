@@ -11,7 +11,6 @@ Place this code on your web page, just before the `</body>` tag.
 	    sefaria.link();
 	</script>
 ```
-You'll want to use https://www.sefaria.org/linker.js on your https pages.
 
 ## Versions
 Now and again we may update the linker to provide additional functionality or modify the interface. If you plan on injecting custom styles, you may prefer to use a specific version of the linker. To do so, just simply append the version number to the base file name of the linker. e.g. `linker.v2.js`. the unversioned `linker.js` file will always be the most up to date. 
@@ -109,6 +108,6 @@ Going into a bit more detail:
   * `Rif Shabbat 7b` (Refers to 7b in 'dapei ha Rif')
 
 Where we will fail to capture the reference is when the title is interwoven in the text.  For example:
-`Mishnah Taanit 4:3` would work well, but `In the 3rd Mishnah of Taanit, chapter 4` would fail to match.  The general rule is - cite completely, and don't mix anything into the citation.  That will work well for most of the core canon - Tanach, Mishnah, Tosefta, Talmud, Midrash, Zohar, etc. 
+`Mishnah Taanit 4:3` would work well, but `In the 3rd Mishnah of Taanit, chapter 4` would fail to match.  The general rule is - cite completely, and don't mix anything into the citation.  That will work well for most of the core canon - Tanakh, Mishnah, Tosefta, Talmud, Midrash, Zohar, etc. 
 
 Where it gets trickier is with texts that have a complex structure.  For example, to cite the Four Questions in the Haggadah, this citation would work: `Haggadah, Magid, Four Questions`, as would a number of variants.  Still - it's unlikely that a citation like that will occur on its own.  The Mishneh Torah is a similar situation - we record many variants of section names of the Mishneh Torah, but citations are hard to get right without looking at exactly how its recorded in our system.  A foolproof way of always getting a good reference is to navigate to the text on Sefaria, select the text, and copy the citation from the URL.  
