@@ -34,3 +34,7 @@ git clone git://github.com/axiak/pyre2.git
 cd pyre2
 sudo python setup.py install  # If using a virtualenv, don't use sudo
 ```
+Alternatively, one can install using pip and the git repository:
+```
+pip3 install https://github.com/andreasvc/pyre2/archive/master.zip
+```
