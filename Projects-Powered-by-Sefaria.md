@@ -23,6 +23,9 @@
 * [Tanach Study](https://tanachstudy.com/)
 * [Psheeta](https://psheeta.com) - Personalized learning routines.
 * [Bible Commentary app](https://thebiblecommentary.com/) - an app featuring Sefaria's texts, translations and commentaries.
+* [Hadran](https://hadran.org.il) - Inspiring Women to Learn Talmud.  Daf Yomi classes, using Sefaria text. 
+* [AllDaf](https://alldaf.org/) - Daf Yomi App from the OU - English text from Sefaria
+* [The Daf Yomi Portal](http://daf-yomi.com/dafYomi.aspx) - Daf Yomi App - English text from Sefaria
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
