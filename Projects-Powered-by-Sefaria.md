@@ -1,5 +1,5 @@
 * [Sefaria AddOn for Google Docs](https://github.com/shman/SefariaAddOn-Google) - Insert any source from Sefaria directly into your Google docs with beautiful bilingual formatting.
-* [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.
+* [Kindle Seforim](https://kindleseforim.paritcher.com/) - Making Sefaria texts readable on Kindle. 
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
 * [AlHaTorah](https://alhatorah.org/) - Tools for studying Tanakh. Includes biblical commentaries reused from Sefaria.
 * [Koveah](https://koveah.org) - Tool to create your own custom learning schedule using Sefaria's text.
@@ -16,6 +16,7 @@
 * [Markov Torah](https://sapir.me/markovtorah) - Markov Chain text generation of Hebrew verses using the Tanakh as training data.  
 * [Jewish Interactive](http://jewishinteractive.net/)
 * [Parasha Bytes](https://parashabytes.zemon.name/bytes/) - Explore the foods of the Torah.
+* [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.
 * [Sefaria .NET Framework](https://github.com/orenfromberg/sefariadotnet)
 * [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App including offline access to the full Sefaria Library and to all connections. The Creators of this app have adapted their work together with Sefaria to create [Sefaria's official Android App](https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en).
 * OnYourWay - includes texts and commentaries from Sefaria's library. [Tanach](https://itunes.apple.com/us/app/bible-to-go-tn-k-ldrk/id997079965?mt=8), [Mishnah](https://itunes.apple.com/us/app/mishnah-to-go-msnh-ldrk/id975033612?mt=8), and [Daf Yomi](https://itunes.apple.com/us/app/daf-yomi-hdp-hywmy/id981030098?mt=8).
