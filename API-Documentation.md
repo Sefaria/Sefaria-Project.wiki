@@ -450,6 +450,9 @@ You can request a particular version of a text by specifying a version title and
 **day** , **month**, **year**
 Used to specify which day you want the calendars for. Each parameter should be an 1-based int. If left out, the calendars for today will be returned
 
+**timezone**
+Used to localize the time for the requested calendars. Must be a valid [IANA time zone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) string, such as `Asia/Jerusalem`, `America/New_York`, `Europe/Paris`, etc.
+
 **diaspora=1**
 Used to specify if you want the parasha according to the diaspora calendar or according to the Israel calendar. Default is `diaspora=0`
 
