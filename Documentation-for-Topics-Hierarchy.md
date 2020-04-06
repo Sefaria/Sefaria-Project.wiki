@@ -35,3 +35,74 @@ Below are some notes should help give an idea of what each node means.
 |one-dimensional-continuant-fiat-boundary|One-dimensional Continuant Fiat Boundary||continuant-fiat-boundary|
 |two-dimensional-continuant-fiat-boundary|Two-dimensional Continuant Fiat Boundary||continuant-fiat-boundary|
 |function|Function||disposition|
+
+# Overview of Sefaria Nodes
+Below are some of the most important nodes Sefaria added to the ontology. Many are self-explanatory.
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|musical-process|Musical Process||art|
+|fasting|Fasting||days|
+|freedom|Freedom||disposition|
+|middot|Middot||disposition|
+|emotions|Emotions||disposition|
+|knowledge|Knowledge||disposition|
+|theological-tenets|Theological Tenets||religion|
+|philosophy|Philosophy||generically-dependent-continuant|
+|halakhah|Halakhah||law|
+|science|Science||generically-dependent-continuant|
+|language-entity|Language Entity||generically-dependent-continuant|
+|texts|Texts||generically-dependent-continuant|
+|ethics|Ethics||generically-dependent-continuant|
+|group-of-people|Group of People||group-of-living-creatures|
+|group-of-animals|Group of Animals||group-of-living-creatures|
+|group-of-plants|Group of Plants||group-of-living-creatures|
+|peoples|Peoples||group-of-people|
+|halachic-principles|Halachic Principles||halakhah|
+|rabbinic-holidays|Rabbanic Holidays||holidays|
+|torah-holidays|Torah Holidays||holidays|
+|food|Food||inanimate-object|
+|language|Language||language-entity|
+|letters|Letters||language-entity|
+|phrase|Phrase||language-entity|
+|animals|Animal||living-creature|
+|people|People||living-creature|
+|plants|Plants||living-creature|
+|living-creature|Living Creature||object|
+|inanimate-object|Inanimate Object||object|
+|group-of-living-creatures|Group of Living Creatures||object-aggregate|
+|group-of-inanimate-objects|Group of Inanimate Objects||object-aggregate|
+|weeks|Weeks||one-dimensional-temporal-region|
+|months|Months||one-dimensional-temporal-region|
+|seasons|Seasons||one-dimensional-temporal-region|
+|years|Years||one-dimensional-temporal-region|
+|holidays|Holidays||one-dimensional-temporal-region|
+|part-of-day|Part of Day||one-dimensional-temporal-region|
+|days|Days||one-dimensional-temporal-region|
+|biblical-figures|Biblical Figures||People|
+|mishnaic-people|Mishnaic People||People|
+|talmudic-people|Talmudic People||People|
+|geon-person|Geon Person||People|
+|rishon-person|Rishon Person||People|
+|achron-person|Achron Person||People|
+|modern-person|Modern Person||People|
+|religion|Religion||philosophy|
+|magic|Magic||philosophy|
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
