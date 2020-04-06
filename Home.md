@@ -36,6 +36,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [Python Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * [[Sefaria.js]]
 * [[Projects for Volunteer Developers]]
+* [[Documentation for Topics Hierarchy]]
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) for Sefaria-Project
 * [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
 
