@@ -36,6 +36,22 @@
 * [Virtual Beit Midrash](http://etzion.org.il/)
 * [Halachipedia](http://halachipedia.com/)
 * [Torah in Motion](http://http://www.torahinmotion.org/)
+* [Tradition Online](https://traditiononline.org)
+* [WebYeshiva](https://www.webyeshiva.org)
+* [The Open Siddur Project](https://opensiddur.org)
+* [ParashaNut](https://parshanut.com)
+* [Real Clear Daf](https://www.realcleardaf.com)
+* [The Lehrhaus](https://thelehrhaus.com)
+* [Nach Nook](https://www.nachnook.com)
+* [Sinai Living Judaism](https://www.sinaileeds.uk)
+* [Congregation Beth Jacob, Redwood City](https://bethjacobrwc.org)
+* [Partners in Torah](https://www.partnersintorah.org)
+* [Rabbi Sharon Sobel](https://www.rabbisharonsobel.com)
+* [בית הלל](https://www.beithillel.org.il)
+* [סִינַי](https://www.sinai.org.il)
+* [אתר לבנ"ה](https://levana.org.il)
+* [וּכְשֵׁם שֶׁאֲנִי – האתר של יצחק לאווי](https://yitzchoklowy.com)
+
 
 Please note: while we make out text, data and code available for others to reuse, the same is not true the name "Sefaria" and our logo, which are under trademark. The reason for this to keep clear to users whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
 
