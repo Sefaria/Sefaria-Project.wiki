@@ -43,31 +43,37 @@ Below are some notes should help give an idea of what each node means.
 |function|Function||disposition|
 
 # Overview of Sefaria Nodes
-Below are some of the most important nodes Sefaria added to the ontology. Many are self-explanatory.
+Below are some of the most important nodes Sefaria added to the ontology. Many are self-explanatory. They are broken up by which BFO node they're under.
 
-## Occurents
+## Process (aka Acts)
+
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
 |musical-process|Musical Process||art|
-|fasting|Fasting||days|
-|rabbinic-holidays|Rabbanic Holidays||holidays|
-|torah-holidays|Torah Holidays||holidays|
-|weeks|Weeks||one-dimensional-temporal-region|
-|months|Months||one-dimensional-temporal-region|
-|seasons|Seasons||one-dimensional-temporal-region|
-|years|Years||one-dimensional-temporal-region|
-|holidays|Holidays||one-dimensional-temporal-region|
-|part-of-day|Part of Day||one-dimensional-temporal-region|
-|days|Days||one-dimensional-temporal-region|
 |history|History||acts|
 |lifecycle-events|Lifecycle Events||acts|
 |halachic-process|Halachic Process||acts|
 |art|Art||acts|
 |weather|Weather||acts|
-|shalosh-regalim|Shalosh Regalim||torah-holidays|
-|high-holidays|High Holidays||torah-holidays|
 |theological-process|Theological Process||acts|
 |biblical-event|Biblical Event||history|
+
+## Temporal Region
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|weeks|Weeks||one-dimensional-temporal-region|
+|months|Months||one-dimensional-temporal-region|
+|seasons|Seasons||one-dimensional-temporal-region|
+|years|Years||one-dimensional-temporal-region|
+|part-of-day|Part of Day||one-dimensional-temporal-region|
+|days|Days||one-dimensional-temporal-region|
+|fasting|Fasting||days|
+|holidays|Holidays||one-dimensional-temporal-region|
+|rabbinic-holidays|Rabbanic Holidays||holidays|
+|torah-holidays|Torah Holidays||holidays|
+|shalosh-regalim|Shalosh Regalim||torah-holidays|
+|high-holidays|High Holidays||torah-holidays|
 
 ## Realizable Entity
 
@@ -77,73 +83,75 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |middot|Middot||disposition|
 |emotions|Emotions||disposition|
 |knowledge|Knowledge||disposition|
-|halachic-role-of-inanimate-object|Halachic Role of Inanimate Object||halachic-role|
-|halachic-role-of-person|Halachic Role of Person||halachic-role, role-of-person|
-|role-of-person|Role of Person||role|
-|family-roles|Family Roles||role-of-person|
-|vocations|||role-of-person|
 |divine-names|Divine Names||role|
 |halachic-role|Halachic Role||role|
+|role-of-person|Role of Person||role|
+|halachic-role-of-inanimate-object|Halachic Role of Inanimate Object||halachic-role|
+|halachic-role-of-person|Halachic Role of Person||halachic-role, role-of-person|
+|family-roles|Family Roles||role-of-person|
+|vocations|||role-of-person|
+
 
 ## Qualities
 
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
+|halachic-quality|Halachic Quality||quality|
 |material-quality|Material Quality||quality|
 |numbers|Numbers||quality|
 |relational-quality|Relational Quality||quality|
 |colors|Colors||material-quality|
 |preposition|Preposition||relational-quality|
-|specific-person-relationship|Specific Person Relationship||relational-quality|
 |covenants|Covenants||relational-quality|
-|halachic-quality|Halachic Quality||quality|
+|specific-person-relationship|Specific Person Relationship||relational-quality|
 |specific-biblical-person-relationship|Specific Biblical Person Relationship||specific-person-relationship|
 
 ## Generically Dependent Continuants
 
+The topic `religion` here should likely be called `religious-idea` or something similar.
+
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
-|biblical-source|Biblical Source||texts|
-|words|Words||language-entity|
 |laws|Laws||generically-dependent-continuant|
-|theological-tenets|Theological Tenets||religion|
 |philosophy|Philosophy||generically-dependent-continuant|
-|halakhah|Halakhah||law|
 |science|Science||generically-dependent-continuant|
 |language-entity|Language Entity||generically-dependent-continuant|
 |texts|Texts||generically-dependent-continuant|
 |ethics|Ethics||generically-dependent-continuant|
+|halakhah|Halakhah||law|
 |halachic-principles|Halachic Principles||halakhah|
 |language|Language||language-entity|
 |letters|Letters||language-entity|
 |phrase|Phrase||language-entity|
+|words|Words||language-entity|
 |religion|Religion||philosophy|
 |magic|Magic||philosophy|
 |angles-and-demons|Angles and Demons||religion|
 |spiritual-places|Spiritual Places||religion|
+|theological-tenets|Theological Tenets||religion|
+|biblical-source|Biblical Source||texts|
 
 ## Object Aggregate
 
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
-|group-of-people|Group of People||group-of-living-creatures|
-|group-of-animals|Group of Animals||group-of-living-creatures|
-|group-of-plants|Group of Plants||group-of-living-creatures|
-|peoples|Peoples||group-of-people|
 |group-of-living-creatures|Group of Living Creatures||object-aggregate|
 |group-of-inanimate-objects|Group of Inanimate Objects||object-aggregate|
-
+|group-of-animals|Group of Animals||group-of-living-creatures|
+|group-of-plants|Group of Plants||group-of-living-creatures|
+|group-of-people|Group of People||group-of-living-creatures|
+|peoples|Peoples||group-of-people|
 
 ## Object
 
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
+|living-creature|Living Creature||object|
+|inanimate-object|Inanimate Object||object|
 |food|Food||inanimate-object|
 |animals|Animal||living-creature|
 |people|People||living-creature|
 |plants|Plants||living-creature|
-|living-creature|Living Creature||object|
-|inanimate-object|Inanimate Object||object|
 |biblical-figures|Biblical Figures||People|
 |mishnaic-people|Mishnaic People||People|
 |talmudic-people|Talmudic People||People|
@@ -166,7 +174,6 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |geography|Geography||places|
 |geographic-features|Geographic Features||places|
 |structures|Structures||places|
-
 
 ## Fiat Object Part
 
