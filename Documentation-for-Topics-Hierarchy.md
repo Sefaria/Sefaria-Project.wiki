@@ -45,39 +45,13 @@ Below are some notes should help give an idea of what each node means.
 # Overview of Sefaria Nodes
 Below are some of the most important nodes Sefaria added to the ontology. Many are self-explanatory.
 
+## Occurents
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
 |musical-process|Musical Process||art|
 |fasting|Fasting||days|
-|freedom|Freedom||disposition|
-|middot|Middot||disposition|
-|emotions|Emotions||disposition|
-|knowledge|Knowledge||disposition|
-|theological-tenets|Theological Tenets||religion|
-|philosophy|Philosophy||generically-dependent-continuant|
-|halakhah|Halakhah||law|
-|science|Science||generically-dependent-continuant|
-|language-entity|Language Entity||generically-dependent-continuant|
-|texts|Texts||generically-dependent-continuant|
-|ethics|Ethics||generically-dependent-continuant|
-|group-of-people|Group of People||group-of-living-creatures|
-|group-of-animals|Group of Animals||group-of-living-creatures|
-|group-of-plants|Group of Plants||group-of-living-creatures|
-|peoples|Peoples||group-of-people|
-|halachic-principles|Halachic Principles||halakhah|
 |rabbinic-holidays|Rabbanic Holidays||holidays|
 |torah-holidays|Torah Holidays||holidays|
-|food|Food||inanimate-object|
-|language|Language||language-entity|
-|letters|Letters||language-entity|
-|phrase|Phrase||language-entity|
-|animals|Animal||living-creature|
-|people|People||living-creature|
-|plants|Plants||living-creature|
-|living-creature|Living Creature||object|
-|inanimate-object|Inanimate Object||object|
-|group-of-living-creatures|Group of Living Creatures||object-aggregate|
-|group-of-inanimate-objects|Group of Inanimate Objects||object-aggregate|
 |weeks|Weeks||one-dimensional-temporal-region|
 |months|Months||one-dimensional-temporal-region|
 |seasons|Seasons||one-dimensional-temporal-region|
@@ -85,20 +59,36 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |holidays|Holidays||one-dimensional-temporal-region|
 |part-of-day|Part of Day||one-dimensional-temporal-region|
 |days|Days||one-dimensional-temporal-region|
-|biblical-figures|Biblical Figures||People|
-|mishnaic-people|Mishnaic People||People|
-|talmudic-people|Talmudic People||People|
-|geon-person|Geon Person||People|
-|rishon-person|Rishon Person||People|
-|achron-person|Achron Person||People|
-|modern-person|Modern Person||People|
-|religion|Religion||philosophy|
-|magic|Magic||philosophy|
 |history|History||acts|
 |lifecycle-events|Lifecycle Events||acts|
 |halachic-process|Halachic Process||acts|
 |art|Art||acts|
 |weather|Weather||acts|
+|shalosh-regalim|Shalosh Regalim||torah-holidays|
+|high-holidays|High Holidays||torah-holidays|
+|theological-process|Theological Process||acts|
+|biblical-event|Biblical Event||history|
+
+## Realizable Entity
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|freedom|Freedom||disposition|
+|middot|Middot||disposition|
+|emotions|Emotions||disposition|
+|knowledge|Knowledge||disposition|
+|halachic-role-of-inanimate-object|Halachic Role of Inanimate Object||halachic-role|
+|halachic-role-of-person|Halachic Role of Person||halachic-role, role-of-person|
+|role-of-person|Role of Person||role|
+|family-roles|Family Roles||role-of-person|
+|vocations|||role-of-person|
+|divine-names|Divine Names||role|
+|halachic-role|Halachic Role||role|
+
+## Qualities
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
 |material-quality|Material Quality||quality|
 |numbers|Numbers||quality|
 |relational-quality|Relational Quality||quality|
@@ -106,28 +96,61 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |preposition|Preposition||relational-quality|
 |specific-person-relationship|Specific Person Relationship||relational-quality|
 |covenants|Covenants||relational-quality|
-|divine-names|Divine Names||role|
-|geography|Geography||places|
-|geographic-features|Geographic Features||places|
-|structures|Structures||places|
-|angles-and-demons|Angles and Demons||religion|
-|spiritual-places|Spiritual Places||religion|
-|shalosh-regalim|Shalosh Regalim||torah-holidays|
-|high-holidays|High Holidays||torah-holidays|
-|halachic-role|Halachic Role||role|
 |halachic-quality|Halachic Quality||quality|
 |specific-biblical-person-relationship|Specific Biblical Person Relationship||specific-person-relationship|
+
+## Generically Dependent Continuants
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
 |biblical-source|Biblical Source||texts|
 |words|Words||language-entity|
-|theological-process|Theological Process||acts|
-|biblical-event|Biblical Event||history|
 |laws|Laws||generically-dependent-continuant|
-|body-parts|Body Parts||fiat-object-part|
-|halachic-role-of-inanimate-object|Halachic Role of Inanimate Object||halachic-role|
-|halachic-role-of-person|Halachic Role of Person||halachic-role, role-of-person|
-|role-of-person|Role of Person||role|
-|family-roles|Family Roles||role-of-person|
-|vocations|||role-of-person|
+|theological-tenets|Theological Tenets||religion|
+|philosophy|Philosophy||generically-dependent-continuant|
+|halakhah|Halakhah||law|
+|science|Science||generically-dependent-continuant|
+|language-entity|Language Entity||generically-dependent-continuant|
+|texts|Texts||generically-dependent-continuant|
+|ethics|Ethics||generically-dependent-continuant|
+|halachic-principles|Halachic Principles||halakhah|
+|language|Language||language-entity|
+|letters|Letters||language-entity|
+|phrase|Phrase||language-entity|
+|religion|Religion||philosophy|
+|magic|Magic||philosophy|
+|angles-and-demons|Angles and Demons||religion|
+|spiritual-places|Spiritual Places||religion|
+
+## Object Aggregate
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|group-of-people|Group of People||group-of-living-creatures|
+|group-of-animals|Group of Animals||group-of-living-creatures|
+|group-of-plants|Group of Plants||group-of-living-creatures|
+|peoples|Peoples||group-of-people|
+|group-of-living-creatures|Group of Living Creatures||object-aggregate|
+|group-of-inanimate-objects|Group of Inanimate Objects||object-aggregate|
+
+
+## Object
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|food|Food||inanimate-object|
+|animals|Animal||living-creature|
+|people|People||living-creature|
+|plants|Plants||living-creature|
+|living-creature|Living Creature||object|
+|inanimate-object|Inanimate Object||object|
+|biblical-figures|Biblical Figures||People|
+|mishnaic-people|Mishnaic People||People|
+|talmudic-people|Talmudic People||People|
+|geon-person|Geon Person||People|
+|rishon-person|Rishon Person||People|
+|achron-person|Achron Person||People|
+|modern-person|Modern Person||People|
 |mammals|Mammals||animals|
 |fish|Mammals||animals|
 |birds|Birds||animals|
@@ -135,6 +158,21 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |reptiles|Reptiles||animals|
 |amphibians|Amphibians||animals|
 |worms|Worms||animals|
+
+## Immaterial Entity
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|geography|Geography||places|
+|geographic-features|Geographic Features||places|
+|structures|Structures||places|
+
+
+## Fiat Object Part
+
+| `slug` |  Name |  Description |  Parents |
+|---|---|---|---|
+|body-parts|Body Parts||fiat-object-part|
 
 # Overview of Sefaria link types
 
