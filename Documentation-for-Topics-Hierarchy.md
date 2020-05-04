@@ -1,6 +1,8 @@
 Sefaria's Topics collection is organized as an ontology based on [BFO](https://en.wikipedia.org/wiki/Basic_Formal_Ontology). Below is a basic overview of BFO's structure followed by some of the more important nodes Sefaria added. The `slug` is the unique ID used in our database.
 
 [BFO Overview](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#BFO-Overview)
+[Overview of Sefaria Nodes](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-nodes)
+[Overview of Sefaria link types](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-link-types)
 
 # BFO Overview
 For a complete documentation of BFO see [here](https://github.com/BFO-ontology/BFO#implementations)
@@ -108,3 +110,12 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |||||
 |||||
 |||||
+
+# Overview of Sefaria link types
+
+Below is an exhaustive list of all of the link types that can exist between nodes. Each topic link in our database must be of one of these types. 
+
+| `slug` | `inverseSlug` |  Description |
+|---|---|---|
+|is-a|is-category-of|Describes ontological hierarchy between nodes. A - is-a -> B implies that B is a more general type of A|
+|displays-under|displays-above|Describes display structure of nodes. This is used to display the table of contents for topics on Sefaria's frontend|
