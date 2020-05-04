@@ -1,19 +1,21 @@
 Sefaria's Topics collection is organized as an ontology based on [BFO](https://en.wikipedia.org/wiki/Basic_Formal_Ontology). Below is a basic overview of BFO's structure followed by some of the more important nodes Sefaria added. The `slug` is the unique ID used in our database.
 
+[BFO Overview](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#BFO-Overview)
+
 # BFO Overview
-For a complete documentation of BFO see [here](file:///Users/nss/Downloads/BFO2-Reference.pdf)
+For a complete documentation of BFO see [here](https://github.com/BFO-ontology/BFO#implementations)
 Below are some notes should help give an idea of what each node means.
 
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
 | entity  |  Entity |  Root node |  N/A |
-|  continuant | Continuant  |  Can only be slice in space and not in time. entity that continues to exist through time while maintaining it’s identity | entity  |
+|  continuant | Continuant  |  Can only be sliced in space and not in time. Entity that continues to exist through time while maintaining it’s identity | entity  |
 | occurent  | Occurent  | Where continuants get applied / executed. Can be sliced in time.  |  entity |
-| independent-continuant | Independent Continuant | Exists independent of anything else. people, planets, ping pong balls | continuant |
-| specifically-dependent-continuant | Specifically Dependent Continuant | Ex: qualities. requires some other instance to exist for it to exist. can’t have headache without head. can’t have color without surface | continuant |
-| generically-dependent-continuant | Generically Dependent Continuant | Ex: PDF File or a law. Not dependent on a single entity to exist but dependent in general on another entity |continuant|
+| independent-continuant | Independent Continuant | Exists independent of anything else. Ex: People, planets, ping pong balls. | continuant |
+| specifically-dependent-continuant | Specifically Dependent Continuant | Ex: qualities. Requires some other instance to exist for it to exist. Can’t have headache without head. Can’t have color without surface | continuant |
+| generically-dependent-continuant | Generically Dependent Continuant | Ex: PDF file or a law. Not dependent on a single entity to exist but dependent in general on another entity |continuant|
 |acts|Process|Always is 1d. An act which takes time to complete|occurent|
-|process-boundary|Process Boundary|Beginning of process, end, threshold in process. by definition occupies 0d temporal region|occurent|
+|process-boundary|Process Boundary|Beginning of process, end, threshold in process. By definition occupies 0d temporal region|occurent|
 |temporal-region|Temporal Region|A temporal region is an occurrent entity that is part of time as defined relative to some reference frame.|occurent|
 |spatiotemporal-region|Spatiotemporal Region| A spatiotemporal region is an occurrent entity that is part of spacetime.|occurent|
 |material-entity|Material Entity|Rough Definition: Everything that has molecules as parts|independent-continuant|
