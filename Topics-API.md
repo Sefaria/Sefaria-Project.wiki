@@ -36,9 +36,11 @@ Results are an array with elements similar to the one below.
 
 ### GET /api/topics/:topic
 
+Returns information about a specific topic. `topic` is meant to be the `slug` of the 
+
 |Param|Default|Explanation|
 |---|---|---|
-|with_links|0|1 or 0. If 1, includes intra-topic links in the result|
-|annotate_links|0|1 or 0. If 1, |
-|group_related|0|1 or 0. If 1, |
-|with_refs|0|1 or 0. If 1, |
+|with_links|0|1 or 0. If 1, includes intra-topic links in the result, under `links`|
+|annotate_links|0|1 or 0. If 1, adds the following fields to each intra-topic link: `title`, `titleIsTransliteration`, `shouldDisplay`, `order`.|
+|group_related|0|1 or 0. If 1, groups link types with the `groupRelated` key set to true. This will simulate how the sidebar looks on the Sefaria site.|
+|with_refs|0|1 or 0. If 1, add refs tagged with this topic under the `refs` key.|
