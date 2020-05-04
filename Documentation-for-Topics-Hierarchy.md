@@ -94,24 +94,47 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 |modern-person|Modern Person||People|
 |religion|Religion||philosophy|
 |magic|Magic||philosophy|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+|history|History||acts|
+|lifecycle-events|Lifecycle Events||acts|
+|halachic-process|Halachic Process||acts|
+|art|Art||acts|
+|weather|Weather||acts|
+|material-quality|Material Quality||quality|
+|numbers|Numbers||quality|
+|relational-quality|Relational Quality||quality|
+|colors|Colors||material-quality|
+|preposition|Preposition||relational-quality|
+|specific-person-relationship|Specific Person Relationship||relational-quality|
+|covenants|Covenants||relational-quality|
+|divine-names|Divine Names||role|
+|geography|Geography||places|
+|geographic-features|Geographic Features||places|
+|structures|Structures||places|
+|angles-and-demons|Angles and Demons||religion|
+|spiritual-places|Spiritual Places||religion|
+|shalosh-regalim|Shalosh Regalim||torah-holidays|
+|high-holidays|High Holidays||torah-holidays|
+|halachic-role|Halachic Role||role|
+|halachic-quality|Halachic Quality||quality|
+|specific-biblical-person-relationship|Specific Biblical Person Relationship||specific-person-relationship|
+|biblical-source|Biblical Source||texts|
+|words|Words||language-entity|
+|theological-process|Theological Process||acts|
+|biblical-event|Biblical Event||history|
+|laws|Laws||generically-dependent-continuant|
+|body-parts|Body Parts||fiat-object-part|
+|halachic-role-of-inanimate-object|Halachic Role of Inanimate Object||halachic-role|
+|halachic-role-of-person|Halachic Role of Person||halachic-role, role-of-person|
+|role-of-person|Role of Person||role|
+|family-roles|Family Roles||role-of-person|
+|vocations|||role-of-person|
+|mammals|Mammals||animals|
+|fish|Mammals||animals|
+|birds|Birds||animals|
+|bugs|Bugs||animals|
+|reptiles|Reptiles||animals|
+|amphibians|Amphibians||animals|
+|worms|Worms||animals|
 
 # Overview of Sefaria link types
 
@@ -138,19 +161,21 @@ The following are link types that are meant to connect two different people
 |child-of|parent-of||
 |child-in-law-of|parent-in-law-of||
 |sibling-of|sibling-of||
-|descendant-of|ancestor-of||
-|taught|learned-from||
-|corresponded-with|corresponded-with||
-|opposed|opposed||
+|descendant-of|ancestor-of|used for relating a famous descendant to their ancestor. e.g. david -descendant-of-> ruth|
+|taught|learned-from|usually used for relating a rabbi and his student|
+|corresponded-with|corresponded-with|Two people who spoke with each other (and do not fit under another link type)|
+|opposed|opposed|Two people who were opposed to each other in their views|
 |cousin-of|cousin-of||
 |spouse-of|spouse-of||
-|has-role|role-of||
-|gender-of|has-gender||
 
 ## Link types between other types of nodes
 
+Each link type is only valid if the `fromTopic` is of type `Valid From` and if the `toTopic` is of type `Valid To`
+
 | `slug` | `inverseSlug` |  Description | Valid From | Valid To
 |---|---|---|---|---|
+|has-role|role-of|physical entity which has a social role. e.g. david -has-role-> king|material-entity|role|
+|gender-of|has-gender|Gender of a person. e.g. male -gender-of-> david|gender|people|
 |person-participates-in-event|event-has-person-participant|person which participates in an historical event|people|history|
 |adjacent-to|adjacent-to|independent thing which is next to another thing. e.g. menorah -adjacent-to-> shulchan|independent-continuant|independent-continuant|
 |causes|has-cause|an action which causes another action|acts|acts|
@@ -172,9 +197,8 @@ The following link types can connect any two nodes
 |---|---|---|
 |is-a|is-category-of|Describes ontological hierarchy between nodes. A - is-a -> B implies that B is a more general type of A|
 |displays-under|displays-above|Describes display structure of nodes. This is used to display the table of contents for topics on Sefaria's frontend|
-|synonymous-with|synonymous-with||
-|alternate-spelling-of|alternate-spelling-of||
-|similar-to|similar-to||
-|dissimilar-to|dissimilar-to||
-|related-to|related-to||
-|sheets-related-to|has-sheets-related-to||
+|synonymous-with|synonymous-with|two topics which are almost always interchangable. e.g. totafot -synonymous-with-> teffilin|
+|similar-to|similar-to|Two topics which are similar in many of their attributes. e.g. saving -similar-to-> rescuing|
+|dissimilar-to|dissimilar-to|Two topics which are not similar in many of their attributes. e.g. work -dissimilar-to-> rest|
+|related-to|related-to|Two topics which are generally related. Usually these two topics' relationship doesn't fit under any other link type|
+|sheets-related-to|has-sheets-related-to|Two topics whose relationship was derived from colocation of tags on source sheets|
