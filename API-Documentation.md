@@ -545,3 +545,7 @@ Controls whether Haftara is returned according to `ashkenazi` or `sephardi` cust
     "timezone": "Asia/Jerusalem"
 }
 ```
+
+## Topics API
+
+yoyo
