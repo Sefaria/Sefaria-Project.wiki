@@ -113,7 +113,17 @@ Below are some of the most important nodes Sefaria added to the ontology. Many a
 
 # Overview of Sefaria link types
 
-Below is an exhaustive list of all of the link types that can exist between nodes. Each topic link in our database must be of one of these types. 
+Below is an exhaustive list of all of the link types that can exist between nodes. Each topic link in our database must be of one of these types. Each link is bidirectional. If reading the link in the 'forward' direction, you should use `slug`. Reading it in the backwards direction, use `inverseSlug`. For example, see this link:
+
+```
+{
+    "fromTopic": "isaac",
+    "toTopic": "abraham",
+    "linkType": "child-of"
+}
+```
+
+In the forward direction, it would be read as `isaac` -`child-of`-> `abraham`. In the backwards direction, it would be `abraham`-`parent-of`-> `isaac`. All links in our database are saved using the link type's `slug`, not `inverseSlug`.
 
 | `slug` | `inverseSlug` |  Description |
 |---|---|---|
