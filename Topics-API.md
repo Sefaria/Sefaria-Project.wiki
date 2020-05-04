@@ -1,1 +1,1 @@
-yoyo
+For documentation on the data model for topics see [here](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy)
