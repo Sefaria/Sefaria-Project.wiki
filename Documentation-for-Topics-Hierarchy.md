@@ -1,16 +1,16 @@
 For how to use the topics API, see [here](https://github.com/Sefaria/Sefaria-Project/wiki/Topics-API)
 
-Sefaria's Topics collection is organized as an ontology based on [BFO](https://en.wikipedia.org/wiki/Basic_Formal_Ontology). Below is a basic overview of BFO's structure followed by some of the more important nodes Sefaria added. The `slug` is the unique ID used in our database.
-
 [BFO Overview](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#BFO-Overview)
 
 [Overview of Sefaria Nodes](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-nodes)
 
 [Overview of Sefaria link types](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-link-types)
 
+Sefaria's Topics collection is organized as an ontology based on [BFO](https://en.wikipedia.org/wiki/Basic_Formal_Ontology). Below is a basic overview of BFO's structure followed by some of the more important nodes Sefaria added. The `slug` is the unique ID used in our database.
+
 # BFO Overview
-For a complete documentation of BFO see [here](https://github.com/BFO-ontology/BFO#implementations)
-Below are some notes should help give an idea of what each node means.
+For a complete documentation of BFO see [here](https://github.com/BFO-ontology/BFO#implementations).
+Below are some notes that should help give an idea of what each node means.
 
 | `slug` |  Name |  Description |  Parents |
 |---|---|---|---|
