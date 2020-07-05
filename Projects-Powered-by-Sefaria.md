@@ -53,6 +53,6 @@
 * [וּכְשֵׁם שֶׁאֲנִי – האתר של יצחק לאווי](https://yitzchoklowy.com)
 
 
-Please note: while we make out text, data and code available for others to reuse, the same is not true the name "Sefaria" and our logo, which are under trademark. The reason for this to keep clear to users whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
+Please note: while we make out text, data and code available for others to reuse, the same is not true of the name "Sefaria" and our logo, which are under trademark. The reason for this to keep clear to users whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
 
 ![Powered by Sefaria Badge](https://www.sefaria.org/static/img/powered-by-sefaria-badge.png)
