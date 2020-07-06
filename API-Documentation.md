@@ -410,13 +410,30 @@ Example payload of an automated process:
 
 ### GET /api/shape/:title
 :title A valid node title or a path to a category, separated by /.
+
+Example requests:
 `/api/shape/Genesis`
 `/api/shape/Pesach_Haggadah`
 `/api/shape/Talmud/Bavli`
 
-    The "depth" parameter in the query string indicates how many levels in the category tree to descend.  Default is 2.
-    If depth == 0, descends to end of tree
-    The "dependents" parameter, if true, includes dependent texts.  By default, they are filtered out.
+The `depth` parameter in the query string indicates how many levels in the category tree to descend.  Default is 2.
+If depth == 0, descends to end of tree
+The `dependents` parameter, if true, includes dependent texts.  By default, they are filtered out.
+
+*Response*
+
+For simple texts, returns a dict with keys:
+
+	{
+		"section": Category immediately above book
+		"heTitle": Hebrew title of node
+		"length": Number of chapters
+		"chapters": List of Chapter Lengths (think about depth 1 & 3)
+		"title": English title of node
+		"book": English title of Book
+	}
+
+For complex texts or categories, returns a list of dicts.
 
 
 ## <a name="term-api"></a>Term API
@@ -427,7 +444,7 @@ Example payload of an automated process:
 Returns an object representing a particular Sefaria term and all title groups associated with it, as well as the scheme that indicates the type of the term.  Various `scheme` values are 'Holidays', 'Parasha', 'commentary_works', 'he-month', 'pseudo_toc_categories', 'search_filter_categories', 'section_names', 'targum_titles', and 'toc_categories'.
 
 For example, 
-GET https://www.sefaria.org/api/terms/Maimonides, https://www.sefaria.org/api/terms/רמב"ם, https://www.sefaria.org/api/terms/Rambam all return the same object:
+GET `/api/terms/Maimonides`, `/api/terms/רמב"ם`, `/api/terms/Rambam` all return the same object:
 ```
 {
 	  "scheme": "commentary_works",
