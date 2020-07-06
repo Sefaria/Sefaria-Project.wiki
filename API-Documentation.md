@@ -14,8 +14,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [Sheets API](../Source-Sheets-Document-Format)
 * [[Topics API]]
 * [[Lexicon API]]
-* [[Shape API]]
-
+* [Shape API](#shape-api)
 * [Terms API](#term-api)
 * [Calendar API](#calendar-api)
 
@@ -407,6 +406,18 @@ Example payload of an automated process:
                 "generated_by": "connect_mishnah",
             }
 ```
+## <a name="shape-api"></a>Shape API
+
+### GET /api/shape/:title
+:title A valid node title or a path to a category, separated by /.
+`/api/shape/Genesis`
+`/api/shape/Pesach_Haggadah`
+`/api/shape/Talmud/Bavli`
+
+    The "depth" parameter in the query string indicates how many levels in the category tree to descend.  Default is 2.
+    If depth == 0, descends to end of tree
+    The "dependents" parameter, if true, includes dependent texts.  By default, they are filtered out.
+
 
 ## <a name="term-api"></a>Term API
 
