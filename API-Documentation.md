@@ -14,6 +14,8 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [[Sheets API]]
 * [[Topics API]]
 * [[Lexicon API]]
+* [[Shape API]]
+
 * [Terms API](#term-api)
 * [Calendar API](#calendar-api)
 
