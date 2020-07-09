@@ -27,7 +27,8 @@
 * [Hadran](https://hadran.org.il) - Inspiring Women to Learn Talmud.  Daf Yomi classes, using Sefaria text. 
 * [AllDaf](https://alldaf.org/) - Daf Yomi App from the OU - English text from Sefaria
 * [The Daf Yomi Portal](http://daf-yomi.com/dafYomi.aspx) - Daf Yomi App - English text from Sefaria
-* [talmud.page]( https://talmud.page) - An in-line interface for reading the talmud with translation and commentary
+* [talmud.page](https://talmud.page) - An in-line interface for reading the talmud with translation and commentary
+* [Arukh haShulchan Yomi](http://www.aishdas.org/ahs-yomi/)
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
