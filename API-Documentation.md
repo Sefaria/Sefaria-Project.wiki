@@ -29,7 +29,7 @@ If you are experiencing a [CORS issue](https://developer.mozilla.org/en-US/docs/
 ## <a name="text-api"></a>Texts API
 
 ### GET /api/texts/:ref
-### GET /api/texts/:ref/lang/version
+### GET /api/texts/:ref/:lang/:version
 
 Retrieves the text and other metadata for the text reference string ref (Documentation on [[text references]]).
 ### Parameters
