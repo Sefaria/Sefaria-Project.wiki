@@ -11,7 +11,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [[Search API (v1)]]
 * [[Search API (v2)]]
 * [[Name API]]
-* [Sheets API](../Source-Sheets-Document-Format)
+* [Sheets API](Source-Sheets-Document-Format)
 * [[Topics API]]
 * [[Lexicon API]]
 * [Shape API](#shape-api)
