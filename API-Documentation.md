@@ -13,7 +13,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [[Name API]]
 * [Sheets API](Source-Sheets-Document-Format)
 * [[Topics API]]
-* [[Lexicon API]]
+* [Lexicon API](#lexicon-api)
 * [Shape API](#shape-api)
 * [Terms API](#term-api)
 * [Calendar API](#calendar-api)
@@ -576,3 +576,29 @@ Controls whether Haftara is returned according to `ashkenazi` or `sephardi` cust
     "timezone": "Asia/Jerusalem"
 }
 ```
+
+## <a name="lexicon-api"></a>Lexicon API
+
+### GET /api/words/:words
+Looks for lexicon entries for the given string. Will return an array of objects, each one representing a specific headword in a specific dictionary that has been mapped internally to the input string. `words` can be vowelised or not. The lookup will return results for both, prioritising more exact matches or matches that have been labelled as the appropriate definition for that word.   
+
+If the string is more than one word, the default behaviour is to look for substring matches when not finding for the original input.
+
+Results are an object who's various properties may differ according to the Dictionary it belongs to. Each one should have the primary attributes:
+* `headword` - The word that generally appears in bold as the head of the entry in a print edition of the dictionary, 
+* `parent_lexicon` - The name of the dictionary the headword belongs to, 
+* `parent_lexicon_details` - More details on the dictionary
+* `content` - The main body of the entry. Will have a nested array of definitions. The arrays are always labelled `senses` and each one can be another nested array of either `senses` or a string `definition` for that particular sense. Additional attributes such as `grammar` (with `morphology`, `verbal_stem` and/or `binyan_form` nested) may also appear inside `content`. 
+
+
+#### Parameters
+
+**lookup_ref**
+Will fine-tune the search for matches that have also been correlated to that specific text. Can help in reducing too many results but may also prevent correct results from being returned when internal mapping data isn't complete yet.  
+
+**never_split**
+Will limit lookup to only the actual input string and not substrings of it, regardless of if it returns any results or not. 
+
+**always_split**
+The reverse of the above. Will always return additional results that match substrings of the input word, even if the original input returned results. The original word results should take precedencein the result list. 
+
