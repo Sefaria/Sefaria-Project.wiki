@@ -22,15 +22,15 @@ Below are some notes that should help give an idea of what each node means.
 | generically-dependent-continuant | Generically Dependent Continuant | Ex: PDF file or a law. Not dependent on a single entity to exist but dependent in general on another entity |continuant|
 |acts|Process|Always is 1d. An act which takes time to complete|occurent|
 |process-boundary|Process Boundary|Beginning of process, end, threshold in process. By definition occupies 0d temporal region|occurent|
-|temporal-region|Temporal Region|A temporal region is an occurrent entity that is part of time as defined relative to some reference frame.|occurent|
+|time|Time|A temporal region is an occurrent entity that is part of time as defined relative to some reference frame.|occurent|
 |spatiotemporal-region|Spatiotemporal Region| A spatiotemporal region is an occurrent entity that is part of spacetime.|occurent|
 |material-entity|Material Entity|Rough Definition: Everything that has molecules as parts|independent-continuant|
 |immaterial-entity|Immaterial Entity||independent-continuant|
 |quality|Quality||specifically-dependent-continuant|
 |realizable-entity|Realizable Entity||specifically-dependent-continuant|
 |process-profile|Process Profile||acts|
-|instant|Zero-Dimensional Temporal Region||temporal-region|
-|one-dimensional-temporal-region|One-Dimensional Temporal Region||temporal-region|
+|instant|Zero-Dimensional Temporal Region||time|
+|one-dimensional-temporal-region|One-Dimensional Temporal Region||time|
 |object|Object|Ex. human (boundary is skin). Entity with continuous boundary.|material-entity|
 |fiat-object-part|Fiat Object Part|Ex. arm, wall of room, tabletop. Subjective part of object that people refer to. arm doesn’t have complete boundary.|material-entity|
 |object-aggregate|Object Aggregate|Ex. population, nation. Only contains members which are themselves objects or object aggregates.|material-entity|
