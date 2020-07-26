@@ -36,7 +36,7 @@ Determined by the presence of `ref` field. A source that comes from inside the S
 
 - `ref` - a string reference (a.k.a citation) that defines the segment or ranges of segments in the text. See [[Text References]] for more. To determine if a `ref` is understood by Sefaria you can issue a query to the [Texts API](https://github.com/Sefaria/Sefaria-Project/wiki/API-Documentation#get-apitextsref), if the `ref` is not understood it will generate an error.
 - `heRef` - a string, the Hebrew translation of `ref`, shown above the Hebrew text.
-- `text` - an object consisting of two fields, `en` and `he` which contain the HTML of the source text itself in English and Hebrew respectively. If this field is missing, the client will fill in text from the Sefaria Library when the sheet loads. 
+- `text` - an object consisting of two fields, `en` and `he` which contain the HTML of the source text itself in English and Hebrew respectively.
 - `title` - [optional] a string that is shown as a custom title above the source.
 
 ### Outside Text
