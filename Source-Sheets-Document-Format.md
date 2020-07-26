@@ -95,8 +95,7 @@ Post sheets to Sefaria using an API Key.
 """
 import sys
 import json
-import urllib
-import urllib2
+import requests
 
 sheets = [
    {"title": "Source Sheet 1 Title" ...},
@@ -113,18 +112,14 @@ for sheet in sheets:
    sheet_json["options"] = {"numbered": 0,"assignable": 0,"layout": "sideBySide","boxed": 0,"language": "bilingual","divineNames": "noSub","collaboration": "none", "highlightMode": 0, "bsd": 0,"langLayout": "heRight"}
 
    sheet_content = json.dumps(sheet_json)
-
-   values = {'json': sheet_content, 'apikey': 'API_KEY'}
-   post = urllib.urlencode(values)  
-
-   req = urllib2.Request("https://www.sefaria.org/api/sheets", post)  
-
+   values = {'json': sheet_content, 'apikey': 'API_KEY'}  # Fill in API_KEY with your api key. To obtain an api key, contact hello@sefaria.org
 
    try:
-     response = urllib2.urlopen(req)
-     print "Sheet posted."
+     response = requests.post("https://www.sefaria.org/api/sheets", data=values)  
+     print("Sheet posted.")
+     print(r.json())
    except urllib2.HTTPError as e:
      error_message = e.read()
-     print error_message
+     print(error_message)
 
 ```
