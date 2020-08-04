@@ -47,14 +47,17 @@ The convention is to add a field `expandedRefs` which expands all refs on the do
 
 This API takes a ref as query input to be known as `query_ref`. The API is meant to return all documents that include any ref that overlaps `query_ref`. Use the following snippet to query the collection:
 
+```python
     query_ref_object = Ref(query_ref)
     segment_refs = [r.normal() for r in query_ref_object.all_segment_refs()]
     results = MyNewDocumentSet({"expandedRefs": {"$in": segment_refs}}, hint=<expandedRefs_indexName>)
+```
 
 where `MyNewDocumentSet` inherits `AbstractMongoSet` and represents a set of documents from your new collection. `expandedRefs_indexName` should be replaced with the name of the Mongo index you created on the `expandedRefs` field. This is necessary since often Mongo has trouble locating the proper index quickly enough.
 
 You will then want to loop through your results and annotate each result with its corresponding `anchorRef` and `anchorRefExpanded`. Below is a snippet which can be used to do this
 
+```python
     api_results = []
     for document in results:
         document_refs = document.refs
@@ -65,4 +68,4 @@ You will then want to loop through your results and annotate each result with it
              contents["anchorRef"] = [r.normal() for r in anchor_ref]
              contents["anchorRefExpanded"] = [r.normal() for r in anchor_ref_expanded]
              api_results += [contents]
-
+```
