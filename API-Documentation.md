@@ -5,6 +5,7 @@ The Sefaria APIs allows live access to Sefaria's structured database of Jewish t
 A number of API calls depend on creating valid [[text references]] (a.k.a citations) which are generally called "refs" in our code.
 
 ### APIs
+* [[Related API]]
 * [Text API](#text-api)
 * [Index API](#index-api)
 * [Links API](#links-api)
