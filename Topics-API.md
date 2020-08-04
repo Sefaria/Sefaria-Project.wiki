@@ -44,3 +44,45 @@ Returns information about a specific topic. `topic` is meant to be the `slug` of
 |annotate_links|0|1 or 0. If 1, adds the following fields to each intra-topic link: `title`, `titleIsTransliteration`, `shouldDisplay`, `order`.|
 |group_related|0|1 or 0. If 1, groups link types with the `groupRelated` key set to true. This will simulate how the sidebar looks on the Sefaria site.|
 |with_refs|0|1 or 0. If 1, add refs tagged with this topic under the `refs` key.|
+
+### GET /api/ref-topic-links/:ref
+
+Returns a list of topics that are linked to `ref`
+If URL param `annotate=1` is set, will behave the same way as `annotate_links` on the API [GET /api/topics/:topic](https://github.com/Sefaria/Sefaria-Project/wiki/Topics-API#get-apitopicstopic)
+
+Below is a sample result for `GET /api/ref-topic-links/Job.1`
+
+    [
+        {
+            linkType: "about",
+            class: "refTopic",
+            dataSource: {
+                en: "Aspaklaria",
+                he: "אספקלריא",
+                slug: "aspaklaria"
+            },
+            is_sheet: false,
+            order: {
+                tfidf: 52.461137246105025,
+                numDatasource: 2,
+                availableLangs: [
+                    "en",
+                    "he"
+                ],
+                comp_date: -1300,
+                order_id: "A00020200010006-00010012",
+                pr: 3.603113227621803
+            },
+            topic: "satan",
+            anchorRef: "Job 1:6-12",
+            anchorRefExpanded: [
+                "Job 1:6",
+                "Job 1:7",
+                "Job 1:8",
+                "Job 1:9",
+                "Job 1:10",
+                "Job 1:11",
+                "Job 1:12"
+            ]
+        },
+    ]
