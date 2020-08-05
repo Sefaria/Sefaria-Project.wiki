@@ -476,6 +476,7 @@ GET `/api/terms/Maimonides`, `/api/terms/רמב"ם`, `/api/terms/Rambam` all ret
 ### GET /api/calendars
 Returns an array of objects, each representing one of the daily learning sections for the current date. 
 Some calendar items may span several of the array items. For example, if the Haftarah for that week has several parts, each part will be it's own item in the list. 
+Some of the returned objects may include an optional `extraDetails` field with additional relevant data. Currently only used to return Aliyot of the weekly Torah portion with that object.  
 
 #### Parameters
 
