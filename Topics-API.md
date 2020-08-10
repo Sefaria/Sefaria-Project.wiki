@@ -98,4 +98,4 @@ Below is a sample result for `GET /api/ref-topic-links/Job.1`
  
 Returns topics and links connected to `topic` by `link-type` recursively. For example `GET /api/topics-graph/halakhah?link-type=is-a` will return all topics in the halakhic portion of the ontology.
 
-Since this API deals heavily with the ontology and topics data model, it this page will be helpful to explain what is possible: [link](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-link-types)
+Since this API deals heavily with the ontology and topics data model, [this](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-link-types) page will be helpful to explain what is possible.
