@@ -48,7 +48,6 @@ This option only affects references in Hebrew. It has no effect on English refer
 | בראשית יב      | NO       |
 | בראשית י"ב   | YES        |
 | בראשית א| YES |
-| בראשית א'| YES |
 | בראשית י"ב:א| YES |
 | בראשית י"ב:יא| NO |
 
