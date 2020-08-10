@@ -40,6 +40,23 @@ Sets the language used to display the textual content in the popup. Options are 
 ### `interfaceLang`
 Sets the language of the popup interface which controls the text in the bottom bar as well as the orientation from left to right or right to left. Options are `english` or `hebrew`. The default value is `english`.
 
+### `quotationsOnly`
+This option only affects references in Hebrew. It has no effect on English references. If `true`, will only catch Hebrew references that use gershayim in the gematriya part of the reference. Use this option to limit false links created by the linker. A common example of a false positive is דברים לא. This phrase often doesn't refer to Deuteronomy 31. See the table below for examples for `quotationsOnly: true` will link:
+
+| Reference| Will Link? |
+| ----------- | ----------- |
+| בראשית יב      | NO       |
+| בראשית י"ב   | YES        |
+| בראשית א| YES |
+| בראשית א'| YES |
+| בראשית י"ב:א| YES |
+| בראשית י"ב:יא| NO |
+
+Notice that quotationsOnly has no effect when the reference has only one letter in the gematriya (e.g. בראשית א).
+
+### `parenthesesOnly`
+Will limit search for references to text in parentheses (`()`) or brackets (`[]`). This is useful if you know references on your site tend to only exist in parentheses or brackets.
+
 ## Examples of calling the plugin with options
 Only look for references in paragraphs with a "Torah" class.
 ```
