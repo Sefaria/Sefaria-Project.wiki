@@ -1,3 +1,5 @@
+### Data Model
+
 For documentation on the data model for topics see [here](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy)
 
 ### GET /api/topics
@@ -86,3 +88,14 @@ Below is a sample result for `GET /api/ref-topic-links/Job.1`
             ]
         },
     ]
+
+### GET /api/topics-graph/:topic
+
+| Parameter | Explanation | Default |
+|---|---|---|
+| link-type | link type to query in the graph. See [here](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-link-types) for an explanation of the link types in our database | is-a |
+| max-depth | depth to traverse the graph. -1 will traverse the entire graph. 0 will only return the current node | -1 |
+ 
+Returns topics and links connected to `topic` by `link-type` recursively. For example `GET /api/topics-graph/halakhah?link-type=is-a` will return all topics in the halakhic portion of the ontology.
+
+Since this API deals heavily with the ontology and topics data model, it this page will be helpful to explain what is possible: [link](https://github.com/Sefaria/Sefaria-Project/wiki/Documentation-for-Topics-Hierarchy#overview-of-sefaria-link-types)
