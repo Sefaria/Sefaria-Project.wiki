@@ -41,7 +41,7 @@ Sets the language used to display the textual content in the popup. Options are 
 Sets the language of the popup interface which controls the text in the bottom bar as well as the orientation from left to right or right to left. Options are `english` or `hebrew`. The default value is `english`.
 
 ### `quotationsOnly`
-This option only affects references in Hebrew. It has no effect on English references. If `true`, will only catch Hebrew references that use gershayim in the gematriya part of the reference. Use this option to limit false links created by the linker. A common example of a false positive is דברים לא. This phrase often doesn't refer to Deuteronomy 31. See the table below for examples for `quotationsOnly: true` will link:
+This option only affects references in Hebrew. It has no effect on English references. If `true`, will only catch Hebrew references that use gershayim in the gematriya part of the reference. Use this option to limit false links created by the linker. A common example of a false positive is דברים לא. This phrase often doesn't refer to Deuteronomy 31. See the table below for examples where `quotationsOnly: true` will link:
 
 | Reference| Will Link? |
 | ----------- | ----------- |
