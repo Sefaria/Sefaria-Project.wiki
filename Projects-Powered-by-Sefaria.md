@@ -8,6 +8,7 @@
 * [Russel Neiss' Micrography](https://github.com/rneiss/micrography) - Convert an image and Judaic text source into a computer generated micrograph.
 * [TorahBot for Mi Yodea](https://www.reddit.com/r/Judaism/comments/53wa47/introducing_torahbot/) - Cite sources and bring texts automatically into Mi Yodea.
 * [Sefaria Wordpress Plugin](https://github.com/JoshMB/sefaria-wp-plugin).
+* [Sefaria Sidebar Extension](https://github.com/DovOps/SefariaSidebarExtension/) - A sidebar that brings up Sefaria resources on other related websites.
 * [TorahSummary](http://www.torahsummary.com/) - Short summaries of all of Torah with links to the sources.
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
 * [Quantified Cantillation](https://quantifiedcantillation.nl/)
