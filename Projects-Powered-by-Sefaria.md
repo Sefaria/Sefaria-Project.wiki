@@ -1,3 +1,11 @@
+This is a partial list of third party projects that make use of Sefaria's API of its open data. We love to see what other people can do with out work. If you'd like to be featured here please email dev@sefaria.org. 
+
+### Usage of our Name and Logo
+Please note: while we make out texts, data and code available for others to reuse, the same is not true of the name "Sefaria" and our logo, which are under trademark. The reason for this to keep clear to users whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
+
+![Powered by Sefaria Badge](https://www.sefaria.org/static/img/powered-by-sefaria-badge.png) ![Powered by Sefaria Badge Light](https://www.sefaria.org/static/img/powered-by-sefaria-badge-light.png)
+
+
 * [Sefaria AddOn for Google Docs](https://github.com/shman/SefariaAddOn-Google) - Insert any source from Sefaria directly into your Google docs with beautiful bilingual formatting.
 * [Kindle Seforim](https://kindleseforim.paritcher.com/) - Making Sefaria texts readable on Kindle. 
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
@@ -74,9 +82,3 @@
 * [סִינַי](https://www.sinai.org.il)
 * [אתר לבנ"ה](https://levana.org.il)
 * [וּכְשֵׁם שֶׁאֲנִי – האתר של יצחק לאווי](https://yitzchoklowy.com)
-
-
-## Usage of our Name and Logo
-Please note: while we make out texts, data and code available for others to reuse, the same is not true of the name "Sefaria" and our logo, which are under trademark. The reason for this to keep clear to users whether a particular application was developed by Sefaria or by a third party. We do offer the following badge below that you can use to indicate that your project is powered by Sefaria, though not developed by Sefaria.
-
-![Powered by Sefaria Badge](https://www.sefaria.org/static/img/powered-by-sefaria-badge.png)
