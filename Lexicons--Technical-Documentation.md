@@ -3,7 +3,8 @@ A Lexicon in Sefaria is at minimum composed of a `Lexicon` object for the whole 
 
 ## Lexicon
 
-	Example:
+Example:
+
 ```
 		{
 		 'name': 'Klein Dictionary',
@@ -51,4 +52,4 @@ Example:
 
 ## Version  
 
-	Necessary for any regular (non-definition) text
+Necessary for any regular (non-definition) text
