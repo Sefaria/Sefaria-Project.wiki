@@ -6,46 +6,53 @@ A Lexicon in Sefaria is at minimum composed of a `Lexicon` object for the whole 
 Example:
 
 ```
-		{
-		 'name': 'Klein Dictionary',
-		 'language': 'heb.modern',
-		 'to_language': 'eng',
-		 'text_categories': [],
-		 'source': 'Klein Dictionary',
-		 'attribution': 'Ezra Klein',
-		 "index_title": index_title,
-		 "version_title": version_title,
-		 "version_lang": version_lang
-		}
+{ 
+    "text_categories" : [], 
+    "attribution" : "Rabbi Marcus Jastrow", 
+    "name" : "Jastrow Dictionary", 
+    "language" : "heb.talmudic", 
+    "version_lang" : "en", 
+    "to_language" : "eng", 
+    "index_title" : "Jastrow", 
+    "source" : "Jastrow Dictionary", 
+    "version_title" : "London, Luzac, 1903"
+}
 ```
 
 ## Lexicon Entry
 
 ```
 { 
-    "_id" : ObjectId("5c47094a08d98a0285f86585"), 
-    "headword" : "תְּשׁוּקָה", 
-    "parent_lexicon" : "Klein Dictionary", 
+    "headword" : "אִיזְמֵיל", 
+    "parent_lexicon" : "Jastrow Dictionary", 
+    "rid" : "A01200", 
+    "language_code" : " h. a. ch.", 
+    "refs" : [
+        "Chullin 31a:11", 
+        "Shemot Rabbah 26"
+    ], 
     "content" : {
-        "morphology" : "f.n.", 
         "senses" : [
             {
-                "definition" : "longing, craving, desire."
+                "definition" : " (זמל √<span dir=\"rtl\">מל</span>; cmp. b. h. <span dir=\"rtl\">סמל</span>; cmp. <a dir=\"rtl\" class=\"refLink\" href=\"/Jastrow,_*אִיזְגָּרָא.1\" data-ref=\"Jastrow, *אִיזְגָּרָא 1\">אִיזְגָּרָא</a>) <i>cutting tool, knife</i>, esp. <i>surgeon’s knife</i>. <a class=\"refLink\" href=\"/Aramaic_Targum_to_Job.16.9\" data-ref=\"Aramaic Targum to Job 16:9\">Targ. Job XVI, 9</a>; a. e.—<a class=\"refLink\" href=\"/Chullin.31a.11\" data-ref=\"Chullin 31a:11\">Ḥull. 31ᵃ</a> <span dir=\"rtl\">א׳ שיש לו קרנים</span> a knife which has hornlike projections as ornaments. Y. Sabb. XIX, beg. 16ᵈ <span dir=\"rtl\">אנשון מייתי או׳</span> they had forgotten to bring the knife (for circumcision). <a class=\"refLink\" href=\"/Shemot_Rabbah.26\" data-ref=\"Shemot Rabbah 26\">Ex. R. s. 26</a> man <span dir=\"rtl\">מכה באי׳ וכ׳</span> wounds with a knife (operating) and heals &c. Pl. Chald. <span dir=\"rtl\">אִזְמֵלַיָּיא</span>; <span dir=\"rtl\">אִזְמַלְוָון</span> (f.). <a class=\"refLink\" href=\"/Targum_Jonathan_on_Isaiah.44.13\" data-ref=\"Targum Jonathan on Isaiah 44:13\">Targ. Is. XLIV, 13</a>. <a class=\"refLink\" href=\"/Targum_Jonathan_on_Joshua.5.2\" data-ref=\"Targum Jonathan on Joshua 5:2\">Targ. Josh. V, 2</a>."
             }
-        ]
+        ], 
+        "morphology" : "m."
     }, 
-    "rid" : "V01341", 
-    "refs" : [
-        "Klein Dictionary, שׁוק ᴵᴵ 1", 
-        "Klein Dictionary, תְּבוּאָה 1", 
-        "Klein Dictionary, בוא 1", 
-        "Klein Dictionary, שׁוק ᴵᴵ 1", 
-        "Klein Dictionary, תְּבוּאָה 1", 
-        "Klein Dictionary, בוא 1"
+    "plural_form" : [
+        "אִזְמֵלַיָּיא", 
+        "אִזְמַלְוָון"
     ], 
-    "prev_hw" : "תְּשׁוּעָה", 
-    "next_hw" : "תְּשׁוּרָה", 
-    "notes" : "[From <a dir=\"rtl\" class=\"refLink\" href=\"/Klein Dictionary,_שׁוק ᴵᴵ.1\" data-ref=\"Klein Dictionary, שׁוק ᴵᴵ 1\">שׁוק ᴵᴵ</a> (= to desire), to which it stands as <a dir=\"rtl\" class=\"refLink\" href=\"/Klein Dictionary,_תְּבוּאָה.1\" data-ref=\"Klein Dictionary, תְּבוּאָה 1\">תּֽבוּאָה</a> (= produce, yield) stands to <a dir=\"rtl\" class=\"refLink\" href=\"/Klein Dictionary,_בוא.1\" data-ref=\"Klein Dictionary, בוא 1\">בוא</a> (= to come).]"
+    "alt_headwords" : [
+        "אִיזְמֵל", 
+        "אִזְ׳", 
+        "(אוּזְמֵל)"
+    ], 
+    "quotes" : [
+
+    ], 
+    "prev_hw" : "אִיזְמָא", 
+    "next_hw" : "איזמר"
 }
 
 ```
