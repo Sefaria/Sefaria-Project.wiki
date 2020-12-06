@@ -80,6 +80,219 @@ Example:
 
 ## Index
 
+When a dictionary is presented as a text, it has a special Index record that has a `lexiconName` element at the root of the record, and a `DictionaryNode` element in the schema.   A `DictionaryNode` can be placed anywhere within a complex schema tree.  
+
+
+Below is the full record for the Jastrow dictionary.  Note the `lexiconName` and `DictionaryNode` element in the schema.  
+
+```
+{ 
+    "categories" : [
+        "Reference"
+    ], 
+    "schema" : {
+        "key" : "Jastrow", 
+        "nodes" : [
+            {
+                "lexiconName" : "Jastrow Dictionary", 
+                "default" : true, 
+                "lastWord" : "תתנא", 
+                "firstWord" : "א", 
+                "nodeType" : "DictionaryNode", 
+                "headwordMap" : [
+                    [
+                        "א", 
+                        "Jastrow, א"
+                    ], 
+                    [
+                        "ב", 
+                        "Jastrow, ב"
+                    ], 
+                    [
+                        "ג", 
+                        "Jastrow, ג"
+                    ], 
+                    [
+                        "ד", 
+                        "Jastrow, ד"
+                    ], 
+                    [
+                        "ה", 
+                        "Jastrow, ה"
+                    ], 
+                    [
+                        "ו", 
+                        "Jastrow, ו"
+                    ], 
+                    [
+                        "ז", 
+                        "Jastrow, ז"
+                    ], 
+                    [
+                        "ח", 
+                        "Jastrow, ח"
+                    ], 
+                    [
+                        "ט", 
+                        "Jastrow, ט"
+                    ], 
+                    [
+                        "י", 
+                        "Jastrow, י"
+                    ], 
+                    [
+                        "כ", 
+                        "Jastrow, כ"
+                    ], 
+                    [
+                        "ל", 
+                        "Jastrow, ל"
+                    ], 
+                    [
+                        "מ", 
+                        "Jastrow, מ"
+                    ], 
+                    [
+                        "נ", 
+                        "Jastrow, נ"
+                    ], 
+                    [
+                        "ס", 
+                        "Jastrow, ס"
+                    ], 
+                    [
+                        "ע", 
+                        "Jastrow, ע"
+                    ], 
+                    [
+                        "פ", 
+                        "Jastrow, פ"
+                    ], 
+                    [
+                        "צ", 
+                        "Jastrow, צ"
+                    ], 
+                    [
+                        "ק", 
+                        "Jastrow, ק"
+                    ], 
+                    [
+                        "ר", 
+                        "Jastrow, ר"
+                    ], 
+                    [
+                        "ש", 
+                        "Jastrow, שׁ"
+                    ], 
+                    [
+                        "ת", 
+                        "Jastrow, ת"
+                    ]
+                ]
+            }, 
+            {
+                "key" : "Preface", 
+                "addressTypes" : [
+                    "Integer"
+                ], 
+                "sectionNames" : [
+                    "Paragraph"
+                ], 
+                "nodeType" : "JaggedArrayNode", 
+                "depth" : 1, 
+                "titles" : [
+                    {
+                        "primary" : true, 
+                        "lang" : "he", 
+                        "text" : "הקדמה"
+                    }, 
+                    {
+                        "primary" : true, 
+                        "lang" : "en", 
+                        "text" : "Preface"
+                    }
+                ]
+            }, 
+            {
+                "key" : "Hebrew or Aramaic Abbreviations", 
+                "addressTypes" : [
+                    "Integer"
+                ], 
+                "sectionNames" : [
+                    "Line"
+                ], 
+                "nodeType" : "JaggedArrayNode", 
+                "depth" : 1, 
+                "titles" : [
+                    {
+                        "primary" : true, 
+                        "lang" : "he", 
+                        "text" : "קיצורים בעברית או בארמית"
+                    }, 
+                    {
+                        "primary" : true, 
+                        "lang" : "en", 
+                        "text" : "Hebrew or Aramaic Abbreviations"
+                    }
+                ]
+            }, 
+            {
+                "key" : "List of Abbreviations", 
+                "addressTypes" : [
+                    "Integer"
+                ], 
+                "sectionNames" : [
+                    "Line"
+                ], 
+                "nodeType" : "JaggedArrayNode", 
+                "depth" : 1, 
+                "titles" : [
+                    {
+                        "primary" : true, 
+                        "lang" : "he", 
+                        "text" : "רשימת קיצורים"
+                    }, 
+                    {
+                        "primary" : true, 
+                        "lang" : "en", 
+                        "text" : "List of Abbreviations"
+                    }
+                ]
+            }
+        ], 
+        "titles" : [
+            {
+                "primary" : true, 
+                "lang" : "he", 
+                "text" : "מילון יסטרוב"
+            }, 
+            {
+                "primary" : true, 
+                "lang" : "en", 
+                "text" : "Jastrow"
+            }
+        ]
+    }, 
+    "enDesc" : "A Dictionary of the Targumim, the Talmud Bavli and Yerushalmi, and the Midrashic Literature", 
+    "order" : [
+
+    ], 
+    "is_cited" : false, 
+    "pubPlace" : "New York", 
+    "compPlace" : "Philadelphia", 
+    "lexiconName" : "Jastrow Dictionary", 
+    "pubDate" : "1903", 
+    "title" : "Jastrow", 
+    "era" : "CO", 
+    "errorMargin" : "10", 
+    "authors" : [
+        "Marcus Jastrow"
+    ], 
+    "compDate" : "1893"
+}
+
+```
+
 ## Version  
 
 Necessary for any regular (non-definition) text
