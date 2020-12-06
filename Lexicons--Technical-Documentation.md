@@ -5,11 +5,11 @@ A Lexicon in Sefaria is at minimum composed of a `Lexicon` object for the whole 
 
 If the Lexicon has an Index, `Lexicon.index_title` must match the `title` of the `Index` object, and on the Index, `lexiconName` must match the `name` of the `Lexicon` object.  If it has a Version associated with it, place the title and language of the version in the `version_title` and `version_lang` attributes of the Lexicon.
 
-`name` is the key field for the Lexicon
-`attribution`, `source` and `source_url` are descriptive.  
-`language`  
-`to_language` 
-`text_categories`
+* `name` is the key field for the Lexicon
+* `attribution`, `source` and `source_url` are descriptive.  
+* `language`  
+* `to_language` 
+* `text_categories`
 
 Example:
 
@@ -28,11 +28,11 @@ Example:
 ```
 
 ## Lexicon Entry
-`parent_lexicon` must match `Lexicon.name`
-`headword` - together with `parent_lexicon`, the key for the Lexicon entry.  Must be unique for this Lexicon. 
-`prev_hw` - The headword for the entry just before this one.  (required when Lexicon is presented as a text, with an Index.)  
-`next_hw` - The headword for the entry just after this one.  (required when Lexicon is presented as a text, with an Index.)  
-`rid` - unique ID.  Used for lexical sorting.  When presented in order, the rid should be in order.  `rid` values should begin with a letter, to ensure lexical, and not numeric, sorting. 
+* `parent_lexicon` must match `Lexicon.name`
+* `headword` - together with `parent_lexicon`, the key for the Lexicon entry.  Must be unique for this Lexicon. 
+* `prev_hw` - The headword for the entry just before this one.  (required when Lexicon is presented as a text, with an Index.)  
+* `next_hw` - The headword for the entry just after this one.  (required when Lexicon is presented as a text, with an Index.)  
+* `rid` - unique ID.  Used for lexical sorting.  When presented in order, the rid should be in order.  `rid` values should begin with a letter, to ensure lexical, and not numeric, sorting. 
 
 ```
 { 
@@ -74,10 +74,10 @@ When a Lexicon is to be presented as a text in itself (with an Index record), th
 	
 	
 ## WordForm
-lookups 
-- can have many 
-- point to LexiconEntry objects
-	
+There can be many WordForms for a LexiconEntry, and many LexiconEntries for a Wordform. 
+ 
+* `lookups` - list of LexiconEntry object.  Can be many.
+
 Example:
 
 ```	
@@ -106,7 +106,12 @@ When a dictionary is presented as a text, it has a special Index record that has
 ### DictionaryNode
 
 A `DictionaryNode` can be placed anywhere within a complex schema tree.  
-
+* `nodeType` - will be `DictionaryNode`
+* `lexiconName` -
+* `default` - If it's true, entries can be referenced just with the dictionary name.
+* `lastWord` - 
+* `firstWord` -
+* `headwordMap` - 
 
 
 Below is the full record for the Jastrow dictionary.  Note the `lexiconName` and `DictionaryNode` element in the schema.  
