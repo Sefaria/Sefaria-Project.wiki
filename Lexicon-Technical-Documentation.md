@@ -1,5 +1,12 @@
 A Lexicon in Sefaria is at minimum composed of a `Lexicon` object for the whole work, and `LexiconEntry` objects for each entry.  Additionally, it can have `WordForm` objects for each written expression of a word in the lexicon.  If the Lexicon is to be viewed as a text in its own right, it needs to have an `Index` record with special fields, and can optionally have a `Version` record for any non-entry textual content (for e.g. introductory text.) 
 
+# Code Additions
+* In `sefaria/model/lexicon.py`, each dictionary needs to relate to a subclass of `DictionaryEntry`.  Those correspondences are listed in `LexiconEntrySubClassMapping`
+* In `sefaria.js`, there is a line that lists the dictionaries:  `Sefaria.virtualBooksDict = [...]`
+* If this lexicon participates in the cross-dictionary auto-completer, it needs to be listed in `library.build_lexicon_auto_completers`
+
+
+# Objects
 
 ## Lexicon
 
