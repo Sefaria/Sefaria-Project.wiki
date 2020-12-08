@@ -11,11 +11,8 @@ Place this code on your web page, just before the `</body>` tag.
 	</script>
 ```
 
-## Versions
-Now and again we may update the linker to provide additional functionality or modify the interface. If you plan on injecting custom styles, you may prefer to use a specific version of the linker. To do so, just simply append the version number to the base file name of the linker. e.g. `linker.v2.js`. the unversioned `linker.js` file will always be the most up to date. 
-
-## Options for embed code
-Options can be passed to the call to `sefaria.link()` that will change the behavior of the plugin
+## Options
+Options can be passed in an object to the call to `sefaria.link()` that will change the behavior of the plugin
 ### `selector`
 The `selector` option is used to specify which elements should be checked for references.  The value of selector is a string - a CSS selector.  You can specify an `#id` a `.class` or any other CSS selector.  
 
@@ -55,6 +52,18 @@ Notice that quotationOnly has no effect when the reference has only one letter i
 
 ### `parenthesesOnly`
 Will limit search for references to text in parentheses (`()`) or brackets (`[]`). This is useful if you know references on your site tend to only exist in parentheses or brackets.
+
+### `dynamic`
+Set to `true` if you are calling the linker dynamically when content on your page changes after the initial page load. The tracking signal that the linker sends back to Sefaria so that pages can be included in our sidebar sends will normally look first canonical link tag on your page to set its URL. Since most dynamic pages don't update this tag as they change, setting `dynamic` to `true` will cause the linker to look to `window.href` for the URL instead.
+
+### `hidePopupsOnMobile`
+By default, for a better user experience, on small screens the Linker won't attempt to create popups, and instead will fall back to the `link` mode. If you want to use popups on all screen sizes, set this parameter to `false`.
+
+## Dynamic Sites
+The linker code searches for citations and creates links once when `sefaria.link()` is called. If you have a dynamic page where content changes after page load, you can make additional calls to `sefaria.link()` any time your content changes. You should pass the parameter `{dynamic: true}` to ensure the linker can recognize the correct URL for the page if it has changed.
+
+## Versions
+Now and again we may update the linker to provide additional functionality or modify the interface. If you plan on injecting custom styles, you may prefer to use a specific version of the linker. To do so, just simply append the version number to the base file name of the linker. e.g. `linker.v2.js`. the unversioned `linker.js` file will always be the most up to date. 
 
 ## Examples of calling the plugin with options
 Only look for references in paragraphs with a "Torah" class.
