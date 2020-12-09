@@ -38,6 +38,8 @@ Please note: while we make out texts, data and code available for others to reus
 * [The Daf Yomi Portal](http://daf-yomi.com/dafYomi.aspx) - Daf Yomi App - English text from Sefaria
 * [talmud.page](https://talmud.page) - An in-line interface for reading the talmud with translation and commentary
 * [Arukh haShulchan Yomi](http://www.aishdas.org/ahs-yomi/)
+* [תא שמע](https://jewishoffice.co.il/%d7%aa%d7%90-%d7%a9%d7%9e%d7%a2/)
+
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
