@@ -31,6 +31,9 @@ The `popupStyles` option allows for custom styling of the popup box - colors, bo
 If present, it must be a dictionary of JavaScript style attributes and their values. 
 See examples below. 
 
+### `exclude`
+Sets a CSS selector that defines elements on the page that you do *not* want to be linked. This may be useful for example if you have page headers where having links or a popup could be distracting. Anything within an existing <a> tag will be excluded by default. Citations that are found but excluded are still tracked for usage in the Web Pages section on Sefaria. The value of the parameter is a string which is any valid CSS selector.
+
 ### `contentLang`
 Sets the language used to display the textual content in the popup. Options are `bilingual`, `english`, and `hebrew`. The default value is `bilingual`.
 
