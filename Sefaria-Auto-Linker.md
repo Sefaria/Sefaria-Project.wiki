@@ -26,19 +26,17 @@ The value of `mode` is one of the following strings:
 
 * "link" - The references are turned into links, which open in a new browser tab when clicked.  There is no popup with textual content. 
 
-### `popupStyles`
-The `popupStyles` option allows for custom styling of the popup box - colors, borders, fonts, etc. 
-If present, it must be a dictionary of JavaScript style attributes and their values. 
-See examples below. 
-
-### `exclude`
-Sets a CSS selector that defines elements on the page that you do *not* want to be linked. This may be useful for example if you have page headers where having links or a popup could be distracting. Anything within an existing <a> tag will be excluded by default. Citations that are found but excluded are still tracked for usage in the Web Pages section on Sefaria. The value of the parameter is a string which is any valid CSS selector.
-
 ### `contentLang`
 Sets the language used to display the textual content in the popup. Options are `bilingual`, `english`, and `hebrew`. The default value is `bilingual`.
 
 ### `interfaceLang`
 Sets the language of the popup interface which controls the text in the bottom bar as well as the orientation from left to right or right to left. Options are `english` or `hebrew`. The default value is `english`.
+
+### `excludeFromLinking`
+Sets a CSS selector that defines elements on the page that you do *not* want to be linked. This may be useful for example if you have page headers where having links or a popup could be distracting. Anything within an existing <a> tag will be excluded by default. Citations that are found but excluded are still tracked for usage in the Web Pages section on Sefaria. The value of the parameter is a string which is any valid CSS selector.
+
+### `excludeFromTracking`
+Sets a CSS selector that defines elements on the page that you do *not* want to be tracked to display on the Web Pages section on Sefaria. This may be useful if you have recurring citations on your page that are not specifically relevant to that page in particular, for example a widget that always shows todays daf in Daf Yomi. The value of the parameter is a string which is any valid CSS selector.
 
 ### `quotationOnly`
 This option only affects references in Hebrew. It has no effect on English references. If `true`, will only catch Hebrew references that use gershayim in the gematriya part of the reference. Use this option to limit false links created by the linker. A common example of a false positive is דברים לא. This phrase often doesn't refer to Deuteronomy 31. See the table below for examples where `quotationOnly: true` will link:
@@ -58,6 +56,11 @@ Will limit search for references to text in parentheses (`()`) or brackets (`[]`
 
 ### `dynamic`
 Set to `true` if you are calling the linker dynamically when content on your page changes after the initial page load. The tracking signal that the linker sends back to Sefaria so that pages can be included in our sidebar sends will normally look first canonical link tag on your page to set its URL. Since most dynamic pages don't update this tag as they change, setting `dynamic` to `true` will cause the linker to look to `window.href` for the URL instead.
+
+### `popupStyles`
+The `popupStyles` option allows for custom styling of the popup box - colors, borders, fonts, etc. 
+If present, it must be a dictionary of JavaScript style attributes and their values. 
+See examples below. 
 
 ### `hidePopupsOnMobile`
 By default, for a better user experience, on small screens the Linker won't attempt to create popups, and instead will fall back to the `link` mode. If you want to use popups on all screen sizes, set this parameter to `false`.
