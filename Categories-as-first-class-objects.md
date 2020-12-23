@@ -19,6 +19,7 @@ Derived Attributes:
 Optionally, they can have:
 * `enDesc`: An English language description
 * `heDesc`: A Hebrew language description
+* `isPrimary`: A boolean flag.  When `True`, this category won't be nested within another, but will have its own page.
 
 ## The Category API
 A new API exists as `api/category`.  It accepts POST requests to create new categories, and GET requests to look up categories.  
