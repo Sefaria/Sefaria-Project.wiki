@@ -3,10 +3,14 @@ Python's native regular expression engine uses Perl style regular expressions th
 # Installing re2
 As of 2021, this has gotten a lot easier. 
 On MacOS:
-`brew install re2`
-`pip3 install pyre2`
+
+```
+brew install re2
+pip3 install pyre2
+```
 
 It's likely easier on Linux to.  TBD. 
+
 Instructions are still below, for other platforms, or in case of trouble.
 
 
