@@ -29,8 +29,8 @@ Below are some notes that should help give an idea of what each node means.
 |spatiotemporal-region|Spatiotemporal Region| A spatiotemporal region is an occurrent entity that is part of spacetime.|occurent|
 |material-entity|Material Entity|Rough Definition: Everything that has molecules as parts|independent-continuant|
 |immaterial-entity|Immaterial Entity||independent-continuant|
-|quality|Quality||specifically-dependent-continuant|
-|realizable-entity|Realizable Entity||specifically-dependent-continuant|
+|quality|Quality|The ways something is. E.g. width, color.|specifically-dependent-continuant|
+|realizable-entity|Realizable Entity|An entity which, when a certain action is performed, is realized.|specifically-dependent-continuant|
 |process-profile|Process Profile||acts|
 |instant|Zero-Dimensional Temporal Region||time|
 |one-dimensional-temporal-region|One-Dimensional Temporal Region||time|
