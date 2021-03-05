@@ -102,6 +102,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Mishpacha Magazine](https://mishpacha.com/)
 * [Jewish Encyclopedia](https://jewishencyclopedia.com/)
 * [WebYeshiva](https://www.webyeshiva.org)
+* [Yeshiva.org.il](https://www.yeshiva.org.il/)
 * [Judaism 101 (JewFAQ)](https://www.jewfaq.org/)
 * [TorahWeb](https://www.torahweb.org/)
 * [Ohr Torah Stone](https://www.ots.org.il)
@@ -152,3 +153,4 @@ Please note: while we make out texts, data and code available for others to reus
 * [אתר לבנ"ה](https://levana.org.il)
 * [וּכְשֵׁם שֶׁאֲנִי – האתר של יצחק לאווי](https://yitzchoklowy.com)
 * [נאמני תורה ועבודה](https://www.toravoda.org.il)
+* [מחלקי המים](https://www.mayim.org.il/)
