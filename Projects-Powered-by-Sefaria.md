@@ -72,6 +72,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Sheilta](https://www.sheilta.ml/)
 * [Talmud Note](https://play.google.com/store/apps/details?id=com.graytapps.talmudnote)
 * [Talmudoi Beyodoi]( https://torah.yiddishe-kop.com/)
+* [Talmudology]( https://talmudology.com/)
 * [The Jewish Story Through Books](https://joshcooper417.github.io/)
 * [Torah for the Blind](https://torahfortheblind.com/)
 * [Tweet Yomi](https://tweetyomi.org/)
