@@ -120,6 +120,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Rabbi Jeff Fox (Rosh ha-Yeshiva, Yeshivat Maharat)](http://roshyeshivatmaharat.org)
 * [Rabbi Sharon Sobel](https://www.rabbisharonsobel.com)
 * [Rabbi Noah Farkas](http://noahfarkas.com)
+* [American Rabbi](http://americanrabbi.com)
 * [Congregation Beth Jacob, Redwood City](https://bethjacobrwc.org)
 * [Judaism Codidact](http://judaism.codidact.com)
 * [The Jewish Theological Seminary](http://jtsa.edu)
