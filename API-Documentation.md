@@ -362,6 +362,44 @@ text_whole = {
 post_text("Sefer Ploni", text_whole)
 ```
 
+## POST /api/texts/modify-bulk/:title
+Bulk modify a version of `title`. NOTE: spaces should be replaced with underscores in the title.
+The version specified in the `json` POST parameter needs to already exist.
+
+GET parameters:
+
+- skip_links. If `1`, links will not be refreshed for the text that is modified. You are expected to refresh these links manually
+- count_after. If `1`, text that is modified will be queued for reindexing in the search database
+
+POST parameters:
+
+- apikey. required for POSTs done from a script
+- json. Dump of a JSON object that has the following keys
+    - verstionTitle: version title of version to modify
+    - language: language of version to modify
+    - text_map: dictionary with keys that are segment refs and values are the text that you want to modify the segment ref to.
+    - versionSource (optional): optional you can include a versionSource which will override the current versionSource on the version
+
+Example usage:
+
+```python
+import requests, json
+body = {
+    'apikey': 'MY_API_KEY',
+    'json': json.dumps({
+        'versionTitle': 'My Version Title',
+        'language': 'en',
+        'text_map': {
+            'segment ref 1': 'segment ref 1 text',
+            'segment ref 2': 'segment ref 2 text'
+        }
+    })
+}
+title = "My Book Title"
+resp = requests.post(f'http://localhost:8000/api/texts/modify-bulk/{title.replace(" ", "_")}', data=body)
+```
+
+
 ## POST /api/links/
 Adds links.  
 
