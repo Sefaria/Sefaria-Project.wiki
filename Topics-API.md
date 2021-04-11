@@ -46,6 +46,7 @@ Returns information about a specific topic. `topic` is meant to be the `slug` of
 |annotate_links|0|1 or 0. If 1, adds the following fields to each intra-topic link: `title`, `titleIsTransliteration`, `shouldDisplay`, `order`.|
 |group_related|0|1 or 0. If 1, groups link types with the `groupRelated` key set to true. This will simulate how the sidebar looks on the Sefaria site.|
 |with_refs|0|1 or 0. If 1, adds refs tagged with this topic under the `refs` key.|
+|annotate_time_period|0|1 or 0. If 1, add time period data under `timePeriod` key.|
 
 ### GET /api/ref-topic-links/:ref
 
