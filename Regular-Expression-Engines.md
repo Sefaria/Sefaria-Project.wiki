@@ -9,7 +9,12 @@ brew install re2
 pip3 install pyre2
 ```
 
-It's likely easier on Linux to.  TBD. 
+On Linux:
+
+```
+apt install libre2-dev
+pip3 install pyre2
+```
 
 Instructions are still below, for other platforms, or in case of trouble.
 
