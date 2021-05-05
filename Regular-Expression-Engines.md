@@ -2,6 +2,7 @@ Python's native regular expression engine uses Perl style regular expressions th
 
 # Installing re2
 As of 2021, this has gotten a lot easier. 
+
 On MacOS:
 
 ```
