@@ -3,7 +3,7 @@ The Sefaria Linker recognizes references on a web page, links them to the corres
 It can be run either as a bookmarklet from a browser or embedded into page code.  If run as a bookmarklet, a user can find references on any webpage s/he visits by clicking the bookmarklet.  If embedded into page code, it will find references every time any user loads the page.  (You can get browser bookmarklets [here](http://www.sefaria.org/linker))
 
 ## Embed Code
-Place this code on your web page, just before the `</body>` tag. 
+Place this code on your web page, just before the `</body>` tag. These lines will work for a static HTML page. If your site dynamically loads content after the page loads (e.g. Single Page Applications) see [here](https://github.com/Sefaria/Sefaria-Project/wiki/Sefaria-Auto-Linker#dynamic-sites)
 ```
 	<script type="text/javascript" charset="utf-8" src="https://www.sefaria.org/linker.js"></script>
 	<script>
