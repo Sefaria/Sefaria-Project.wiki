@@ -39,8 +39,8 @@ You can request a particular version of a text by specifying a version title and
 **context=0** 
 may be used to suppress the default behavior of returning surrounding texts when only a single segment is requested. 
 
-**commentary=1**
-include a list of known connections to other texts along with the requested text.
+**commentary=0**
+include a list of known connections to other texts along with the requested text. Default is `0`.
 
 **pad=0**
 will prevent default behavior of padding a ref down to a section level. Without `pad=0` requests for `Genesis` will be resolved to `Genesis 1`. With, it a request for `Genesis` returns the entire book. 
