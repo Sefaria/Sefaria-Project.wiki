@@ -115,5 +115,5 @@ Use only Hebrew for the interface and content
 
 For information on how to format citations so the linker will pick up on them see:
 
-- [Linker Citation Format] (English)
-- [איך ליצור מראי מקורות להפניה] (Hebrew)
+- [[How to Format Citations for the Linker]] (English)
+- [[איך ליצור מראי מקורות להפניה]] (Hebrew)
