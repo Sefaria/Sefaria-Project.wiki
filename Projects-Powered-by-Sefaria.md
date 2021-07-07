@@ -68,7 +68,6 @@ Please note: while we make out texts, data and code available for others to reus
 * [Pninim](https://pninim.yiddishe-kop.com/)
 * [Quran Tanakh Kabbalah Project](https://www.kabbalahoftime.com/)
 * [Kabbalah of Time](https://bref-saucisson-56522.herokuapp.com/)
-
 * [RecurrentRav](https://github.com/leerosenthalj/RecurrentRav)
 * [Scribe](https://www.youtube.com/watch?v=BkCKrLf6pvk&feature=youtu.be)
 * [Sheilta](https://www.sheilta.ml/)
@@ -82,7 +81,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Visualizing Works Influence](https://adinabechhofer.github.io/)
 * [Yamim Noraim Machzor](https://play.google.com/store/apps/details?id=com.machzoryamimnoraim)
 * [Yomyomishna](https://yomyomishna.web.app/)
-
+* [Nathan Kasimer's Hebrew Text Tools](https://github.com/nkasimer/hebrew-text-tools)
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
