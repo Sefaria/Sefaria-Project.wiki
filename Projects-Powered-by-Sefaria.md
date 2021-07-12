@@ -37,6 +37,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [AllDaf](https://alldaf.org/) - Daf Yomi App from the OU - English text from Sefaria
 * [The Daf Yomi Portal](http://daf-yomi.com/dafYomi.aspx) - Daf Yomi App - English text from Sefaria
 * [talmud.page](https://talmud.page) - An in-line interface for reading the talmud with translation and commentary
+* [Artscroll Smart Siddur](https://apps.apple.com/us/app/artscroll-smart-siddur-%D7%A1%D7%93%D7%95%D7%A8/id988119206) - Artscroll's siddur app. Includes text from sefaria when you click on citations to non-Artscroll books in the siddur's footnotes.
 * [Arukh haShulchan Yomi](http://www.aishdas.org/ahs-yomi/)
 * [תא שמע](https://jewishoffice.co.il/%d7%aa%d7%90-%d7%a9%d7%9e%d7%a2/)
 * [Talmud Sidebar Extension](https://chrome.google.com/webstore/detail/talmud-sidebar-extension/dmpiiciebnbekblfbcdeogjkbbmeeimi)
