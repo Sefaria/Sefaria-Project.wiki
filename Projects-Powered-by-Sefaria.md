@@ -83,6 +83,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Yamim Noraim Machzor](https://play.google.com/store/apps/details?id=com.machzoryamimnoraim)
 * [Yomyomishna](https://yomyomishna.web.app/)
 * [Nathan Kasimer's Hebrew Text Tools](https://github.com/nkasimer/hebrew-text-tools)
+* [Shitufta](https://shitufta.org.il/)
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
