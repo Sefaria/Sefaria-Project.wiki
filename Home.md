@@ -48,6 +48,7 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Workflowy Text Outline Tool]]
 * [[Datamining Mesorat HaShas]]
 * [[Commentary Matcher (aka Dibur Hamatchil Matcher)]]
+* [[Normalization Tools]]
 
 ### Sefaria Coding Practice
 * [[Testing]]
