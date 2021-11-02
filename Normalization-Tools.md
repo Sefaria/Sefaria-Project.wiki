@@ -53,5 +53,5 @@ This class is designed so we can easily move from a list of segments to the flat
 
 # Other Functions
 
-`char_indices_from_word_indices`: Given a string and word ranges, return the corresponding indices of the characters in the string
-`sanitized_words_to_unsanitized_words`: Convert normalized word indices to original word indices. This is useful for use with dibur_hamatchil_matcher
+- `char_indices_from_word_indices`: Given a string and word ranges, return the corresponding indices of the characters in the string
+- `sanitized_words_to_unsanitized_words`: Convert normalized word indices to original word indices. This is useful for use with dibur_hamatchil_matcher
