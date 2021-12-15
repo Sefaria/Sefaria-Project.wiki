@@ -39,7 +39,7 @@ API tests currently are all located in the Reader app, in `sefaria/reader/tests.
 # Frontend End-to-end Tests
 Located in `/reader/browsertest`
 
-In order to run frontend end-to-end tests, you will need to create a Sefaria user locally and set corresponding environment variables SEFARIA_TEST_USER and SEFARIA_TEST_PASS.  For example, for a Sefaria user named that was registered with the email "testy@yoyo.com" and password "abcde", you will need to set the following environment variables, either in bash_profile, bashrc, or on the command line:
+In order to run frontend end-to-end tests, you will need to create a Sefaria user locally and set corresponding environment variables SEFARIA_TEST_USER and SEFARIA_TEST_PASS.  For example, for a Sefaria user named that was registered with the email "testy@yoyo.com" and password "abcde", you will need to set the following environment variables, either in your local BASH settings file or on the command line:
 
 ```
 >>> export SEFARIA_TEST_USER="testy@yoyo.com"
