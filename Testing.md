@@ -39,11 +39,12 @@ API tests currently are all located in the Reader app, in `sefaria/reader/tests.
 # Frontend End-to-end Tests
 Located in `/reader/browsertest`
 
-In order to run frontend end-to-end tests, you will need to create a Sefaria user locally and set corresponding environment variables SEFARIA_TEST_USER and SEFARIA_TEST_PASS.  For example, for a Sefaria user named that was registered with the email "testy@yoyo.com" and password "abcde", you will need to set the following environment variables:
+In order to run frontend end-to-end tests, you will need to create a Sefaria user locally and set corresponding environment variables SEFARIA_TEST_USER and SEFARIA_TEST_PASS.  For example, for a Sefaria user named that was registered with the email "testy@yoyo.com" and password "abcde", you will need to set the following environment variables, either in bash_profile, bashrc, or on the command line:
 
-export SEFARIA_TEST_USER="testy@yoyo.com"
-
-export SEFARIA_TEST_PASS="abcde"
+```
+>>> export SEFARIA_TEST_USER="testy@yoyo.com"
+>>> export SEFARIA_TEST_PASS="abcde"
+```
 
 You can write your testing class into `/reader/browsertest/basic_tests.py` and then use the `run_one_local.py` script to test it (on chrome).  The script takes the class name as its only arg.  For instance: `python run_one_local.py ClickVersionedSearchResultDesktop`
 
