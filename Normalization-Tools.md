@@ -1,4 +1,4 @@
-Code for normalization tools can be found [here](https://github.com/Sefaria/Sefaria-Data/blob/master/data_utilities/normalization.py)
+Code for normalization tools can be found [here](https://github.com/Sefaria/Sefaria-Project/blob/master/sefaria/helper/normalization.py)
 
 # Normalizers
 
