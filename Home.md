@@ -35,7 +35,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Categories as first class objects]]
 * The [[Command Line Interface]]
 * [[Source Sheets Document Format]]
-* [Python Code Documentation on Read the Docs](http://sefaria-project.readthedocs.org/en/latest/)
 * [[Sefaria.js]]
 * [[Projects for Volunteer Developers]]
 * [[Documentation for Topics Hierarchy]]
