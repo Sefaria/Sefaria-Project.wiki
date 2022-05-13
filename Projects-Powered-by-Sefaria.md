@@ -84,6 +84,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Yomyomishna](https://yomyomishna.web.app/)
 * [Nathan Kasimer's Hebrew Text Tools](https://github.com/nkasimer/hebrew-text-tools)
 * [Shitufta](https://shitufta.org.il/)
+* [SHMaudio](http://shmaudio.com/)
 
 ### Sites using the [[Sefaria Auto Linker]]
 * [MyJewishLearning](http://www.myjewishlearning.com)
