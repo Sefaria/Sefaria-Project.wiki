@@ -45,9 +45,9 @@ A common solution is to use html/xml tags within a segment. A major drawback of 
 Formatting text is relatively straightforward. One must only wrap the text that is to be formatted in an appropriate html tag. So, if I wish to mark a word as bold, I would simply wrap it in a \<b> tag. This is commonly used in commentaries that start off with a quote from the text they are commenting on (דיבור המתחיל).
 
 ### Footnotes
-Footnotes contain two parts - a marker (usually a number) and text. Footnotes can be added to text using a \<sup> tag and an \<i class="footnote"> tag for the marker and text respectively. An example of a segment with a footnote:
+Footnotes contain two parts - a marker (usually a number) and text. Footnotes can be added to text using a \<sup class="footnote-marker"> tag and an \<i class="footnote"> tag for the marker and text respectively. An example of a segment with a footnote:
 
-Lorem ipsum dolor sit amet, \<sup>1\</sup>\<i class="footnote">The text inside the footnote\</i>consectetur adipiscing elit.
+Lorem ipsum dolor sit amet, \<sup class="footnote-marker">1\</sup>\<i class="footnote">The text inside the footnote\</i>consectetur adipiscing elit.
 
 ### Inline Reference
 Sometime a commentary will refer to a specific word or phrase within another text, but will not quote such a text. In printed books, a marker similar to a footnote can be found. Placing an entire commentary inside the parent text as we did with footnotes is not acceptable. In such a case, we display a small marker within the segment that will become apparent to the user when a commentary that requires such a reference is selected in the sidebar.
