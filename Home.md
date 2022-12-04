@@ -14,7 +14,8 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Sefaria for Educators]]
 
 ### Webmasters / Bloggers
-* [[Sefaria Auto-Linker]]
+* [[Sefaria Auto-Linker v2]] (default)
+* [[Sefaria Auto-Linker v3]] (beta)
 * [[How to Format Citations for the Linker]]
 * [[איך ליצור מראי מקורות להפניה]]
 
