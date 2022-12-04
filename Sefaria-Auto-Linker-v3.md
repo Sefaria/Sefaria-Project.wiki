@@ -51,6 +51,15 @@ See examples below.
 ### `hidePopupsOnMobile`
 By default, for a better user experience, on small screens the Linker won't attempt to create popups, and instead will fall back to the `link` mode. If you want to use popups on all screen sizes, set this parameter to `false`.
 
+### `debug`
+If true, will turn on debug mode which may help to determine why a certain citation isn't being linked. In debug mode, citations will be surrounded by a colored border with the following meanings
+
+- green border: citation successfully linked
+- red border: citation recognized but not successfully linked. Either Sefaria doesn't have this text, the citation was incorrectly marked or the linker has a bug. Note, these citations will not appear when debug mode is false.
+- yellow border: citation was linked to multiple possible links because it was determined to be ambiguous. Note, ambiguous citations will not appear when debug mode is off.
+
+To report an issue with a citation in debug mode, click the citation you want to report and click "Report" (this button only appears in debug mode).
+
 ## Deprecated options
 As of version 3 of the linker, the following options are no longer supported:
 - `selector`
@@ -117,4 +126,4 @@ As of version 3, the linker should be able to recognize most types of citations.
 
 Note, the linker supports ibid / שם citations although in practice it is cautious to link these since these currently cause many false positives. 
 
-Use the `debug` option defined in [[Sefaria Auto Linker v3#Options]]
+Use the `debug` option defined in [[Sefaria Auto Linker v3#Options]] to investigate why a citation wasn't linked
