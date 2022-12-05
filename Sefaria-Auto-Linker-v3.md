@@ -18,7 +18,7 @@ Place this code on your web page, just before the `</body>` tag. These lines wil
 ```
 
 ## Options
-Options can be passed in an object to the call to `sefaria.link()` that will change the behavior of the plugin
+Options can be passed to `sefaria.link()` as key-value pairs in an object.  (See [examples](https://github.com/Sefaria/Sefaria-Project/wiki/Sefaria-Auto-Linker-v3#examples) below)
 
 ### `mode`
 The `mode` option affects how the found references behave.  If not specified, the default is "popup-click" mode.
@@ -73,7 +73,7 @@ The linker code searches for citations and creates links once when `sefaria.link
 ## Versions
 Now and again we may update the linker to provide additional functionality or modify the interface. If you plan on injecting custom styles, you may prefer to use a specific version of the linker. To do so, just simply append the version number to the base file name of the linker. e.g. `linker.v3.js`. the unversioned `linker.js` file will always be the most up to date. 
 
-## Examples of calling the plugin with options
+## Examples
 Include elements with "Torah" class in search for citations.
 ```
 	sefaria.link({whitelistSelector: ".Torah"});
