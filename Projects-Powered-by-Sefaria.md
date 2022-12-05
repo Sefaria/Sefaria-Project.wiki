@@ -21,7 +21,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Tanakh Experiments by David Komer](https://dakom.github.io/tanach-experiments/) - Visualizations based on on gematria and color. 
 * [Quantified Cantillation](https://quantifiedcantillation.nl/)
 * [Liz Shayne's Visualizations of our Links](https://lizshayne.wordpress.com/tag/sefaria/) ([code on GitHub](https://github.com/LizShayne/Sefaria-Data-Viz))
-* [Sefaria Networks](https://github.com/DanyaLagos/SefariaNetworksPython) - Project Studying Networks in Python using Sefaria.
+* Sefaria Networks - Project Studying Networks in Python using Sefaria.
 * [Markov Torah](https://sapir.me/markovtorah) - Markov Chain text generation of Hebrew verses using the Tanakh as training data.  
 * [Jewish Interactive](http://jewishinteractive.net/)
 * [Parasha Bytes](https://parashabytes.zemon.name/bytes/) - Explore the foods of the Torah.
