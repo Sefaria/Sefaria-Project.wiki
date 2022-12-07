@@ -1,6 +1,6 @@
 # Note
 
-This documentation covers the latest version of the Sefaria Auto Linker which is currently not the default version and only works for Hebrew currently. The new version decreases incorrect links and catches many more types of citations. For documentation for the default version (version 2) see [[Sefaria Auto Linker v2]]. 
+This documentation covers the latest version of the Sefaria Auto Linker (version 3) which is currently not the default version. Linker v3 currently only offers advantages for Hebrew content. The results should be about equivalent when run on English content. The new version decreases incorrect links and catches many more types of citations. For documentation for the default version (version 2) see [[Sefaria Auto Linker v2]]. 
 
 # Documentation
 
@@ -13,7 +13,7 @@ It can be run either as a bookmarklet from a browser or embedded into page code.
 We don't currently have a Javascript bookmarklet available for linker v3 although you can easily adapt the bookmarklet linked at the bottom of [this page](http://www.sefaria.org/linker) by following this documentation.
 
 ## Embed Code
-Place this code on your web page, just before the `</body>` tag. These lines will work for a static HTML page. If your site dynamically loads content after the page loads (e.g. Single Page Applications) see [here](https://github.com/Sefaria/Sefaria-Project/wiki/Sefaria-Auto-Linker-v2#dynamic-sites)
+Place this code on your web page, just before the `</body>` tag. These lines will work for a static HTML page. If your site dynamically loads content after the page loads (e.g. Single Page Applications) see [here](https://github.com/Sefaria/Sefaria-Project/wiki/Sefaria-Auto-Linker-v3#dynamic-sites)
 ```
 	<script type="text/javascript" charset="utf-8" src="https://www.sefaria.org/linker.v3.js"></script>
 	<script>
@@ -45,7 +45,7 @@ Sets a CSS selector that defines elements on the page that you do *not* want to 
 Sets a CSS selector that defines elements on the page that should always be searched for citations. This field shouldn't be necessary to fill in by default since the linker relies on heuristics to find the main page content. However, this parameter can be used in cases where part of the page is missed
 
 ### `dynamic`
-Set to `true` if you are calling the linker dynamically when content on your page changes after the initial page load. The tracking signal that the linker sends back to Sefaria so that pages can be included in our sidebar sends will normally look first canonical link tag on your page to set its URL. Since most dynamic pages don't update this tag as they change, setting `dynamic` to `true` will cause the linker to look to `window.href` for the URL instead.
+Set to `true` if you are calling the linker dynamically when content on your page changes after the initial page load. The tracking signal that the linker sends back to Sefaria so that pages can be included in our sidebar sends will normally look first canonical link tag on your page to set its URL. Since most dynamic sites don't update this tag as they change, setting `dynamic` to `true` will cause the linker to look to `window.href` for the URL instead.
 
 ### `popupStyles`
 The `popupStyles` option allows for custom styling of the popup box - colors, borders, fonts, etc. 
@@ -72,7 +72,7 @@ As of version 3 of the linker, the following options are no longer supported:
 - `quotationOnly`
 
 ## Dynamic Sites
-The linker code searches for citations and creates links once when `sefaria.link()` is called. If you have a dynamic page where content changes after page load, you can make additional calls to `sefaria.link()` any time your content changes. You should pass the parameter `{dynamic: true}` to ensure the linker can recognize the correct URL for the page if it has changed.
+The linker code searches for citations and creates links once when `sefaria.link()` is called. If you have a dynamic site where content changes after page load, you can make additional calls to `sefaria.link()` any time your content changes. You should pass the parameter `{dynamic: true}` to ensure the linker can recognize the correct URL for the page if it has changed.
 
 ## Versions
 Now and again we may update the linker to provide additional functionality or modify the interface. If you plan on injecting custom styles, you may prefer to use a specific version of the linker. To do so, just simply append the version number to the base file name of the linker. e.g. `linker.v3.js`. the unversioned `linker.js` file will always be the most up to date. 
