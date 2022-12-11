@@ -22,7 +22,7 @@ In the beginning God created the heavens and the earth.
 In the beginning God created the heaven and the earth.
 
 # The Index Schema
-The structure of a book is defined in the Index schema. For information on how to create a Schema, please refer to [Index Records for Simple & Complex Texts](https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-%26-Complex-Texts). A schema is essentially a tree, with named nodes as required. The leaves of the tree will be `JaggedArrayNodes`.
+The structure of a book is defined in the Index schema. For information on how to create a Schema, please refer to [Index Records for Simple & Complex Texts](https://github.com/Sefaria/Sefaria-Project/wiki/Index-Records-for-Simple-and-Complex-Texts). A schema is essentially a tree, with named nodes as required. The leaves of the tree will be `JaggedArrayNodes`.
 
 ## JaggedArrayNodes and JaggedArrays
 The text in Sefaria is structured in JaggedArrays - nested arrays, with the lowest level being an array of strings. The position of an item in the array reflects the structural information about that item. 
