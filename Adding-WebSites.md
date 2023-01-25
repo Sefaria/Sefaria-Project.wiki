@@ -1,5 +1,6 @@
 A WebSite object corresponds to at least one WebPage objects.  The corresponding WebSite to a WebPage can found as follows:
-```
+
+```python
 domain = WebPage.domain_for_url(webpage.url)
 site_data = WebPage.site_data_for_domain(domain)
 website = WebSite().load(site_data)
@@ -43,7 +44,8 @@ Here is an example of a WebSite in the database:
 ```
 
 To add a WebSite in the CLI:
-```
+
+```python
 from sefaria.model.webpage import *
 w = WebSite()
 w.name = "Torah In Motion" # required attribute
