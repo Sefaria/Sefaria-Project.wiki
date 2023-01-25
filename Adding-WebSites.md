@@ -32,7 +32,7 @@ To add a WebSite in the CLI:
 ```
 from sefaria.model.webpage import *
 w = WebSite()
-w.name = "Tora In Motion" # required attribute
+w.name = "Torah In Motion" # required attribute
 w.domains = ["torahinmotion.org", "torahinmotionorg.e.civicrm.ca"] # required attribute
 w.is_whitelisted = True #required attribute
 w.save()
