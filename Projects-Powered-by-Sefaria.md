@@ -86,6 +86,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Shitufta](https://shitufta.org.il/)
 * [SHMaudio](http://shmaudio.com/)
 * [Shnayim Mikrah](https://www.npmjs.com/package/@orthodox-union/shnayimmikrah)
+* [zohar-stories.com](https://www.zohar-stories.com/)
 
 
 ### Sites using the [[Sefaria Auto Linker]]
