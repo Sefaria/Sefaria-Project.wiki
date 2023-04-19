@@ -177,5 +177,5 @@ Please note: while we make out texts, data and code available for others to reus
 * [רמב״י - הספריה הלאומית](https://www.nli.org.il/he/research-and-teach/catalogs/bibliographic-databases/rambi)
 * [מים לים](https://maimlayam.co.il/)
 * [צריך עיון](https://iyun.org.il/)
-* [זכרון בספר](https://mevoot.michlala.edu/#)
+
 
