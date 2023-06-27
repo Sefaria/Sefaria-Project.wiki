@@ -215,11 +215,11 @@ Returns an array, with each element of the array looking like:
 * The `with_text` parameter defaults to 1 (true).  If it is passed a false value, e.g. `?with_text=0`, it will return the links without text. 
 
 # POST Methods
-Building custom parsers for available digital texts is the fastest way to help Sefaria grow. POST methods allow conributors to work locally on parsing texts and post their results when ready.
+Building custom parsers for available digital texts is the fastest way to help Sefaria grow. POST methods allow contributors to work locally on parsing texts and post their results when ready.
 
-All POST methods require an API Key attached on the post parameter apikey. To obtain an API Key, please introduce yourself on the Sefaria developers mailing list.
+All POST methods require an API Key attached on the post parameter `apikey`. To obtain an API Key, please introduce yourself on the Sefaria developers mailing list.
 
-Before posting large datasets to www.sefaria.org, you may want to run a test on a different enviornment. dev.sefaria.org is available for such testing and other environments can be brought up as needed.
+Before posting large datasets to www.sefaria.org, you may want to run a test on a different environment. dev.sefaria.org is available for such testing and other environments can be brought up as needed.
 
 ## POST /api/index/:title
 Creates a new index record for the text named title. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
@@ -234,7 +234,7 @@ An array of strings of title variants (alternate spellings, abbreviations) for t
 An array listing the names of the different levels of structure within this text. For a text like Bereishit, this would be `["Chapter", "Verse"]`. For a larger text like Mishneh Torah this would be `["Book", "Topic", "Chapter", "Halacha"]`.
 
 **categories**
-A hierachal array of category names that apply to this text.
+A hierarchal array of category names that apply to this text.
 For example, say we want to add an index record a Musar text called "Sefer Ploni". In Python we might do the following:
 
 ```
@@ -274,7 +274,7 @@ Posts an index record in the new format.  See [[Index Records for Simple and Com
 To edit a complex Index record via the API, use /api/v2/raw/index to GET and POST it. 
 
 ## POST /api/texts/:ref
-Posts the text named by ref. ref must name a text already known to Sefaria. When posting a new text, add a new index record first, either manually on the site or programatically as described above. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
+Posts the text named by ref. ref must name a text already known to Sefaria. When posting a new text, add a new index record first, either manually on the site or programmatically as described above. POST data must include two parameters and be x-www-form-urlencoded: apikey and json which includes a JSON object with the fields below:
 
 **versionTitle**
 The name of this text version (e.g., "Wikisource Tanach").
@@ -640,5 +640,5 @@ Will fine-tune the search for matches that have also been correlated to that spe
 Will limit lookup to only the actual input string and not substrings of it, regardless of if it returns any results or not. 
 
 **always_split**
-The reverse of the above. Will always return additional results that match substrings of the input word, even if the original input returned results. The original word results should take precedencein the result list. 
+The reverse of the above. Will always return additional results that match substrings of the input word, even if the original input returned results. The original word results should take precedence in the result list. 
 
