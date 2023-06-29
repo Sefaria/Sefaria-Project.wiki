@@ -58,7 +58,7 @@ By default, for a better user experience, on small screens the Linker won't atte
 ### `versionPreferencesByCorpus`
 By default, the popup window will display the default version for each text. Use this parameter to specify preferred versions. If the version title doesn't exist for that text, the default version will be used. You can find version titles available for each book by visiting the books table of contents and clicking the "Versions" tab. E.g. [here](https://www.sefaria.org/Genesis?tab=versions) are the versions for Genesis. Each version preference needs to be organized by language and corpus in the following format:
 
-```json
+```
 {
    <other linker options>,
    "versionPreferencesByCorpus": {
