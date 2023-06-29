@@ -55,6 +55,37 @@ See examples below.
 ### `hidePopupsOnMobile`
 By default, for a better user experience, on small screens the Linker won't attempt to create popups, and instead will fall back to the `link` mode. If you want to use popups on all screen sizes, set this parameter to `false`.
 
+### `versionPreferencesByCorpus`
+By default, the popup window will display the default version for each text. Use this parameter to specify preferred versions. If the version title doesn't exist for that text, the default version will be used. You can find version titles available for each book by visiting the books table of contents and clicking the "Versions" tab. E.g. [here](https://www.sefaria.org/Genesis?tab=versions) are the versions for Genesis. Each version preference needs to be organized by language and corpus in the following format:
+
+```json
+{
+   <other linker options>,
+   "versionPreferencesByCorpus": {
+      <corpus>: {
+         <lang>: <version title>
+      }
+   }
+}
+```
+
+`corpus` can take one of the following values: `Tanakh`, `Bavli`, `Yerushalmi`, `Mishnah`, `Midrash Rabbah`. Below is an example usage:
+
+```json
+{
+   "versionPreferencesByCorpus": {
+      "Tanakh": {
+         "en": "The Koren Jerusalem Bible"
+      },
+      "Bavli": {
+         "he": "Wikisource Talmud Bavli"
+      }
+   }
+}
+```
+
+In this example, "The Koren Jerusalem Bible" version will be used for English for all Tanakh texts. The "Wikisource Talmud Bavli" version will be used for Hebrew for all Bavli texts. In the case either version doesn't exist, the default will be used.
+
 ### `debug`
 If true, will turn on debug mode which may help to determine why a certain citation isn't being linked. In debug mode, citations will be surrounded by a colored border with the following meanings
 
