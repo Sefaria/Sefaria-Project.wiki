@@ -375,7 +375,7 @@ POST parameters:
 
 - apikey. required for POSTs done from a script
 - json. Dump of a JSON object that has the following keys
-    - verstionTitle: version title of version to modify
+    - versionTitle: version title of version to modify
     - language: language of version to modify
     - text_map: dictionary with keys that are segment refs and values are the text that you want to modify the segment ref to.
     - versionSource (optional): optional you can include a versionSource which will override the current versionSource on the version
