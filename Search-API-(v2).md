@@ -18,7 +18,7 @@ In the POST body, you can include the following keys:
 
 **size** `int` (default=`100`) for paginating results. The total number of results to return, starting from `start`
 
-**filters** `list(str)` (default=`[]`) a list of filters to filter results. These filters can be RegEx if querying the `text` index. For the `sheet` type, the filters are applied literally. Each filter is applied to its corresponding entry in the `filter_fields` list
+**filters** `list(str)` (default=`[]`) a list of filters to filter results. These filters cannot include RegEx. Any RegEx characters will be escaped. Each filter is applied to the corresponding field in the `filter_fields` list. E.g. if filters is `["Passover", "Torah Talks"]` and filter_fields is `["topics_en", "collections"]` then the `"Passover"` filter will be applied to the `"topics_en"` field and the `"Torah Talks"` filter will be applied to the `"collections"` field.
 
 **filter_fields** `list(str)` (default=`[]` required if `filters` is specified): Must be the same length as `filters`. Each entry specifies the field to apply the corresponding filter in `filters`
 
@@ -81,7 +81,7 @@ In cURL:
     {
       "query": "Moshe",
       "type": "text",
-      "filters": ["Talmud/Bavli/Berakhot", "Midrash/*"],
+      "filters": ["Talmud/Bavli/Berakhot", "Midrash"],
       "filter_fields": ["path", "path"]
     }
 
