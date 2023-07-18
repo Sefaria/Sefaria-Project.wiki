@@ -88,7 +88,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Shnayim Mikrah](https://www.npmjs.com/package/@orthodox-union/shnayimmikrah)
 * [zohar-stories.com](https://www.zohar-stories.com/)
 * [RavGPT.ai](https://ravgpt.ai/)
-* [TorahBibleCodes](https://github.com/TorahBibleCodes/TorahBibleCodes)
+* [TorahBibleCodes](https://torahbiblecodes.com/)
 
 
 ### Sites using the [[Sefaria Auto Linker]]
