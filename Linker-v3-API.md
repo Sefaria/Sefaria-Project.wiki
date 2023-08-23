@@ -90,3 +90,153 @@ The POST data field `text` should be formatted as follows:
    "body": <str>  // text of the body of the document
 }
 ```
+
+# Example
+
+Below is an example in cURL which uses all the URL parameters. Note, none of the URL parameters are required. The example shows how a citation found in the "title" field can be used as context for citations in the "body" field.
+
+## Input
+
+```bash
+curl --location --request POST 'https://www.sefaria.org/api/find-refs?debug=1&with_text=1&max_segments=5' --header 'Content-Type: text/plain' --data-raw '{"text":{"body": "ראה מה שכתוב בפסוק א.", "title": "עיון על איוב פרק יז"}}'
+```
+
+## Output
+
+```javascript
+{
+   "title":{
+      "results":[
+         {
+            "startChar":8,
+            "endChar":19,
+            "text":"איוב פרק יז",
+            "linkFailed":false,
+            "refs":[
+               "Job 17"
+            ]
+         }
+      ],
+      "refData":{
+         "Job 17":{
+            "heRef":"איוב י״ז",
+            "url":"Job.17",
+            "primaryCategory":"Tanakh",
+            "he":[
+               "רוּחִ֣י חֻ֭בָּלָה יָמַ֥י נִזְעָ֗כוּ קְבָרִ֥ים לִֽי׃",
+               "אִם־לֹ֣א הֲ֭תֻלִים עִמָּדִ֑י וּ֝בְהַמְּרוֹתָ֗ם תָּלַ֥ן עֵינִֽי׃",
+               "שִֽׂימָה־נָּ֭א עׇרְבֵ֣נִי עִמָּ֑ךְ מִ֥י ה֝֗וּא לְיָדִ֥י יִתָּקֵֽעַ׃",
+               "כִּֽי־לִ֭בָּם צָפַ֣נְתָּ מִּשָּׂ֑כֶל עַל־כֵּ֝֗ן לֹ֣א תְרֹמֵֽם׃",
+               "לְ֭חֵלֶק יַגִּ֣יד רֵעִ֑ים וְעֵינֵ֖י בָנָ֣יו תִּכְלֶֽנָה׃"
+            ],
+            "en":[
+               "My spirit is crushed, my days run out;<br/>The graveyard waits for me.<br/>",
+               "Surely mocking men keep me company,<br/>And with their provocations I close my eyes.",
+               "Come now, stand surety for me!<br/>Who will give his hand on my behalf?",
+               "You have hidden understanding from their minds;<br/>Therefore You must not exalt [them].",
+               "He informs on his friends for a share [of their property],<br/>And his children’s eyes pine away.<br/>"
+            ],
+            "isTruncated":true
+         }
+      },
+      "debugData":[
+         [
+            {
+               "orig_part_strs":[
+                  "איוב",
+                  "פרק יז"
+               ],
+               "orig_part_types":[
+                  "NAMED",
+                  "NUMBERED"
+               ],
+               "final_part_strs":[
+                  "איוב",
+                  "פרק יז"
+               ],
+               "final_part_types":[
+                  "NAMED",
+                  "NUMBERED"
+               ],
+               "resolved_part_strs":[
+                  "איוב",
+                  "פרק יז"
+               ],
+               "resolved_part_types":[
+                  "NAMED",
+                  "NUMBERED"
+               ],
+               "resolved_part_classes":[
+                  "RawRefPart",
+                  "RawRefPart"
+               ],
+               "context_ref":null,
+               "context_type":null
+            }
+         ]
+      ]
+   },
+   "body":{
+      "results":[
+         {
+            "startChar":13,
+            "endChar":20,
+            "text":"בפסוק א",
+            "linkFailed":false,
+            "refs":[
+               "Job 17:1"
+            ]
+         }
+      ],
+      "refData":{
+         "Job 17:1":{
+            "heRef":"איוב י״ז:א׳",
+            "url":"Job.17.1",
+            "primaryCategory":"Tanakh",
+            "he":[
+               "רוּחִ֣י חֻ֭בָּלָה יָמַ֥י נִזְעָ֗כוּ קְבָרִ֥ים לִֽי׃"
+            ],
+            "en":[
+               "My spirit is crushed, my days run out;<br/>The graveyard waits for me.<br/>"
+            ],
+            "isTruncated":false
+         }
+      },
+      "debugData":[
+         [
+            {
+               "orig_part_strs":[
+                  "בפסוק א"
+               ],
+               "orig_part_types":[
+                  "NUMBERED"
+               ],
+               "final_part_strs":[
+                  "בפסוק א"
+               ],
+               "final_part_types":[
+                  "NUMBERED"
+               ],
+               "resolved_part_strs":[
+                  "job",
+                  "SectionContext(AddressPerek(0), 'Chapter', 17)",
+                  "בפסוק א"
+               ],
+               "resolved_part_types":[
+                  "NAMED",
+                  "NUMBERED",
+                  "NUMBERED"
+               ],
+               "resolved_part_classes":[
+                  "TermContext",
+                  "SectionContext",
+                  "RawRefPart"
+               ],
+               "context_ref":"Job 17",
+               "context_type":"CURRENT_BOOK"
+            }
+         ]
+      ]
+   }
+}
+```
