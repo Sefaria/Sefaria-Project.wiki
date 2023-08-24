@@ -98,7 +98,7 @@ Below is an example in cURL which uses all the URL parameters. Note, none of the
 ## Input
 
 ```bash
-curl --location --request POST 'https://www.sefaria.org/api/find-refs?debug=1&with_text=1&max_segments=5' --header 'Content-Type: text/plain' --data-raw '{"text":{"body": "ראה מה שכתוב בפסוק א.", "title": "עיון על איוב פרק יז"}}'
+curl -X POST 'https://www.sefaria.org/api/find-refs?debug=1&with_text=1&max_segments=5' --data-raw '{"text":{"body": "ראה מה שכתוב בפסוק א.", "title": "עיון על איוב פרק יז"}}'
 ```
 
 ## Output
