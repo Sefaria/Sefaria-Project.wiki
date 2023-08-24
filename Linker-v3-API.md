@@ -33,7 +33,7 @@ POST body should be a serialized JSON with the following fields
 
 ### Response format
 
-Response is in JSON in the following format
+Response is in JSON in the following format. See [example](#example).
 
 ```javascript
 {
