@@ -240,3 +240,18 @@ curl -X POST 'https://www.sefaria.org/api/find-refs?debug=1&with_text=1&max_segm
    }
 }
 ```
+
+# Debug using local webpage
+
+In order to easily debug why certain citations aren't working, it is useful to use the linker.js plugin which has certain debug tools built-in. Below is a skeleton HTML page that can be used to test content against the linker.
+
+```html
+<html>
+    <body>
+        <h1>TITLE HERE</h1>
+        <p>BODY HERE</p>
+    </body>
+    <script type="text/javascript" charset="utf-8" src="https://www.sefaria.org/linker.v3.js"></script>
+    <script>sefaria.link({debug: true});</script>
+</html>
+```
