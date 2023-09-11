@@ -18,6 +18,7 @@ A number of API calls depend on creating valid [[text references]] (a.k.a citati
 * [Shape API](#shape-api)
 * [Terms API](#term-api)
 * [Calendar API](#calendar-api)
+* [[Linker API]]
 
 ### What texts are included?
 You can see a complete list of known texts on the [Sefaria Table of Contents](http://www.sefaria.org/texts).
