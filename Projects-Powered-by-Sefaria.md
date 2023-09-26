@@ -162,6 +162,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Jewish Drinking](https://http://jewishdrinking.com/)
 * [Cleveland Jewish News](http://clevelandjewishnews.com)
 * [The Amen Institute](https://theameninstitute.com)
+* [mishnah.org](https://www.mishnah.org/)
 * [מכון הדר](http://mechonhadar.org.il)
 * [בית הלל](https://www.beithillel.org.il)
 * [סִינַי](https://www.sinai.org.il)
@@ -179,5 +180,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [רמב״י - הספריה הלאומית](https://www.nli.org.il/he/research-and-teach/catalogs/bibliographic-databases/rambi)
 * [מים לים](https://maimlayam.co.il/)
 * [צריך עיון](https://iyun.org.il/)
+
+
 
 
