@@ -89,6 +89,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [zohar-stories.com](https://www.zohar-stories.com/)
 * [RavGPT.ai](https://ravgpt.ai/)
 * [TorahBibleCodes](https://torahbiblecodes.com/)
+* [mishnah.org](https://www.mishnah.org/)
 
 
 ### Sites using the [[Sefaria Auto Linker]]
@@ -162,7 +163,6 @@ Please note: while we make out texts, data and code available for others to reus
 * [Jewish Drinking](https://http://jewishdrinking.com/)
 * [Cleveland Jewish News](http://clevelandjewishnews.com)
 * [The Amen Institute](https://theameninstitute.com)
-* [mishnah.org](https://www.mishnah.org/)
 * [מכון הדר](http://mechonhadar.org.il)
 * [בית הלל](https://www.beithillel.org.il)
 * [סִינַי](https://www.sinai.org.il)
