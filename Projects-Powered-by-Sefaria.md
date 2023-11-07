@@ -90,6 +90,8 @@ Please note: while we make out texts, data and code available for others to reus
 * [RavGPT.ai](https://ravgpt.ai/)
 * [TorahBibleCodes](https://torahbiblecodes.com/)
 * [mishnah.org](https://www.mishnah.org/)
+* [ai Supported Chevrusa](https://dormantone.github.io/chat-app/)
+
 
 
 ### Sites using the [[Sefaria Auto Linker]]
@@ -180,6 +182,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [רמב״י - הספריה הלאומית](https://www.nli.org.il/he/research-and-teach/catalogs/bibliographic-databases/rambi)
 * [מים לים](https://maimlayam.co.il/)
 * [צריך עיון](https://iyun.org.il/)
+
 
 
 
