@@ -45,7 +45,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 ### Tools & Tech
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
-* [[Datamining Mesorat HaShas]]
 * [[Commentary Matcher (aka Dibur Hamatchil Matcher)]]
 * [[Normalization Tools]]
 
