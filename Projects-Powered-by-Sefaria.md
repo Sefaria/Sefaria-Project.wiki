@@ -91,6 +91,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [TorahBibleCodes](https://torahbiblecodes.com/)
 * [mishnah.org](https://www.mishnah.org/)
 * [ai Supported Chevrusa](https://dormantone.github.io/chat-app/)
+* [Learn](https://github.com/luvchurchill/learn) - CLI for accessing text from Sefaria in the terminal
 
 
 
