@@ -24,7 +24,7 @@ Please note: while we make out texts, data and code available for others to reus
 * Sefaria Networks - Project Studying Networks in Python using Sefaria.
 * [Markov Torah](https://sapir.me/markovtorah) - Markov Chain text generation of Hebrew verses using the Tanakh as training data.  
 * [Jewish Interactive](http://jewishinteractive.net/)
-* [Parasha Bytes](https://parashabytes.zemon.name/bytes/) - Explore the foods of the Torah.
+* [Parasha Bytes](https://github.com/azemon/parashabytes) - Explore the foods of the Torah.
 * [Sefaria Embedded](https://github.com/nassan/sefaria-embedded/tree/master) - A simple server for generating embedable iframes for texts by talking to the Sefaria API.
 * [Sefaria .NET Framework](https://github.com/orenfromberg/sefariadotnet)
 * [BetaMidrash](https://play.google.com/store/apps/details?id=com.torahsummary.betamidrash) - Android App including offline access to the full Sefaria Library and to all connections. The Creators of this app have adapted their work together with Sefaria to create [Sefaria's official Android App](https://play.google.com/store/apps/details?id=org.sefaria.sefaria&hl=en).
