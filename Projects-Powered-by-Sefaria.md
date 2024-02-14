@@ -6,7 +6,7 @@ Please note: while we make out texts, data and code available for others to reus
 ![Powered by Sefaria Badge](https://www.sefaria.org/static/img/powered-by-sefaria-badge.png?m) ![Powered by Sefaria Badge Light](https://www.sefaria.org/static/img/powered-by-sefaria-badge-light.png)
 
 
-* [Torah Library Add On for Google Docs](https://github.com/shman/SefariaAddOn-Google) - Insert any source from Sefaria directly into your Google docs with beautiful bilingual formatting.
+* [Torah Library Add On for Google Docs](https://workspace.google.com/marketplace/app/torah_library/947071438143) - Create beautiful and collaborative-ready source sheets with ease!
 * [Kindle Seforim](https://kindleseforim.paritcher.com/) - Making Sefaria texts readable on Kindle. 
 * [HaTanakh.com](http://www.hatanakh.com/) - Rich content for studying Tanakh, including biblical commentaries reused from Sefaria.
 * [AlHaTorah](https://alhatorah.org/) - Tools for studying Tanakh. Includes biblical commentaries reused from Sefaria.
