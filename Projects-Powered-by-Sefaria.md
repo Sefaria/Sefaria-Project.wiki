@@ -93,6 +93,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [ai Supported Chevrusa](https://dormantone.github.io/chat-app/)
 * [Learn](https://github.com/luvchurchill/learn) - CLI for accessing text from Sefaria in the terminal
 * [TorahApp](https://thetorahapp.org/download?&utm_campaign=9d917a99) - An Apple, Android, and web app; joins Sefaria's library with YUTorah & OUTorah shiurim. Includes smart siddur, tikkun, in-line commentaries, multiple tabs, etc.
+* [Siddurim.com](https://play.google.com/store/apps/dev?id=6639480761921000346) - Real Siddur with original pages of 'Kavanat Halev' Nusach Edot HaMizrach
 
 
 
