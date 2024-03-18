@@ -16,9 +16,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Content FAQ]]
 * [[Copyright FAQ]]
 
-### Educators
-* [[Sefaria for Educators]]
-
 ### Webmasters / Bloggers
 * [[Sefaria Auto-Linker v2]] (default)
 * [[Sefaria Auto-Linker v3]] (beta)
