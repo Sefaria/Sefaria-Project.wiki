@@ -51,7 +51,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Regular Expression Engines]]
 * [[Workflowy Text Outline Tool]]
 * [[Commentary Matcher (aka Dibur Hamatchil Matcher)]]
-* [[Normalization Tools]]
 
 ### Sefaria Coding Practice
 * [[Testing]]
