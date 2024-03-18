@@ -47,10 +47,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) for Sefaria-Project
 * [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
 
-### Tools & Tech
-* [[Regular Expression Engines]]
-* [[Workflowy Text Outline Tool]]
-
 ### Sefaria Coding Practice
 * [[Testing]]
 * [[Accessibility and Sefaria]]
