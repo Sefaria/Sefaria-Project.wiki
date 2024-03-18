@@ -30,7 +30,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Guide to Contributing]]
 * [[How to Report a Mistake]]
 * [[Adding Non-English Translations]]
-* [[Workflowy Text Outline Tool]]
 
 ### Technical Documentation
 * [[API Documentation]]
@@ -43,7 +42,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Source Sheets Document Format]]
 * [[Documentation for Topics Hierarchy]]
 * [[Lexicon Technical Documentation]]
-* [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) for Sefaria-Project
 * [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
 
 ### Community
