@@ -47,11 +47,5 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) for Sefaria-Project
 * [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
 
-### Sefaria Coding Practice
-* [[Accessibility and Sefaria]]
-
-### Development Plans
-* [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) - user reported bugs and feature requests plus small projects that are appropriate for new contributors.
-
 ### Community
 * [[Projects Powered by Sefaria]]
