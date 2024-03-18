@@ -41,7 +41,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Categories as first class objects]]
 * The [[Command Line Interface]]
 * [[Source Sheets Document Format]]
-* [[Projects for Volunteer Developers]]
 * [[Documentation for Topics Hierarchy]]
 * [[Lexicon Technical Documentation]]
 * [GitHub Issues](https://github.com/blockspeiser/Sefaria-Project/issues) for Sefaria-Project
