@@ -42,7 +42,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Source Sheets Document Format]]
 * [[Documentation for Topics Hierarchy]]
 * [[Lexicon Technical Documentation]]
-* [[Getting Started as a Sefaria Developer]] - guide for new Content Engineers
 
 ### Community
 * [[Projects Powered by Sefaria]]
