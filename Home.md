@@ -38,7 +38,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Commentaries in Sefaria]]
 * [[Categories as first class objects]]
 * The [[Command Line Interface]]
-* [[Source Sheets Document Format]]
 * [[Documentation for Topics Hierarchy]]
 * [[Lexicon Technical Documentation]]
 
