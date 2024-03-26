@@ -26,7 +26,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 
 ### Technical Documentation
 * [[API Documentation]]
-* [[Text References]]
 * [The Structure of a Book in Sefaria](https://github.com/Sefaria/Sefaria-Project/wiki/The-Structure-of-a-Book-in-Sefaria)
 * [[Index Records for Simple and Complex Texts]]
 * [[Commentaries in Sefaria]]
