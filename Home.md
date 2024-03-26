@@ -13,7 +13,6 @@ We are building a dedicated portal for Sefaria ecosystem developers to better su
 You have left the Sefaria Website and are now viewing the Sefaria Wiki which is hosted on GitHub. [Back to Sefaria »](http://www.sefaria.org)
 
 ### Frequently Asked Questions
-* [[General FAQ]]
 * [[Database and Source Sheet Tutorials]]
 * [[Content FAQ]]
 * [[Copyright FAQ]]
