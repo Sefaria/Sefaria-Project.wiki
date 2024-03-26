@@ -18,12 +18,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Content FAQ]]
 * [[Copyright FAQ]]
 
-### Webmasters / Bloggers
-* [[Sefaria Auto-Linker v2]] (default)
-* [[Sefaria Auto-Linker v3]] (beta)
-* [[How to Format Citations for the Linker]]
-* [[איך ליצור מראי מקורות להפניה]]
-
 ### Contributing Textually
 * [[Understanding Sefaria's Structure]]
 * [[Guide to Contributing]]
