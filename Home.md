@@ -19,8 +19,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 
 ### Contributing Textually
 * [[Understanding Sefaria's Structure]]
-* [[Guide to Contributing]]
-* [[How to Report a Mistake]]
 * [[Adding Non-English Translations]]
 
 ### Technical Documentation
