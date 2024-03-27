@@ -17,11 +17,6 @@ You have left the Sefaria Website and are now viewing the Sefaria Wiki which is 
 * [[Copyright FAQ]]
 
 ### Technical Documentation
-* [[API Documentation]]
-* [[Understanding Sefaria's Structure]]
-* [[Index Records for Simple and Complex Texts]]
-* [[Commentaries in Sefaria]]
-* [[Categories as first class objects]]
 * The [[Command Line Interface]]
 * [[Lexicon Technical Documentation]]
 
