@@ -1,21 +1,10 @@
 ![Sefaria Samech](https://www.sefaria.org/static/img/locale/en/fb-og-image.png)
 
 
-***
-
-### Please note: 
-_(Feb 27, 2024)_
-We are building a dedicated portal for Sefaria ecosystem developers to better support you, inspire you, and to help you get your projects up and running. Please make [our new dev portal](https://developers.sefaria.org/) your first stop when looking for documentation and bear with us while we migrate content from GitHub to the portal over the next few weeks. We'd love to hear from you, be in touch with us at: [developers@sefaria.org](mailto:developers@sefaria.org)!
+# We've moved!
+### The updated technical documentation for Sefaria's API and our codebase can be found on our [Developer Portal](developers.sefaria.org). 
+### Need any help? We'd love to hear from you at developers@sefaria.org. 
 
 ***
-
-
-You have left the Sefaria Website and are now viewing the Sefaria Wiki which is hosted on GitHub. [Back to Sefaria »](http://www.sefaria.org)
-
-
-### Technical Documentation
-* The [[Command Line Interface]]
-* [[Lexicon Technical Documentation]]
-
 ### Community
 * [[Projects Powered by Sefaria]]
