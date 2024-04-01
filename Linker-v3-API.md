@@ -78,7 +78,42 @@ When `with_text` URL param is `1`, the following keys are added to the response 
 
 ### debug format
 
-// TO DO
+When the `debug` URL param is `1`, the `debugData` field is added to the response object at `response.title` and `response.body`. The `debugData` field has the same shape as `response.title.results` and `response.body.results` (2-D array where outer array is for each citation found and inner arrays are for each possible way of parsing a given citation). Below is an example of a single element in `debugData` with comments explaining each field:
+
+```javascript
+ {
+               "orig_part_strs":[  // original input string broken into parts
+                  "איוב",
+                  "פרק יז"
+               ],
+               "orig_part_types":[  // associated types for each part in `orig_part_strs`
+                  "NAMED",
+                  "NUMBERED"
+               ],
+               "final_part_strs":[  // final part strings after processing (often times this is the same as `orig_part_strs` but can differ if in some cases)
+                  "איוב",
+                  "פרק יז"
+               ],
+               "final_part_types":[  // associated types for each part in `final_part_strs`
+                  "NAMED",
+                  "NUMBERED"
+               ],
+               "resolved_part_strs":[  // actual parts that were resolved. This is important because sometimes the parts are merged during resolution
+                  "איוב",
+                  "פרק יז"
+               ],
+               "resolved_part_types":[  // associated types for each part in `resolved_part_strs`
+                  "NAMED",
+                  "NUMBERED"
+               ],
+               "resolved_part_classes":[  // associated classes for each part in `resolved_part_strs`. This can help debug cases where context and ibid were used.
+                  "RawRefPart",
+                  "RawRefPart"
+               ],
+               "context_ref":null,  // If a context ref was used to resolve the citation (e.g. in the case of an ibid citation), it will appear here.
+               "context_type":null  // associated type of context for `context_ref`.
+            }
+```
 
 ### text format
 
