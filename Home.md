@@ -2,7 +2,7 @@
 
 
 # We've moved!
-### The updated technical documentation for Sefaria's API and our codebase can be found on our [Developer Portal](developers.sefaria.org). 
+### The updated technical documentation for Sefaria's API and our codebase can be found on our [Developer Portal](https://developers.sefaria.org). 
 ### Need any help? We'd love to hear from you at developers@sefaria.org. 
 
 ***
