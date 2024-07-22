@@ -94,7 +94,7 @@ Please note: while we make out texts, data and code available for others to reus
 * [Learn](https://github.com/luvchurchill/learn) - CLI for accessing text from Sefaria in the terminal
 * [TorahApp](https://thetorahapp.org/download?&utm_campaign=9d917a99) - An Apple, Android, and web app; joins Sefaria's library with YUTorah & OUTorah shiurim. Includes smart siddur, tikkun, in-line commentaries, multiple tabs, etc.
 * [Siddurim.com](https://play.google.com/store/apps/dev?id=6639480761921000346) - Real Siddur with original pages of 'Kavanat Halev' Nusach Edot HaMizrach
-* [[Explore Jewish Wisdom](https://chatgpt.com/g/g-3ME1cJ5li-explore-jewish-wisdom-torah-insights-search)] - This GPT answers questions on Jewish thought by searching relevant texts from [Sefaria.org](http://sefaria.org/) and providing insightful responses based on Jewish scriptures.
+
 
 
 ### Sites using the [[Sefaria Auto Linker]]
