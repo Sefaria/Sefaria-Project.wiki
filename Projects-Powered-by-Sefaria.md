@@ -94,8 +94,8 @@ Please note: while we make out texts, data and code available for others to reus
 * [Learn](https://github.com/luvchurchill/learn) - CLI for accessing text from Sefaria in the terminal
 * [TorahApp](https://thetorahapp.org/download?&utm_campaign=9d917a99) - An Apple, Android, and web app; joins Sefaria's library with YUTorah & OUTorah shiurim. Includes smart siddur, tikkun, in-line commentaries, multiple tabs, etc.
 * [Siddurim.com](https://play.google.com/store/apps/dev?id=6639480761921000346) - Real Siddur with original pages of 'Kavanat Halev' Nusach Edot HaMizrach
-* [lightweight Hebrew Bible Reader web version - by Dor Pascal](https://dorpascal.com/tanakh/) - Utilization of Sefaria's data (in JSON format) within my apps, and source code for both the web app and the extensions is available on GitHub
-* [lightweight Hebrew Bible Reader app version - by Dor Pascal](https://apps.apple.com/us/app/%D7%AA%D7%A0-%D7%9A/id6736739283?ign-itscg=30200&ign-itsct=apps_box_link&mttnsubad=6736739283) - Utilization of Sefaria's data (in JSON format) within my apps, and source code for both the web app and the extensions is available on GitHub
+* [Lightweight Hebrew Bible Reader web version - by Dor Pascal](https://dorpascal.com/tanakh/) - Utilization of Sefaria's data (in JSON format) within my apps, and source code for both the web app and the extensions is available on GitHub
+* [Lightweight Hebrew Bible Reader app version - by Dor Pascal](https://apps.apple.com/us/app/%D7%AA%D7%A0-%D7%9A/id6736739283?ign-itscg=30200&ign-itsct=apps_box_link&mttnsubad=6736739283) - Utilization of Sefaria's data (in JSON format) within my apps, and source code for both the web app and the extensions is available on GitHub
 
 
 ### Sites using the [[Sefaria Auto Linker]]
