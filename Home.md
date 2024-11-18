@@ -7,4 +7,4 @@
 
 ***
 ### Community
-* [Projects Powered by Sefaria](https://developers.sefaria.org/docs/powered-by-sefaria)
+* [[Projects Powered by Sefaria]]
