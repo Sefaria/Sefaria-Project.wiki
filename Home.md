@@ -7,4 +7,5 @@
 
 ***
 ### Community
-* [[Projects Powered by Sefaria]]
+* [Join our Developer Community Discord](https://sefaria.formstack.com/forms/sefaria_developer_discord_community)
+* [See Projects Powered by Sefaria](https://powered-by.sefaria.org/)
